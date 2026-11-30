@@ -14,7 +14,7 @@ import {
 export default function ScoreTrendChart({ audits }) {
     if (!Array.isArray(audits) || audits.length < 2) {
         return (
-            <div className="bg-[#060b19] border border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-400">
+            <div className="bg-slate-50 dark:bg-[#060b19] border border-slate-200 dark:border-slate-800/80 rounded-xl px-4 py-3 text-xs text-slate-500 dark:text-slate-400">
                 Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
             </div>
         );
@@ -34,9 +34,9 @@ export default function ScoreTrendChart({ audits }) {
         }));
 
     return (
-        <div className="bg-[#060b19] border border-slate-800 rounded-xl p-4 space-y-3">
+        <div className="bg-slate-50 dark:bg-[#060b19] border border-slate-200 dark:border-slate-800 rounded-xl p-4 space-y-3">
             <div className="flex items-center justify-between">
-                <h4 className="text-xs font-semibold uppercase tracking-wider text-sky-400">
+                <h4 className="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                     Historical Score Trend ({audits.length} Audits)
                 </h4>
                 <span className="text-[11px] text-slate-500">Chronological progression</span>
