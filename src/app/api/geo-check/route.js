@@ -28,7 +28,7 @@ const evaluationSchema = z.object({
 export async function POST(request) {
     try {
         const body = await request.json();
-        const { domain, brandName, prompt } = body;
+        const { domain, brandName, prompt, workspaceId } = body;
         const chosenProvider = (body.aiProvider || body.aiEngine || body.provider || 'auto').toString().trim().toLowerCase();
 
         if (!domain || !brandName || !prompt) {
@@ -71,15 +71,30 @@ Determine whether "${brandName}" or "${cleanDomain}" was mentioned, its sentimen
         );
 
         // 3. Ensure Project exists and save the GeoCheck record in Neon PostgreSQL
-        const project = await prisma.project.upsert({
-            where: { domain: cleanDomain },
-            update: { brandName },
-            create: {
-                name: brandName,
-                domain: cleanDomain,
-                brandName,
+        const activeWsId = workspaceId || 'default-workspace';
+        const projectUrl = cleanDomain.startsWith('http') ? cleanDomain : `https://${cleanDomain}`;
+        let project = await prisma.project.findFirst({
+            where: {
+                workspaceId: activeWsId,
+                OR: [{ url: projectUrl }, { domain: cleanDomain }],
             },
         });
+        if (project) {
+            project = await prisma.project.update({
+                where: { id: project.id },
+                data: { brandName, domain: cleanDomain, updatedAt: new Date() },
+            });
+        } else {
+            project = await prisma.project.create({
+                data: {
+                    workspaceId: activeWsId,
+                    url: projectUrl,
+                    domain: cleanDomain,
+                    name: brandName,
+                    brandName,
+                },
+            });
+        }
 
         // Always guarantee rawResponse is passed as requested
         const finalRawResponse =

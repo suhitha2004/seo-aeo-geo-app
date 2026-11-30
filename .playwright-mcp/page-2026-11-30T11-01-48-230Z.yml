@@ -1,0 +1,124 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Trifecta
+          - paragraph [ref=e13]: SEO • AEO • GEO
+        - navigation [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: Diagnostics
+            - generic [ref=e17]:
+              - button "Site Audit" [ref=e18]
+              - button "SEO (On-Page)" [ref=e23]
+              - button "Technical SEO" [ref=e28]
+              - button "AEO (Answer Engine)" [ref=e34]
+              - button "GEO (Generative Engine)" [ref=e39]
+              - button "Blockers & Gaps" [ref=e44]
+              - button "Analyst Approval" [ref=e48]
+              - button "Auto Tech Fixer" [ref=e53]
+              - button "AI Bot X-Ray" [ref=e57]
+              - button "Sitemap Finder" [ref=e62]
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Intelligence
+            - generic [ref=e71]:
+              - button "Competitor Duel" [ref=e72]
+              - button "GEO Share of Voice" [ref=e83]
+              - button "History 21" [ref=e164]:
+                - generic [ref=e92]: History
+                - generic [ref=e93]: "21"
+      - generic [ref=e94]:
+        - generic [ref=e95]: Neon PostgreSQL Online
+        - generic [ref=e100]: "Engine: Auto Fallback"
+    - generic [ref=e104]:
+      - banner [ref=e105]:
+        - generic [ref=e106]:
+          - generic [ref=e107]: Command Center
+          - generic [ref=e108]: /
+          - generic [ref=e109]: Site Audit
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e115]: "AI Engine:"
+            - combobox "AI Engine:" [ref=e116] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=e117] [cursor=pointer]:
+            - generic [ref=e120]: Dark
+          - button "Export PDF" [ref=e121] [cursor=pointer]
+      - main [ref=e127]:
+        - generic [ref=e129]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=e130]
+          - paragraph [ref=e131]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=e132]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: Target Website URL
+              - textbox "https://example.com" [ref=e137]
+            - generic [ref=e138]:
+              - generic [ref=e139]: Brand Name (optional)
+              - textbox "Your Brand" [ref=e140]
+            - button "Auditing..." [disabled] [ref=e165]
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e172]:
+                - generic [ref=e173]:
+                  - heading "Backend Crawl & Pipeline Telemetry" [level=3] [ref=e174]
+                  - generic [ref=e175]: Ready to inspect
+                - paragraph [ref=e176]: Real-time HTTP statuses, response latencies, bot simulation, and fallback decisions.
+              - button "Collapse" [ref=e178] [cursor=pointer]
+            - generic [ref=e183]:
+              - generic [ref=e184] [cursor=pointer]:
+                - generic [ref=e185]:
+                  - generic [ref=e186]: Step 1
+                  - generic [ref=e187]: Standby
+                - paragraph [ref=e188]: Root Robots.txt & AI Crawler Rules
+                - paragraph [ref=e189]: /robots.txt
+                - generic [ref=e190]:
+                  - generic [ref=e191]: "--"
+                  - generic [ref=e192]: "--"
+              - generic [ref=e193] [cursor=pointer]:
+                - generic [ref=e194]:
+                  - generic [ref=e195]: Step 2
+                  - generic [ref=e196]: Standby
+                - paragraph [ref=e197]: XML Sitemap Discovery & URL Sampling
+                - paragraph [ref=e198]: /sitemap.xml
+                - generic [ref=e199]:
+                  - generic [ref=e200]: "--"
+                  - generic [ref=e201]: "--"
+              - generic [ref=e202] [cursor=pointer]:
+                - generic [ref=e203]:
+                  - generic [ref=e204]: Step 3
+                  - generic [ref=e205]: Standby
+                - paragraph [ref=e206]: Primary HTML Fetch & SSR/DOM Density
+                - paragraph [ref=e207]: /
+                - generic [ref=e208]:
+                  - generic [ref=e209]: "--"
+                  - generic [ref=e210]: "--"
+              - generic [ref=e211] [cursor=pointer]:
+                - generic [ref=e212]:
+                  - generic [ref=e213]: Step 4
+                  - generic [ref=e214]: Standby
+                - paragraph [ref=e215]: Structured Data, /llms.txt & Semantic Tags
+                - paragraph [ref=e216]: /llms.txt
+                - generic [ref=e217]:
+                  - generic [ref=e218]: "--"
+                  - generic [ref=e219]: "--"
+              - generic [ref=e220] [cursor=pointer]:
+                - generic [ref=e221]:
+                  - generic [ref=e222]: Step 5
+                  - generic [ref=e223]: Standby
+                - paragraph [ref=e224]: Deterministic Scoring & Citation Pipeline
+                - paragraph [ref=e225]: Pipeline
+                - generic [ref=e226]:
+                  - generic [ref=e227]: "--"
+                  - generic [ref=e228]: "--"
+          - generic [ref=e147]:
+            - heading "No audit results yet" [level=3] [ref=e152]
+            - paragraph [ref=e153]: Enter a URL above and click 'Run Full Audit' to analyze On-Page SEO, Technical SEO, AEO, and GEO readiness.
+  - button "Open Next.js Dev Tools" [ref=e159] [cursor=pointer]
+  - alert [ref=e163]

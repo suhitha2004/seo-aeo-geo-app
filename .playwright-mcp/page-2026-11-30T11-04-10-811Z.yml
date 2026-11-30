@@ -1,0 +1,481 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Trifecta
+          - paragraph [ref=e13]: SEO • AEO • GEO
+        - navigation [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: Diagnostics
+            - generic [ref=e17]:
+              - button "Site Audit" [ref=e18]
+              - button "SEO (On-Page)" [ref=e23]
+              - button "Technical SEO" [ref=e28]
+              - button "AEO (Answer Engine)" [ref=e34]
+              - button "GEO (Generative Engine)" [ref=e39]
+              - button "Blockers & Gaps" [ref=e44]
+              - button "Analyst Approval" [ref=e48]
+              - button "Auto Tech Fixer" [ref=e53]
+              - button "AI Bot X-Ray" [ref=e57]
+              - button "Sitemap Finder" [ref=e62]
+          - generic [ref=e69]:
+            - paragraph [ref=e70]: Intelligence
+            - generic [ref=e71]:
+              - button "Competitor Duel" [ref=e72]
+              - button "GEO Share of Voice" [ref=e83]
+              - button "History 21" [ref=e164]:
+                - generic [ref=e92]: History
+                - generic [ref=e93]: "21"
+      - generic [ref=e94]:
+        - generic [ref=e95]: Neon PostgreSQL Online
+        - generic [ref=e100]: "Engine: Auto Fallback"
+    - generic [ref=e104]:
+      - banner [ref=e105]:
+        - generic [ref=e106]:
+          - generic [ref=e107]: Command Center
+          - generic [ref=e108]: /
+          - generic [ref=e109]: Site Audit
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e115]: "AI Engine:"
+            - combobox "AI Engine:" [ref=e116] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=e117] [cursor=pointer]:
+            - generic [ref=e120]: Dark
+          - button "Export PDF" [ref=e121] [cursor=pointer]
+      - main [ref=e127]:
+        - generic [ref=e129]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=e130]
+          - paragraph [ref=e131]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=e132]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: Target Website URL
+              - textbox "https://example.com" [ref=e137]
+            - generic [ref=e138]:
+              - generic [ref=e139]: Brand Name (optional)
+              - textbox "Your Brand" [ref=e140]: Example
+            - button "Run Full Audit" [ref=e229] [cursor=pointer]
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e172]:
+                - generic [ref=e173]:
+                  - heading "Backend Crawl & Pipeline Telemetry" [level=3] [ref=e174]
+                  - generic [ref=e175]: 5/5 Steps Verified
+                - paragraph [ref=e176]: Real-time HTTP statuses, response latencies, bot simulation, and fallback decisions.
+              - generic [ref=e177]:
+                - generic [ref=e233]:
+                  - generic [ref=e234]: 9796 ms
+                  - generic [ref=e235]: •
+                  - generic [ref=e236]: 2.3 KB
+                - button "Collapse" [ref=e178] [cursor=pointer]
+            - generic [ref=e183]:
+              - generic [ref=e184] [cursor=pointer]:
+                - generic [ref=e185]:
+                  - generic [ref=e186]: Step 1
+                  - generic [ref=e187]: 404 Missing
+                - paragraph [ref=e188]: Root Domain & AI Bot Policy Discovery
+                - paragraph [ref=e189]: https://example.com/robots.txt
+                - generic [ref=e190]:
+                  - generic [ref=e191]: 303ms
+                  - generic [ref=e192]: 577B
+              - generic [ref=e193] [cursor=pointer]:
+                - generic [ref=e194]:
+                  - generic [ref=e195]: Step 2
+                  - generic [ref=e196]: 404 Missing
+                - paragraph [ref=e197]: XML Sitemap Discovery & Subpage Sampling
+                - paragraph [ref=e198]: https://example.com/sitemap.xml
+                - generic [ref=e199]:
+                  - generic [ref=e200]: 273ms
+                  - generic [ref=e201]: 577B
+              - generic [ref=e202] [cursor=pointer]:
+                - generic [ref=e203]:
+                  - generic [ref=e204]: Step 3
+                  - generic [ref=e205]: 200 OK
+                - paragraph [ref=e206]: Primary HTML Fetch & DOM Evaluation
+                - paragraph [ref=e207]: https://example.com/
+                - generic [ref=e208]:
+                  - generic [ref=e209]: 300ms
+                  - generic [ref=e210]: 577B
+              - generic [ref=e211] [cursor=pointer]:
+                - generic [ref=e212]:
+                  - generic [ref=e213]: Step 4
+                  - generic [ref=e214]: 404 Missing
+                - paragraph [ref=e215]: Structured Data, /llms.txt & Meta Signal Extraction
+                - paragraph [ref=e216]: https://example.com/llms.txt
+                - generic [ref=e217]:
+                  - generic [ref=e218]: 269ms
+                  - generic [ref=e219]: 577B
+              - generic [ref=e220] [cursor=pointer]:
+                - generic [ref=e221]:
+                  - generic [ref=e222]: Step 5
+                  - generic [ref=e223]: Calculated
+                - paragraph [ref=e224]: Deterministic Weighted Scoring & GEO Citation Check
+                - paragraph [ref=e225]: https://example.com/
+                - generic [ref=e226]:
+                  - generic [ref=e227]: 8651ms
+                  - generic [ref=e228]: "--"
+          - generic [ref=e241]:
+            - generic [ref=e242]:
+              - button "Overview 25" [ref=e243] [cursor=pointer]:
+                - generic [ref=e247]: Overview
+                - generic [ref=e248]: "25"
+              - button "SEO (On-Page) 30" [ref=e249] [cursor=pointer]:
+                - generic [ref=e253]: SEO (On-Page)
+                - generic [ref=e254]: "30"
+              - button "Technical SEO 30" [ref=e255] [cursor=pointer]:
+                - generic [ref=e260]: Technical SEO
+                - generic [ref=e261]: "30"
+              - button "AEO (Answer) 5" [ref=e262] [cursor=pointer]:
+                - generic [ref=e266]: AEO (Answer)
+                - generic [ref=e267]: "5"
+              - button "GEO (Generative) 36" [ref=e268] [cursor=pointer]:
+                - generic [ref=e272]: GEO (Generative)
+                - generic [ref=e273]: "36"
+              - button "Blockers & Gaps 17" [ref=e274] [cursor=pointer]:
+                - generic [ref=e277]: Blockers & Gaps
+                - generic [ref=e278]: "17"
+              - button "Analyst Queue 5" [ref=e279] [cursor=pointer]:
+                - generic [ref=e284]: Analyst Queue
+                - generic [ref=e285]: "5"
+              - button "GEO Citation Check 45" [ref=e286] [cursor=pointer]:
+                - generic [ref=e290]: GEO Citation Check
+                - generic [ref=e291]: "45"
+            - generic [ref=e295]:
+              - generic [ref=e296]:
+                - generic [ref=e297]:
+                  - generic [ref=e298]: D
+                  - generic [ref=e299]: 25/100
+                - generic [ref=e300]:
+                  - generic [ref=e301]: Overall Trifecta Readiness
+                  - heading "Critical Visibility Gaps" [level=2] [ref=e305]
+                  - paragraph [ref=e306]: Blended 4-Pillar Score (25% SEO + 25% Tech SEO + 25% AEO + 25% GEO)
+                  - paragraph [ref=e307]: https://example.com/
+              - generic [ref=e308]:
+                - button "Generate Full Fixes" [ref=e309] [cursor=pointer]
+                - button "Auto-Fix" [ref=e313] [cursor=pointer]
+                - button "Print PDF" [ref=e316] [cursor=pointer]
+            - generic [ref=e321]:
+              - generic [ref=e323] [cursor=pointer]:
+                - generic [ref=e324]:
+                  - paragraph [ref=e329]: On-Page SEO
+                  - generic [ref=e330]:
+                    - generic [ref=e331]: "30"
+                    - generic [ref=e332]: /100
+                  - generic [ref=e333]: 25% weight
+                - generic [ref=e334]: "30"
+              - generic [ref=e343] [cursor=pointer]:
+                - generic [ref=e344]:
+                  - paragraph [ref=e350]: Technical SEO
+                  - generic [ref=e351]:
+                    - generic [ref=e352]: "30"
+                    - generic [ref=e353]: /100
+                  - generic [ref=e354]: 25% weight
+                - generic [ref=e355]: "30"
+              - generic [ref=e364] [cursor=pointer]:
+                - generic [ref=e365]:
+                  - paragraph [ref=e370]: AEO Readiness
+                  - generic [ref=e371]:
+                    - generic [ref=e372]: "5"
+                    - generic [ref=e373]: /100
+                  - generic [ref=e374]: 25% weight
+                - generic [ref=e375]: "5"
+              - generic [ref=e384] [cursor=pointer]:
+                - generic [ref=e385]:
+                  - paragraph [ref=e390]: GEO Authority
+                  - generic [ref=e391]:
+                    - generic [ref=e392]: "36"
+                    - generic [ref=e393]: /100
+                  - generic [ref=e394]: 25% weight
+                - generic [ref=e395]: "36"
+            - generic [ref=e403]:
+              - generic [ref=e404]:
+                - generic [ref=e405]:
+                  - heading "Itemized Mathematical Score Breakdown" [level=2] [ref=e409]
+                  - paragraph [ref=e410]: Every point is mathematically verified from real HTML, HTTP headers, robots.txt directives, and AI citation signals.
+                - generic [ref=e411]:
+                  - button "All (20)" [ref=e412] [cursor=pointer]
+                  - button "SEO (5)" [ref=e413] [cursor=pointer]
+                  - button "Technical SEO (5)" [ref=e414] [cursor=pointer]
+                  - button "AEO (5)" [ref=e415] [cursor=pointer]
+                  - button "GEO (5)" [ref=e416] [cursor=pointer]
+              - generic [ref=e417]:
+                - generic [ref=e419]:
+                  - generic [ref=e420]: "Balanced 4-Pillar Formula:"
+                  - generic [ref=e421]: SEO 30 × 25%
+                  - generic [ref=e422]: +
+                  - generic [ref=e423]: Tech 30 × 25%
+                  - generic [ref=e424]: +
+                  - generic [ref=e425]: AEO 5 × 25%
+                  - generic [ref=e426]: +
+                  - generic [ref=e427]: GEO 36 × 25%
+                - generic [ref=e428]:
+                  - generic [ref=e429]: =
+                  - generic [ref=e430]: 25 / 100
+              - generic [ref=e431]:
+                - generic [ref=e432]:
+                  - generic [ref=e433]:
+                    - generic [ref=e434]:
+                      - generic [ref=e435]: SEO
+                      - generic [ref=e436]: Title Tag Optimization (30–65 chars)
+                    - paragraph [ref=e437]: "\"Example Domain\" (14 chars)"
+                  - generic [ref=e438]:
+                    - generic [ref=e440]:
+                      - generic [ref=e441]: "+15"
+                      - generic [ref=e442]: / 25 pts
+                    - generic [ref=e445]: Partial
+                - generic [ref=e448]:
+                  - generic [ref=e449]:
+                    - generic [ref=e450]:
+                      - generic [ref=e451]: SEO
+                      - generic [ref=e452]: Meta Description Optimization (100–165 chars)
+                    - paragraph [ref=e453]: No meta description tag found.
+                  - generic [ref=e454]:
+                    - generic [ref=e456]:
+                      - generic [ref=e457]: "+0"
+                      - generic [ref=e458]: / 25 pts
+                    - generic [ref=e460]: Fail
+                - generic [ref=e465]:
+                  - generic [ref=e466]:
+                    - generic [ref=e467]:
+                      - generic [ref=e468]: SEO
+                      - generic [ref=e469]: Headings Hierarchy (Single H1 + H2/H3 Subheadings)
+                    - paragraph [ref=e470]: Found 0 H1 tag(s) (0/15 pts) and 0 subheadings (0/5 pts).
+                  - generic [ref=e471]:
+                    - generic [ref=e473]:
+                      - generic [ref=e474]: "+0"
+                      - generic [ref=e475]: / 20 pts
+                    - generic [ref=e477]: Fail
+                - generic [ref=e482]:
+                  - generic [ref=e483]:
+                    - generic [ref=e484]:
+                      - generic [ref=e485]: SEO
+                      - generic [ref=e486]: Image Alt-Text Optimization
+                    - paragraph [ref=e487]: No images on page (full credit).
+                  - generic [ref=e488]:
+                    - generic [ref=e490]:
+                      - generic [ref=e491]: "+15"
+                      - generic [ref=e492]: / 15 pts
+                    - generic [ref=e495]: Pass
+                - generic [ref=e499]:
+                  - generic [ref=e500]:
+                    - generic [ref=e501]:
+                      - generic [ref=e502]: SEO
+                      - generic [ref=e503]: Content Depth & Topical Coverage
+                    - paragraph [ref=e504]: 147 words parsed in body content (0/15 pts).
+                  - generic [ref=e505]:
+                    - generic [ref=e507]:
+                      - generic [ref=e508]: "+0"
+                      - generic [ref=e509]: / 15 pts
+                    - generic [ref=e511]: Fail
+                - generic [ref=e516]:
+                  - generic [ref=e517]:
+                    - generic [ref=e518]:
+                      - generic [ref=e519]: Technical SEO
+                      - generic [ref=e520]: HTTPS Security & 200 OK Status
+                    - paragraph [ref=e521]: Secure HTTPS connection with HTTP 200 OK (https://example.com/).
+                  - generic [ref=e522]:
+                    - generic [ref=e524]:
+                      - generic [ref=e525]: "+20"
+                      - generic [ref=e526]: / 20 pts
+                    - generic [ref=e529]: Pass
+                - generic [ref=e533]:
+                  - generic [ref=e534]:
+                    - generic [ref=e535]:
+                      - generic [ref=e536]: Technical SEO
+                      - generic [ref=e537]: Canonical URL Tag Implementation
+                    - paragraph [ref=e538]: Missing <link rel="canonical"> tag in HTML head.
+                  - generic [ref=e539]:
+                    - generic [ref=e541]:
+                      - generic [ref=e542]: "+0"
+                      - generic [ref=e543]: / 20 pts
+                    - generic [ref=e545]: Fail
+                - generic [ref=e550]:
+                  - generic [ref=e551]:
+                    - generic [ref=e552]:
+                      - generic [ref=e553]: Technical SEO
+                      - generic [ref=e554]: Root robots.txt & sitemap.xml Directives
+                    - paragraph [ref=e555]: "0/20 pts: robots.txt missing | sitemap.xml missing."
+                  - generic [ref=e556]:
+                    - generic [ref=e558]:
+                      - generic [ref=e559]: "+0"
+                      - generic [ref=e560]: / 20 pts
+                    - generic [ref=e562]: Fail
+                - generic [ref=e567]:
+                  - generic [ref=e568]:
+                    - generic [ref=e569]:
+                      - generic [ref=e570]: Technical SEO
+                      - generic [ref=e571]: Mobile Viewport & OpenGraph Social Meta
+                    - paragraph [ref=e572]: "10/20 pts: Mobile viewport meta tag configured | Missing OpenGraph meta tags."
+                  - generic [ref=e573]:
+                    - generic [ref=e575]:
+                      - generic [ref=e576]: "+10"
+                      - generic [ref=e577]: / 20 pts
+                    - generic [ref=e580]: Partial
+                - generic [ref=e583]:
+                  - generic [ref=e584]:
+                    - generic [ref=e585]:
+                      - generic [ref=e586]: Technical SEO
+                      - generic [ref=e587]: Internal Link Architecture & Crawlability
+                    - paragraph [ref=e588]: 0 internal page links discovered on site for search crawler discovery.
+                  - generic [ref=e589]:
+                    - generic [ref=e591]:
+                      - generic [ref=e592]: "+0"
+                      - generic [ref=e593]: / 20 pts
+                    - generic [ref=e595]: Fail
+                - generic [ref=e600]:
+                  - generic [ref=e601]:
+                    - generic [ref=e602]:
+                      - generic [ref=e603]: AEO
+                      - generic [ref=e604]: JSON-LD Base & Rich Schemas (30 pts)
+                    - paragraph [ref=e605]: Zero JSON-LD schemas detected in HTML or root /schema.json.
+                  - generic [ref=e606]:
+                    - generic [ref=e608]:
+                      - generic [ref=e609]: "+0"
+                      - generic [ref=e610]: / 30 pts
+                    - generic [ref=e612]: Fail
+                - generic [ref=e617]:
+                  - generic [ref=e618]:
+                    - generic [ref=e619]:
+                      - generic [ref=e620]: AEO
+                      - generic [ref=e621]: Question-Formatted H2/H3 Headings
+                    - paragraph [ref=e622]: Zero question-formatted headings detected.
+                  - generic [ref=e623]:
+                    - generic [ref=e625]:
+                      - generic [ref=e626]: "+0"
+                      - generic [ref=e627]: / 20 pts
+                    - generic [ref=e629]: Fail
+                - generic [ref=e634]:
+                  - generic [ref=e635]:
+                    - generic [ref=e636]:
+                      - generic [ref=e637]: AEO
+                      - generic [ref=e638]: Concise 40–60 Word Direct Answers
+                    - paragraph [ref=e639]: No 40–60 word direct-answer paragraphs found.
+                  - generic [ref=e640]:
+                    - generic [ref=e642]:
+                      - generic [ref=e643]: "+0"
+                      - generic [ref=e644]: / 20 pts
+                    - generic [ref=e646]: Fail
+                - generic [ref=e651]:
+                  - generic [ref=e652]:
+                    - generic [ref=e653]:
+                      - generic [ref=e654]: AEO
+                      - generic [ref=e655]: Scannable Lists & Structured Tables
+                    - paragraph [ref=e656]: Found 0 list(s) (<ul>/<ol>) and 0 table(s).
+                  - generic [ref=e657]:
+                    - generic [ref=e659]:
+                      - generic [ref=e660]: "+0"
+                      - generic [ref=e661]: / 15 pts
+                    - generic [ref=e663]: Fail
+                - generic [ref=e668]:
+                  - generic [ref=e669]:
+                    - generic [ref=e670]:
+                      - generic [ref=e671]: AEO
+                      - generic [ref=e672]: AI-Scored Answer Clarity & Snippet Readiness
+                    - paragraph [ref=e673]: 5/15 pts - The text states the purpose directly, but lacks structured formatting or question headings needed for optimal featured snippet readiness.
+                  - generic [ref=e674]:
+                    - generic [ref=e676]:
+                      - generic [ref=e677]: "+5"
+                      - generic [ref=e678]: / 15 pts
+                    - generic [ref=e681]: Fail
+                - generic [ref=e686]:
+                  - generic [ref=e687]:
+                    - generic [ref=e688]:
+                      - generic [ref=e689]: GEO
+                      - generic [ref=e690]: Domain Root /llms.txt Manifest (200 text/markdown)
+                    - paragraph [ref=e691]: Missing /llms.txt at https://example.com (HTTP 404).
+                  - generic [ref=e692]:
+                    - generic [ref=e694]:
+                      - generic [ref=e695]: "+0"
+                      - generic [ref=e696]: / 25 pts
+                    - generic [ref=e698]: Fail
+                - generic [ref=e703]:
+                  - generic [ref=e704]:
+                    - generic [ref=e705]:
+                      - generic [ref=e706]: GEO
+                      - generic [ref=e707]: AI Crawlers Allowed in robots.txt
+                    - paragraph [ref=e708]: "5/5 major AI search bots allowed (Allowed: GPTBot, OAI-SearchBot, Google-Extended, ClaudeBot, PerplexityBot)."
+                  - generic [ref=e709]:
+                    - generic [ref=e711]:
+                      - generic [ref=e712]: "+25"
+                      - generic [ref=e713]: / 25 pts
+                    - generic [ref=e716]: Pass
+                - generic [ref=e720]:
+                  - generic [ref=e721]:
+                    - generic [ref=e722]:
+                      - generic [ref=e723]: GEO
+                      - generic [ref=e724]: Substantive Word Count & Rendering Architecture
+                    - paragraph [ref=e725]: 147 words detected via rendered DOM (25 raw SSR words). 5 pt CSR penalty applied for non-JS bot indexing delay risk.
+                  - generic [ref=e726]:
+                    - generic [ref=e728]:
+                      - generic [ref=e729]: "+5"
+                      - generic [ref=e730]: / 20 pts
+                    - generic [ref=e733]: Fail
+                - generic [ref=e738]:
+                  - generic [ref=e739]:
+                    - generic [ref=e740]:
+                      - generic [ref=e741]: GEO
+                      - generic [ref=e742]: Brand Entity Consistency (Example)
+                    - paragraph [ref=e743]: "Brand \"Example\" (auto-inferred) identified in 1/3 locations: Title."
+                  - generic [ref=e744]:
+                    - generic [ref=e746]:
+                      - generic [ref=e747]: "+6"
+                      - generic [ref=e748]: / 15 pts
+                    - generic [ref=e751]: Partial
+                - generic [ref=e754]:
+                  - generic [ref=e755]:
+                    - generic [ref=e756]:
+                      - generic [ref=e757]: GEO
+                      - generic [ref=e758]: AI-Scored Factual Citability & Data Density
+                    - paragraph [ref=e759]: 0/15 pts - The content contains no verifiable facts, statistics, numbers, or specific metrics that would make it attractive for LLMs to cite.
+                  - generic [ref=e760]:
+                    - generic [ref=e762]:
+                      - generic [ref=e763]: "+0"
+                      - generic [ref=e764]: / 15 pts
+                    - generic [ref=e766]: Fail
+            - generic [ref=e772]:
+              - generic [ref=e773]:
+                - generic [ref=e774]: "Brand: Example"
+                - generic [ref=e779]: "llms.txt: Missing"
+                - generic [ref=e783]: "Schemas: None"
+                - generic [ref=e789]: Rendered DOM (147w)
+                - generic [ref=e793]: "sitemap.xml: Missing"
+              - button "Generate Full Fixes" [ref=e800] [cursor=pointer]
+            - generic [ref=e805]:
+              - generic [ref=e806]: "AI Crawlers:"
+              - generic [ref=e807]: "GPTBot: Allowed"
+              - generic [ref=e811]: "OAI-SearchBot: Allowed"
+              - generic [ref=e815]: "Google-Extended: Allowed"
+              - generic [ref=e819]: "ClaudeBot: Allowed"
+              - generic [ref=e823]: "PerplexityBot: Allowed"
+            - generic [ref=e827]:
+              - heading "Diagnostic Findings" [level=2] [ref=e829]
+              - paragraph [ref=e838]: "[SEO] Title length is 14 characters (aim for 30–65 characters for optimal SERP display)."
+              - paragraph [ref=e845]: "[SEO] Missing meta description tag in HTML head."
+              - paragraph [ref=e852]: "[SEO] Missing primary <h1> heading on page."
+              - paragraph [ref=e859]: "[SEO] Lacks supporting <h2> or <h3> subheadings."
+              - paragraph [ref=e866]: "[SEO] Thin content detected (147 words)."
+              - paragraph [ref=e873]: "[Technical SEO] Missing canonical link tag (<link rel=\"canonical\">) to prevent duplicate content indexing."
+              - paragraph [ref=e880]: "[Technical SEO] Missing /robots.txt at https://example.com/robots.txt."
+              - paragraph [ref=e887]: "[Technical SEO] Missing /sitemap.xml at https://example.com/sitemap.xml."
+              - paragraph [ref=e894]: "[Technical SEO] Missing OpenGraph meta tags (og:title, og:image) for social scrapers."
+              - paragraph [ref=e901]: "[Technical SEO] No internal links discovered across page or sitemap."
+              - paragraph [ref=e908]: "[AEO] No JSON-LD structured schema detected in HTML head or root /schema.json."
+              - paragraph [ref=e915]: "[AEO] No question-formatted H2/H3 headings found (e.g. \"What is...\", \"How to...\")."
+              - paragraph [ref=e922]: "[AEO] No concise 40–60 word direct-answer paragraphs found under headings."
+              - paragraph [ref=e929]: "[AEO] No bulleted lists (<ul>/<ol>) or structured tables found."
+              - paragraph [ref=e936]: "[AEO] AI evaluated answer clarity as low: The text states the purpose directly, but lacks structured formatting or question headings needed for optimal featured snippet readiness."
+              - paragraph [ref=e943]: "[GEO] Missing /llms.txt file at https://example.com/llms.txt for LLM web crawlers."
+              - paragraph [ref=e950]: "[GEO] Low text content (147 words). AI crawlers need substantive text to generate citations."
+              - paragraph [ref=e957]: "[GEO] Client-Side Rendering (CSR) Indexing Risk: Content requires JavaScript execution. Non-JS AI crawlers (PerplexityBot, GPTBot) may experience delayed indexing (-5 pts)."
+              - paragraph [ref=e964]: "[GEO] Brand \"Example\" found only in 1 location. Harmonize brand across Title, H1, and Schema."
+              - paragraph [ref=e971]: "[GEO] AI evaluated factual citability as low: The content contains no verifiable facts, statistics, numbers, or specific metrics that would make it attractive for LLMs to cite."
+  - button "Open Next.js Dev Tools" [ref=e159] [cursor=pointer]
+  - alert [ref=e163]

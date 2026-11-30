@@ -1,0 +1,226 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Trifecta
+          - paragraph [ref=e13]: SEO • AEO • GEO
+        - navigation [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: Diagnostics
+            - generic [ref=e17]:
+              - button "Site Audit" [ref=e18]
+              - button "SEO (On-Page)" [ref=e23]
+              - button "Technical SEO" [ref=e28]
+              - button "AEO (Answer Engine)" [ref=e34]
+              - button "GEO (Generative Engine)" [ref=e39]
+              - button "Auto Tech Fixer" [ref=e44]
+              - button "AI Bot X-Ray" [ref=e48]
+              - button "Sitemap Finder" [ref=e53]
+          - generic [ref=e60]:
+            - paragraph [ref=e61]: Intelligence
+            - generic [ref=e62]:
+              - button "Competitor Duel" [ref=e63]
+              - button "GEO Share of Voice" [ref=e74]
+              - button "History 17" [ref=e146]:
+                - generic [ref=e83]: History
+                - generic [ref=e84]: "17"
+      - generic [ref=e85]:
+        - generic [ref=e86]: Neon PostgreSQL Online
+        - generic [ref=e91]: "Engine: Auto Fallback"
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]: Command Center
+          - generic [ref=e99]: /
+          - generic [ref=e100]: AEO (Answer Engine)
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e106]: "AI Engine:"
+            - combobox "AI Engine:" [ref=e107] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=e108] [cursor=pointer]:
+            - generic [ref=e111]: Dark
+          - button "Export PDF" [ref=e112] [cursor=pointer]
+      - main [ref=e118]:
+        - generic [ref=e120]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=e121]
+          - paragraph [ref=e122]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=e123]:
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - generic [ref=e127]: Target Website URL
+              - textbox "https://example.com" [ref=e128]
+            - generic [ref=e129]:
+              - generic [ref=e130]: Brand Name (optional)
+              - textbox "Your Brand" [ref=e131]: Example
+            - button "Run Full Audit" [ref=e162] [cursor=pointer]
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - button "Overview 27" [ref=e165] [cursor=pointer]:
+                - generic [ref=e169]: Overview
+                - generic [ref=e170]: "27"
+              - button "SEO (On-Page) 30" [ref=e171] [cursor=pointer]:
+                - generic [ref=e175]: SEO (On-Page)
+                - generic [ref=e176]: "30"
+              - button "Technical SEO 30" [ref=e177] [cursor=pointer]:
+                - generic [ref=e182]: Technical SEO
+                - generic [ref=e183]: "30"
+              - button "AEO (Answer Engine) 9" [active] [ref=e184] [cursor=pointer]:
+                - generic [ref=e188]: AEO (Answer Engine)
+                - generic [ref=e189]: "9"
+              - button "GEO (Generative Engine) 39" [ref=e190] [cursor=pointer]:
+                - generic [ref=e194]: GEO (Generative Engine)
+                - generic [ref=e195]: "39"
+            - generic [ref=e199]:
+              - generic [ref=e200]:
+                - generic [ref=e201]:
+                  - generic [ref=e202]: D
+                  - generic [ref=e203]: 9/100
+                - generic [ref=e204]:
+                  - generic [ref=e205]: Answer Engine Optimization (AEO)
+                  - heading "Critical AEO Readiness Gaps" [level=2] [ref=e876]
+                  - paragraph [ref=e210]: JSON-LD Schemas, Question Headings, 40–60 Word Direct Answers & Lists
+                  - paragraph [ref=e211]: https://example.com/
+              - generic [ref=e212]:
+                - button "Generate AEO Fixes" [ref=e877] [cursor=pointer]
+                - button "Auto-Fix" [ref=e217] [cursor=pointer]
+                - button "Print PDF" [ref=e220] [cursor=pointer]
+            - generic [ref=e225]:
+              - generic [ref=e227] [cursor=pointer]:
+                - generic [ref=e228]:
+                  - paragraph [ref=e233]: On-Page SEO
+                  - generic [ref=e234]:
+                    - generic [ref=e235]: "30"
+                    - generic [ref=e236]: /100
+                  - generic [ref=e237]: 25% weight
+                - generic [ref=e238]: "30"
+              - generic [ref=e247] [cursor=pointer]:
+                - generic [ref=e248]:
+                  - paragraph [ref=e254]: Technical SEO
+                  - generic [ref=e255]:
+                    - generic [ref=e256]: "30"
+                    - generic [ref=e257]: /100
+                  - generic [ref=e258]: 25% weight
+                - generic [ref=e259]: "30"
+              - generic [ref=e268] [cursor=pointer]:
+                - generic [ref=e269]:
+                  - paragraph [ref=e274]: AEO Readiness
+                  - generic [ref=e275]:
+                    - generic [ref=e276]: "9"
+                    - generic [ref=e277]: /100
+                  - generic [ref=e278]: 25% weight
+                - generic [ref=e279]: "9"
+              - generic [ref=e288] [cursor=pointer]:
+                - generic [ref=e289]:
+                  - paragraph [ref=e294]: GEO Authority
+                  - generic [ref=e295]:
+                    - generic [ref=e296]: "39"
+                    - generic [ref=e297]: /100
+                  - generic [ref=e298]: 25% weight
+                - generic [ref=e299]: "39"
+            - generic [ref=e307]:
+              - generic [ref=e308]:
+                - generic [ref=e309]:
+                  - heading "Itemized Mathematical Score Breakdown" [level=2] [ref=e313]
+                  - paragraph [ref=e314]: Every point is mathematically verified from real HTML, HTTP headers, robots.txt directives, and AI citation signals.
+                - generic [ref=e878]:
+                  - generic [ref=e879]: "Filtered: AEO (5 checks)"
+                  - button "View All" [ref=e880] [cursor=pointer]
+              - generic [ref=e319]:
+                - generic [ref=e321]:
+                  - generic [ref=e322]: "AEO Verified Points:"
+                  - generic [ref=e323]: 9 earned
+                  - generic [ref=e324]: /
+                  - generic [ref=e325]: 100 maximum pts
+                  - generic [ref=e326]: "(Normalized Score: 9/100)"
+                - generic [ref=e327]:
+                  - generic [ref=e328]: =
+                  - generic [ref=e329]: 9 / 100
+              - generic [ref=e330]:
+                - generic [ref=e606]:
+                  - generic [ref=e607]:
+                    - generic [ref=e608]:
+                      - generic [ref=e609]: AEO
+                      - generic [ref=e610]: JSON-LD Base & Rich Schemas (30 pts)
+                    - paragraph [ref=e611]: Zero JSON-LD schemas detected in HTML or root /schema.json.
+                  - generic [ref=e612]:
+                    - generic [ref=e614]:
+                      - generic [ref=e615]: "+0"
+                      - generic [ref=e616]: / 30 pts
+                    - generic [ref=e618]: Fail
+                - generic [ref=e623]:
+                  - generic [ref=e624]:
+                    - generic [ref=e625]:
+                      - generic [ref=e626]: AEO
+                      - generic [ref=e627]: Question-Formatted H2/H3 Headings
+                    - paragraph [ref=e628]: Zero question-formatted headings detected.
+                  - generic [ref=e629]:
+                    - generic [ref=e631]:
+                      - generic [ref=e632]: "+0"
+                      - generic [ref=e633]: / 20 pts
+                    - generic [ref=e635]: Fail
+                - generic [ref=e640]:
+                  - generic [ref=e641]:
+                    - generic [ref=e642]:
+                      - generic [ref=e643]: AEO
+                      - generic [ref=e644]: Concise 40–60 Word Direct Answers
+                    - paragraph [ref=e645]: No 40–60 word direct-answer paragraphs found.
+                  - generic [ref=e646]:
+                    - generic [ref=e648]:
+                      - generic [ref=e649]: "+0"
+                      - generic [ref=e650]: / 20 pts
+                    - generic [ref=e652]: Fail
+                - generic [ref=e657]:
+                  - generic [ref=e658]:
+                    - generic [ref=e659]:
+                      - generic [ref=e660]: AEO
+                      - generic [ref=e661]: Scannable Lists & Structured Tables
+                    - paragraph [ref=e662]: Found 0 list(s) (<ul>/<ol>) and 0 table(s).
+                  - generic [ref=e663]:
+                    - generic [ref=e665]:
+                      - generic [ref=e666]: "+0"
+                      - generic [ref=e667]: / 15 pts
+                    - generic [ref=e669]: Fail
+                - generic [ref=e674]:
+                  - generic [ref=e675]:
+                    - generic [ref=e676]:
+                      - generic [ref=e677]: AEO
+                      - generic [ref=e678]: AI-Scored Answer Clarity & Snippet Readiness
+                    - paragraph [ref=e679]: 9/15 pts - The text directly states the domain's purpose without filler, making it easily extractable, though it lacks structured question headings or formal formatting.
+                  - generic [ref=e680]:
+                    - generic [ref=e682]:
+                      - generic [ref=e683]: "+9"
+                      - generic [ref=e684]: / 15 pts
+                    - generic [ref=e687]: Partial
+            - generic [ref=e416]:
+              - generic [ref=e417]:
+                - generic [ref=e418]: "Brand: Example"
+                - generic [ref=e423]: "llms.txt: Missing"
+                - generic [ref=e427]: "Schemas: None"
+                - generic [ref=e433]: Rendered DOM (56w)
+                - generic [ref=e437]: "sitemap.xml: Missing"
+              - button "Generate AEO Fixes" [ref=e881] [cursor=pointer]
+            - generic [ref=e449]:
+              - generic [ref=e450]: "AI Crawlers:"
+              - generic [ref=e451]: "GPTBot: Allowed"
+              - generic [ref=e455]: "OAI-SearchBot: Allowed"
+              - generic [ref=e459]: "Google-Extended: Allowed"
+              - generic [ref=e463]: "ClaudeBot: Allowed"
+              - generic [ref=e467]: "PerplexityBot: Allowed"
+            - generic [ref=e471]:
+              - generic [ref=e472]:
+                - heading "Diagnostic Findings (AEO)" [level=2] [ref=e882]
+                - generic [ref=e883]: 4 issues
+              - paragraph [ref=e483]: "[AEO] No JSON-LD structured schema detected in HTML head or root /schema.json."
+              - paragraph [ref=e490]: "[AEO] No question-formatted H2/H3 headings found (e.g. \"What is...\", \"How to...\")."
+              - paragraph [ref=e497]: "[AEO] No concise 40–60 word direct-answer paragraphs found under headings."
+              - paragraph [ref=e504]: "[AEO] No bulleted lists (<ul>/<ol>) or structured tables found."
+  - button "Open Next.js Dev Tools" [ref=e152] [cursor=pointer]
+  - alert [ref=e145]

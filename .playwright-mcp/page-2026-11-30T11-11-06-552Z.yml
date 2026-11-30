@@ -1,0 +1,2014 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - complementary [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e11]:
+          - paragraph [ref=f1e12]: Trifecta
+          - paragraph [ref=f1e13]: SEO • AEO • GEO
+        - navigation [ref=f1e14]:
+          - generic [ref=f1e15]:
+            - paragraph [ref=f1e16]: Diagnostics
+            - generic [ref=f1e17]:
+              - button "Site Audit" [ref=f1e18]
+              - button "SEO (On-Page)" [ref=f1e23]
+              - button "Technical SEO" [ref=f1e28]
+              - button "AEO (Answer Engine)" [ref=f1e34]
+              - button "GEO (Generative Engine)" [ref=f1e39]
+              - button "Blockers & Gaps" [ref=f1e44]
+              - button "Analyst Approval" [ref=f1e48]
+              - button "GEO Citation Check" [ref=f1e54]
+              - button "Auto Tech Fixer" [ref=f1e59]
+              - button "AI Bot X-Ray" [ref=f1e63]
+              - button "Sitemap Finder" [ref=f1e68]
+          - generic [ref=f1e75]:
+            - paragraph [ref=f1e76]: Intelligence
+            - generic [ref=f1e77]:
+              - button "Competitor Duel" [ref=f1e78]
+              - button "GEO Share of Voice" [ref=f1e89]
+              - button "History 21" [active] [ref=f1e170]:
+                - generic [ref=f1e98]: History
+                - generic [ref=f1e99]: "21"
+      - generic [ref=f1e100]:
+        - generic [ref=f1e101]: Neon PostgreSQL Online
+        - generic [ref=f1e106]: "Engine: Auto Fallback"
+    - generic [ref=f1e110]:
+      - banner [ref=f1e111]:
+        - generic [ref=f1e112]:
+          - generic [ref=f1e113]: Command Center
+          - generic [ref=f1e114]: /
+          - generic [ref=f1e115]: History
+        - generic [ref=f1e116]:
+          - generic [ref=f1e117]:
+            - generic [ref=f1e121]: "AI Engine:"
+            - combobox "AI Engine:" [ref=f1e122] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=f1e123] [cursor=pointer]:
+            - generic [ref=f1e126]: Dark
+          - button "Export PDF" [ref=f1e127] [cursor=pointer]
+      - main [ref=f1e133]:
+        - generic [ref=f1e135]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=f1e136]
+          - paragraph [ref=f1e137]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=f1e171]:
+          - generic [ref=f1e172]:
+            - generic [ref=f1e175]:
+              - paragraph [ref=f1e176]: Projects
+              - generic [ref=f1e177]: "21"
+            - generic [ref=f1e184]:
+              - paragraph [ref=f1e185]: Site Audits
+              - generic [ref=f1e186]: "78"
+            - generic [ref=f1e194]:
+              - paragraph [ref=f1e195]: GEO Checks
+              - generic [ref=f1e196]: "28"
+            - generic [ref=f1e202]:
+              - combobox [ref=f1e203] [cursor=pointer]:
+                - option "All (21)" [selected]
+                - option "Iana"
+                - option "Claude.ai"
+                - option "ChatGPT"
+                - option "Claude"
+                - option "Prisma"
+                - option "Example"
+                - option "PulseAI Labs"
+                - option "rcet.org.in"
+                - option "arunachalacollege.com"
+                - option "Trifecta Command"
+                - option "vortexcapital.io"
+                - option "reelipse"
+                - option "infosys.com"
+                - option "cantra"
+                - option "Vercel"
+                - option "Wizi"
+                - option "google"
+                - option "Google"
+                - option "capestart.com"
+                - option "gruha"
+                - option "3dots.co"
+              - button "Refresh" [ref=f1e204] [cursor=pointer]
+          - generic [ref=f1e210]:
+            - generic [ref=f1e211]:
+              - generic [ref=f1e217]:
+                - heading "Iana" [level=2] [ref=f1e218]
+                - paragraph [ref=f1e219]: iana.org
+              - generic [ref=f1e220]:
+                - button "Run Unified Pipeline" [ref=f1e221] [cursor=pointer]
+                - generic [ref=f1e224]: 2 Audits • 0 GEO
+                - button "Export" [ref=f1e225] [cursor=pointer]
+                - button [ref=f1e229] [cursor=pointer]
+            - generic [ref=f1e233]:
+              - generic [ref=f1e234]:
+                - heading "Historical Score Trend (2 Audits)" [level=4] [ref=f1e235]
+                - generic [ref=f1e236]: Chronological progression
+              - generic [ref=f1e239]:
+                - list [ref=f1e241]:
+                  - listitem [ref=f1e242]:
+                    - img "AEO legend icon" [ref=f1e243]
+                    - text: AEO
+                  - listitem [ref=f1e245]:
+                    - img "GEO legend icon" [ref=f1e246]
+                    - text: GEO
+                  - listitem [ref=f1e248]:
+                    - img "SEO legend icon" [ref=f1e249]
+                    - text: SEO
+                - application [ref=f1e251]:
+                  - generic [ref=f1e274]:
+                    - generic [ref=f1e275]:
+                      - generic [ref=f1e276]: "#1 (03:47 PM)"
+                      - generic [ref=f1e278]: "#2 (04:30 PM)"
+                    - generic [ref=f1e280]:
+                      - generic [ref=f1e281]: "0"
+                      - generic [ref=f1e283]: "25"
+                      - generic [ref=f1e285]: "50"
+                      - generic [ref=f1e287]: "75"
+                      - generic [ref=f1e289]: "100"
+            - generic [ref=f1e291]:
+              - heading "Saved Audits" [level=3] [ref=f1e292]
+              - generic [ref=f1e293]:
+                - generic [ref=f1e295]:
+                  - button "https://iana.org/ • 11/30/2026, 4:30:05 PM SEO 56 Tech 74 AEO 24 GEO 38 Details" [ref=f1e296] [cursor=pointer]:
+                    - generic [ref=f1e297]:
+                      - paragraph [ref=f1e298]: https://iana.org/ • 11/30/2026, 4:30:05 PM
+                      - generic [ref=f1e299]:
+                        - generic [ref=f1e300]: SEO 56
+                        - generic [ref=f1e301]: Tech 74
+                        - generic [ref=f1e302]: AEO 24
+                        - generic [ref=f1e303]: GEO 38
+                    - generic [ref=f1e304]: Details
+                  - generic [ref=f1e308]:
+                    - button "Re-audit" [ref=f1e309] [cursor=pointer]
+                    - button [ref=f1e312] [cursor=pointer]
+                - generic [ref=f1e317]:
+                  - button "https://iana.org/ • 11/30/2026, 3:47:42 PM SEO 56 Tech 74 AEO 27 GEO 39 Details" [ref=f1e318] [cursor=pointer]:
+                    - generic [ref=f1e319]:
+                      - paragraph [ref=f1e320]: https://iana.org/ • 11/30/2026, 3:47:42 PM
+                      - generic [ref=f1e321]:
+                        - generic [ref=f1e322]: SEO 56
+                        - generic [ref=f1e323]: Tech 74
+                        - generic [ref=f1e324]: AEO 27
+                        - generic [ref=f1e325]: GEO 39
+                    - generic [ref=f1e326]: Details
+                  - generic [ref=f1e330]:
+                    - button "Re-audit" [ref=f1e331] [cursor=pointer]
+                    - button [ref=f1e334] [cursor=pointer]
+          - generic [ref=f1e338]:
+            - generic [ref=f1e339]:
+              - generic [ref=f1e345]:
+                - heading "Claude.ai" [level=2] [ref=f1e346]
+                - paragraph [ref=f1e347]: claude.ai
+              - generic [ref=f1e348]:
+                - button "Run Unified Pipeline" [ref=f1e349] [cursor=pointer]
+                - generic [ref=f1e352]: 1 Audits • 0 GEO
+                - button "Export" [ref=f1e353] [cursor=pointer]
+                - button [ref=f1e357] [cursor=pointer]
+            - generic [ref=f1e361]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e362]:
+              - heading "Saved Audits" [level=3] [ref=f1e363]
+              - generic [ref=f1e366]:
+                - button "https://claude.ai/new • 11/30/2026, 3:28:47 PM SEO 83 Tech 80 AEO 43 GEO 57 Details" [ref=f1e367] [cursor=pointer]:
+                  - generic [ref=f1e368]:
+                    - paragraph [ref=f1e369]: https://claude.ai/new • 11/30/2026, 3:28:47 PM
+                    - generic [ref=f1e370]:
+                      - generic [ref=f1e371]: SEO 83
+                      - generic [ref=f1e372]: Tech 80
+                      - generic [ref=f1e373]: AEO 43
+                      - generic [ref=f1e374]: GEO 57
+                  - generic [ref=f1e375]: Details
+                - generic [ref=f1e379]:
+                  - button "Re-audit" [ref=f1e380] [cursor=pointer]
+                  - button [ref=f1e383] [cursor=pointer]
+          - generic [ref=f1e387]:
+            - generic [ref=f1e388]:
+              - generic [ref=f1e394]:
+                - heading "ChatGPT" [level=2] [ref=f1e395]
+                - paragraph [ref=f1e396]: chatgpt.com
+              - generic [ref=f1e397]:
+                - button "Run Unified Pipeline" [ref=f1e398] [cursor=pointer]
+                - generic [ref=f1e401]: 2 Audits • 0 GEO
+                - button "Export" [ref=f1e402] [cursor=pointer]
+                - button [ref=f1e406] [cursor=pointer]
+            - generic [ref=f1e410]:
+              - generic [ref=f1e411]:
+                - heading "Historical Score Trend (2 Audits)" [level=4] [ref=f1e412]
+                - generic [ref=f1e413]: Chronological progression
+              - generic [ref=f1e416]:
+                - list [ref=f1e418]:
+                  - listitem [ref=f1e419]:
+                    - img "AEO legend icon" [ref=f1e420]
+                    - text: AEO
+                  - listitem [ref=f1e422]:
+                    - img "GEO legend icon" [ref=f1e423]
+                    - text: GEO
+                  - listitem [ref=f1e425]:
+                    - img "SEO legend icon" [ref=f1e426]
+                    - text: SEO
+                - application [ref=f1e428]:
+                  - generic [ref=f1e445]:
+                    - generic [ref=f1e446]:
+                      - generic [ref=f1e447]: "#1 (03:23 PM)"
+                      - generic [ref=f1e449]: "#2 (03:52 PM)"
+                    - generic [ref=f1e451]:
+                      - generic [ref=f1e452]: "0"
+                      - generic [ref=f1e454]: "25"
+                      - generic [ref=f1e456]: "50"
+                      - generic [ref=f1e458]: "75"
+                      - generic [ref=f1e460]: "100"
+            - generic [ref=f1e462]:
+              - heading "Saved Audits" [level=3] [ref=f1e463]
+              - generic [ref=f1e464]:
+                - generic [ref=f1e466]:
+                  - button "https://chatgpt.com/ • 11/30/2026, 3:52:04 PM SEO 72 Tech 95 AEO 42 GEO 33 Details" [ref=f1e467] [cursor=pointer]:
+                    - generic [ref=f1e468]:
+                      - paragraph [ref=f1e469]: https://chatgpt.com/ • 11/30/2026, 3:52:04 PM
+                      - generic [ref=f1e470]:
+                        - generic [ref=f1e471]: SEO 72
+                        - generic [ref=f1e472]: Tech 95
+                        - generic [ref=f1e473]: AEO 42
+                        - generic [ref=f1e474]: GEO 33
+                    - generic [ref=f1e475]: Details
+                  - generic [ref=f1e479]:
+                    - button "Re-audit" [ref=f1e480] [cursor=pointer]
+                    - button [ref=f1e483] [cursor=pointer]
+                - generic [ref=f1e488]:
+                  - button "https://chatgpt.com/ • 11/30/2026, 3:23:50 PM SEO 72 Tech 95 AEO 42 GEO 33 Details" [ref=f1e489] [cursor=pointer]:
+                    - generic [ref=f1e490]:
+                      - paragraph [ref=f1e491]: https://chatgpt.com/ • 11/30/2026, 3:23:50 PM
+                      - generic [ref=f1e492]:
+                        - generic [ref=f1e493]: SEO 72
+                        - generic [ref=f1e494]: Tech 95
+                        - generic [ref=f1e495]: AEO 42
+                        - generic [ref=f1e496]: GEO 33
+                    - generic [ref=f1e497]: Details
+                  - generic [ref=f1e501]:
+                    - button "Re-audit" [ref=f1e502] [cursor=pointer]
+                    - button [ref=f1e505] [cursor=pointer]
+          - generic [ref=f1e509]:
+            - generic [ref=f1e510]:
+              - generic [ref=f1e516]:
+                - heading "Claude" [level=2] [ref=f1e517]
+                - paragraph [ref=f1e518]: claude.com
+              - generic [ref=f1e519]:
+                - button "Run Unified Pipeline" [ref=f1e520] [cursor=pointer]
+                - generic [ref=f1e523]: 1 Audits • 0 GEO
+                - button "Export" [ref=f1e524] [cursor=pointer]
+                - button [ref=f1e528] [cursor=pointer]
+            - generic [ref=f1e532]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e533]:
+              - heading "Saved Audits" [level=3] [ref=f1e534]
+              - generic [ref=f1e537]:
+                - button "https://claude.com/ • 11/30/2026, 3:23:41 PM SEO 91 Tech 100 AEO 82 GEO 59 Details" [ref=f1e538] [cursor=pointer]:
+                  - generic [ref=f1e539]:
+                    - paragraph [ref=f1e540]: https://claude.com/ • 11/30/2026, 3:23:41 PM
+                    - generic [ref=f1e541]:
+                      - generic [ref=f1e542]: SEO 91
+                      - generic [ref=f1e543]: Tech 100
+                      - generic [ref=f1e544]: AEO 82
+                      - generic [ref=f1e545]: GEO 59
+                  - generic [ref=f1e546]: Details
+                - generic [ref=f1e550]:
+                  - button "Re-audit" [ref=f1e551] [cursor=pointer]
+                  - button [ref=f1e554] [cursor=pointer]
+          - generic [ref=f1e558]:
+            - generic [ref=f1e559]:
+              - generic [ref=f1e565]:
+                - heading "Prisma" [level=2] [ref=f1e566]
+                - paragraph [ref=f1e567]: prisma.io
+              - generic [ref=f1e568]:
+                - button "Run Unified Pipeline" [ref=f1e569] [cursor=pointer]
+                - generic [ref=f1e572]: 1 Audits • 0 GEO
+                - button "Export" [ref=f1e573] [cursor=pointer]
+                - button [ref=f1e577] [cursor=pointer]
+            - generic [ref=f1e581]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e582]:
+              - heading "Saved Audits" [level=3] [ref=f1e583]
+              - generic [ref=f1e586]:
+                - button "https://prisma.io/ • 11/30/2026, 1:49:17 PM SEO 90 Tech 0 AEO 83 GEO 91 Details" [ref=f1e587] [cursor=pointer]:
+                  - generic [ref=f1e588]:
+                    - paragraph [ref=f1e589]: https://prisma.io/ • 11/30/2026, 1:49:17 PM
+                    - generic [ref=f1e590]:
+                      - generic [ref=f1e591]: SEO 90
+                      - generic [ref=f1e592]: Tech 0
+                      - generic [ref=f1e593]: AEO 83
+                      - generic [ref=f1e594]: GEO 91
+                  - generic [ref=f1e595]: Details
+                - generic [ref=f1e599]:
+                  - button "Re-audit" [ref=f1e600] [cursor=pointer]
+                  - button [ref=f1e603] [cursor=pointer]
+          - generic [ref=f1e607]:
+            - generic [ref=f1e608]:
+              - generic [ref=f1e614]:
+                - heading "Example" [level=2] [ref=f1e615]
+                - paragraph [ref=f1e616]: example.com
+              - generic [ref=f1e617]:
+                - button "Run Unified Pipeline" [ref=f1e618] [cursor=pointer]
+                - generic [ref=f1e621]: 4 Audits • 0 GEO
+                - button "Export" [ref=f1e622] [cursor=pointer]
+                - button [ref=f1e626] [cursor=pointer]
+            - generic [ref=f1e630]:
+              - generic [ref=f1e631]:
+                - heading "Historical Score Trend (4 Audits)" [level=4] [ref=f1e632]
+                - generic [ref=f1e633]: Chronological progression
+              - generic [ref=f1e636]:
+                - list [ref=f1e638]:
+                  - listitem [ref=f1e639]:
+                    - img "AEO legend icon" [ref=f1e640]
+                    - text: AEO
+                  - listitem [ref=f1e642]:
+                    - img "GEO legend icon" [ref=f1e643]
+                    - text: GEO
+                  - listitem [ref=f1e645]:
+                    - img "SEO legend icon" [ref=f1e646]
+                    - text: SEO
+                - application [ref=f1e648]:
+                  - generic [ref=f1e680]:
+                    - generic [ref=f1e681]:
+                      - generic [ref=f1e682]: "#1 (01:48 PM)"
+                      - generic [ref=f1e684]: "#2 (03:12 PM)"
+                      - generic [ref=f1e686]: "#3 (03:47 PM)"
+                      - generic [ref=f1e688]: "#4 (04:31 PM)"
+                    - generic [ref=f1e690]:
+                      - generic [ref=f1e691]: "0"
+                      - generic [ref=f1e693]: "25"
+                      - generic [ref=f1e695]: "50"
+                      - generic [ref=f1e697]: "75"
+                      - generic [ref=f1e699]: "100"
+            - generic [ref=f1e701]:
+              - heading "Saved Audits" [level=3] [ref=f1e702]
+              - generic [ref=f1e703]:
+                - generic [ref=f1e705]:
+                  - button "https://example.com/ • 11/30/2026, 4:31:51 PM SEO 30 Tech 30 AEO 5 GEO 36 Details" [ref=f1e706] [cursor=pointer]:
+                    - generic [ref=f1e707]:
+                      - paragraph [ref=f1e708]: https://example.com/ • 11/30/2026, 4:31:51 PM
+                      - generic [ref=f1e709]:
+                        - generic [ref=f1e710]: SEO 30
+                        - generic [ref=f1e711]: Tech 30
+                        - generic [ref=f1e712]: AEO 5
+                        - generic [ref=f1e713]: GEO 36
+                    - generic [ref=f1e714]: Details
+                  - generic [ref=f1e718]:
+                    - button "Re-audit" [ref=f1e719] [cursor=pointer]
+                    - button [ref=f1e722] [cursor=pointer]
+                - generic [ref=f1e727]:
+                  - button "https://example.com/ • 11/30/2026, 3:47:42 PM SEO 30 Tech 30 AEO 5 GEO 37 Details" [ref=f1e728] [cursor=pointer]:
+                    - generic [ref=f1e729]:
+                      - paragraph [ref=f1e730]: https://example.com/ • 11/30/2026, 3:47:42 PM
+                      - generic [ref=f1e731]:
+                        - generic [ref=f1e732]: SEO 30
+                        - generic [ref=f1e733]: Tech 30
+                        - generic [ref=f1e734]: AEO 5
+                        - generic [ref=f1e735]: GEO 37
+                    - generic [ref=f1e736]: Details
+                  - generic [ref=f1e740]:
+                    - button "Re-audit" [ref=f1e741] [cursor=pointer]
+                    - button [ref=f1e744] [cursor=pointer]
+                - generic [ref=f1e749]:
+                  - button "https://example.com/ • 11/30/2026, 3:12:17 PM SEO 30 Tech 30 AEO 9 GEO 39 Details" [ref=f1e750] [cursor=pointer]:
+                    - generic [ref=f1e751]:
+                      - paragraph [ref=f1e752]: https://example.com/ • 11/30/2026, 3:12:17 PM
+                      - generic [ref=f1e753]:
+                        - generic [ref=f1e754]: SEO 30
+                        - generic [ref=f1e755]: Tech 30
+                        - generic [ref=f1e756]: AEO 9
+                        - generic [ref=f1e757]: GEO 39
+                    - generic [ref=f1e758]: Details
+                  - generic [ref=f1e762]:
+                    - button "Re-audit" [ref=f1e763] [cursor=pointer]
+                    - button [ref=f1e766] [cursor=pointer]
+                - generic [ref=f1e771]:
+                  - button "https://example.com/ • 11/30/2026, 1:48:09 PM SEO 40 Tech 0 AEO 2 GEO 36 Details" [ref=f1e772] [cursor=pointer]:
+                    - generic [ref=f1e773]:
+                      - paragraph [ref=f1e774]: https://example.com/ • 11/30/2026, 1:48:09 PM
+                      - generic [ref=f1e775]:
+                        - generic [ref=f1e776]: SEO 40
+                        - generic [ref=f1e777]: Tech 0
+                        - generic [ref=f1e778]: AEO 2
+                        - generic [ref=f1e779]: GEO 36
+                    - generic [ref=f1e780]: Details
+                  - generic [ref=f1e784]:
+                    - button "Re-audit" [ref=f1e785] [cursor=pointer]
+                    - button [ref=f1e788] [cursor=pointer]
+          - generic [ref=f1e792]:
+            - generic [ref=f1e793]:
+              - generic [ref=f1e799]:
+                - heading "PulseAI Labs" [level=2] [ref=f1e800]
+                - paragraph [ref=f1e801]: pulse-ai-test-seo.vercel.app
+              - generic [ref=f1e802]:
+                - button "Run Unified Pipeline" [ref=f1e803] [cursor=pointer]
+                - generic [ref=f1e806]: 6 Audits • 0 GEO
+                - button "Export" [ref=f1e807] [cursor=pointer]
+                - button [ref=f1e811] [cursor=pointer]
+            - generic [ref=f1e815]:
+              - generic [ref=f1e816]:
+                - heading "Historical Score Trend (6 Audits)" [level=4] [ref=f1e817]
+                - generic [ref=f1e818]: Chronological progression
+              - generic [ref=f1e821]:
+                - list [ref=f1e823]:
+                  - listitem [ref=f1e824]:
+                    - img "AEO legend icon" [ref=f1e825]
+                    - text: AEO
+                  - listitem [ref=f1e827]:
+                    - img "GEO legend icon" [ref=f1e828]
+                    - text: GEO
+                  - listitem [ref=f1e830]:
+                    - img "SEO legend icon" [ref=f1e831]
+                    - text: SEO
+                - application [ref=f1e833]:
+                  - generic [ref=f1e871]:
+                    - generic [ref=f1e872]:
+                      - generic [ref=f1e873]: "#1 (11:41 AM)"
+                      - generic [ref=f1e875]: "#2 (11:56 AM)"
+                      - generic [ref=f1e877]: "#3 (01:29 PM)"
+                      - generic [ref=f1e879]: "#4 (02:11 PM)"
+                      - generic [ref=f1e881]: "#5 (03:29 PM)"
+                      - generic [ref=f1e883]: "#6 (03:52 PM)"
+                    - generic [ref=f1e885]:
+                      - generic [ref=f1e886]: "0"
+                      - generic [ref=f1e888]: "25"
+                      - generic [ref=f1e890]: "50"
+                      - generic [ref=f1e892]: "75"
+                      - generic [ref=f1e894]: "100"
+            - generic [ref=f1e896]:
+              - heading "Saved Audits" [level=3] [ref=f1e897]
+              - generic [ref=f1e898]:
+                - generic [ref=f1e900]:
+                  - button "https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 3:52:17 PM SEO 49 Tech 70 AEO 39 GEO 75 Details" [ref=f1e901] [cursor=pointer]:
+                    - generic [ref=f1e902]:
+                      - paragraph [ref=f1e903]: https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 3:52:17 PM
+                      - generic [ref=f1e904]:
+                        - generic [ref=f1e905]: SEO 49
+                        - generic [ref=f1e906]: Tech 70
+                        - generic [ref=f1e907]: AEO 39
+                        - generic [ref=f1e908]: GEO 75
+                    - generic [ref=f1e909]: Details
+                  - generic [ref=f1e913]:
+                    - button "Re-audit" [ref=f1e914] [cursor=pointer]
+                    - button [ref=f1e917] [cursor=pointer]
+                - generic [ref=f1e922]:
+                  - button "https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 3:29:46 PM SEO 49 Tech 70 AEO 39 GEO 76 Details" [ref=f1e923] [cursor=pointer]:
+                    - generic [ref=f1e924]:
+                      - paragraph [ref=f1e925]: https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 3:29:46 PM
+                      - generic [ref=f1e926]:
+                        - generic [ref=f1e927]: SEO 49
+                        - generic [ref=f1e928]: Tech 70
+                        - generic [ref=f1e929]: AEO 39
+                        - generic [ref=f1e930]: GEO 76
+                    - generic [ref=f1e931]: Details
+                  - generic [ref=f1e935]:
+                    - button "Re-audit" [ref=f1e936] [cursor=pointer]
+                    - button [ref=f1e939] [cursor=pointer]
+                - generic [ref=f1e944]:
+                  - button "https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 2:11:48 PM SEO 60 Tech 0 AEO 19 GEO 62 Details" [ref=f1e945] [cursor=pointer]:
+                    - generic [ref=f1e946]:
+                      - paragraph [ref=f1e947]: https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 2:11:48 PM
+                      - generic [ref=f1e948]:
+                        - generic [ref=f1e949]: SEO 60
+                        - generic [ref=f1e950]: Tech 0
+                        - generic [ref=f1e951]: AEO 19
+                        - generic [ref=f1e952]: GEO 62
+                    - generic [ref=f1e953]: Details
+                  - generic [ref=f1e957]:
+                    - button "Re-audit" [ref=f1e958] [cursor=pointer]
+                    - button [ref=f1e961] [cursor=pointer]
+                - generic [ref=f1e966]:
+                  - button "https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 1:29:19 PM SEO 60 Tech 0 AEO 16 GEO 62 Details" [ref=f1e967] [cursor=pointer]:
+                    - generic [ref=f1e968]:
+                      - paragraph [ref=f1e969]: https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 1:29:19 PM
+                      - generic [ref=f1e970]:
+                        - generic [ref=f1e971]: SEO 60
+                        - generic [ref=f1e972]: Tech 0
+                        - generic [ref=f1e973]: AEO 16
+                        - generic [ref=f1e974]: GEO 62
+                    - generic [ref=f1e975]: Details
+                  - generic [ref=f1e979]:
+                    - button "Re-audit" [ref=f1e980] [cursor=pointer]
+                    - button [ref=f1e983] [cursor=pointer]
+                - generic [ref=f1e988]:
+                  - button "https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 11:56:04 AM SEO 60 Tech 0 AEO 16 GEO 66 Details" [ref=f1e989] [cursor=pointer]:
+                    - generic [ref=f1e990]:
+                      - paragraph [ref=f1e991]: https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 11:56:04 AM
+                      - generic [ref=f1e992]:
+                        - generic [ref=f1e993]: SEO 60
+                        - generic [ref=f1e994]: Tech 0
+                        - generic [ref=f1e995]: AEO 16
+                        - generic [ref=f1e996]: GEO 66
+                    - generic [ref=f1e997]: Details
+                  - generic [ref=f1e1001]:
+                    - button "Re-audit" [ref=f1e1002] [cursor=pointer]
+                    - button [ref=f1e1005] [cursor=pointer]
+                - generic [ref=f1e1010]:
+                  - button "https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 11:41:54 AM SEO 60 Tech 0 AEO 30 GEO 65 Details" [ref=f1e1011] [cursor=pointer]:
+                    - generic [ref=f1e1012]:
+                      - paragraph [ref=f1e1013]: https://pulse-ai-test-seo.vercel.app/ • 11/30/2026, 11:41:54 AM
+                      - generic [ref=f1e1014]:
+                        - generic [ref=f1e1015]: SEO 60
+                        - generic [ref=f1e1016]: Tech 0
+                        - generic [ref=f1e1017]: AEO 30
+                        - generic [ref=f1e1018]: GEO 65
+                    - generic [ref=f1e1019]: Details
+                  - generic [ref=f1e1023]:
+                    - button "Re-audit" [ref=f1e1024] [cursor=pointer]
+                    - button [ref=f1e1027] [cursor=pointer]
+          - generic [ref=f1e1031]:
+            - generic [ref=f1e1032]:
+              - generic [ref=f1e1038]:
+                - heading "rcet.org.in" [level=2] [ref=f1e1039]
+                - paragraph [ref=f1e1040]: rcet.org.in
+              - generic [ref=f1e1041]:
+                - button "Run Unified Pipeline" [ref=f1e1042] [cursor=pointer]
+                - generic [ref=f1e1045]: 3 Audits • 0 GEO
+                - button "Export" [ref=f1e1046] [cursor=pointer]
+                - button [ref=f1e1050] [cursor=pointer]
+            - generic [ref=f1e1054]:
+              - generic [ref=f1e1055]:
+                - heading "Historical Score Trend (3 Audits)" [level=4] [ref=f1e1056]
+                - generic [ref=f1e1057]: Chronological progression
+              - generic [ref=f1e1060]:
+                - list [ref=f1e1062]:
+                  - listitem [ref=f1e1063]:
+                    - img "AEO legend icon" [ref=f1e1064]
+                    - text: AEO
+                  - listitem [ref=f1e1066]:
+                    - img "GEO legend icon" [ref=f1e1067]
+                    - text: GEO
+                  - listitem [ref=f1e1069]:
+                    - img "SEO legend icon" [ref=f1e1070]
+                    - text: SEO
+                - application [ref=f1e1072]:
+                  - generic [ref=f1e1092]:
+                    - generic [ref=f1e1093]:
+                      - generic [ref=f1e1094]: "#1 (05:31 PM)"
+                      - generic [ref=f1e1096]: "#2 (05:34 PM)"
+                      - generic [ref=f1e1098]: "#3 (05:34 PM)"
+                    - generic [ref=f1e1100]:
+                      - generic [ref=f1e1101]: "0"
+                      - generic [ref=f1e1103]: "25"
+                      - generic [ref=f1e1105]: "50"
+                      - generic [ref=f1e1107]: "75"
+                      - generic [ref=f1e1109]: "100"
+            - generic [ref=f1e1111]:
+              - heading "Saved Audits" [level=3] [ref=f1e1112]
+              - generic [ref=f1e1113]:
+                - generic [ref=f1e1115]:
+                  - button "https://www.rcet.org.in/ • 11/27/2026, 5:34:33 PM SEO 65 Tech 0 AEO 100 GEO 65 Details" [ref=f1e1116] [cursor=pointer]:
+                    - generic [ref=f1e1117]:
+                      - paragraph [ref=f1e1118]: https://www.rcet.org.in/ • 11/27/2026, 5:34:33 PM
+                      - generic [ref=f1e1119]:
+                        - generic [ref=f1e1120]: SEO 65
+                        - generic [ref=f1e1121]: Tech 0
+                        - generic [ref=f1e1122]: AEO 100
+                        - generic [ref=f1e1123]: GEO 65
+                    - generic [ref=f1e1124]: Details
+                  - generic [ref=f1e1128]:
+                    - button "Re-audit" [ref=f1e1129] [cursor=pointer]
+                    - button [ref=f1e1132] [cursor=pointer]
+                - generic [ref=f1e1137]:
+                  - button "https://www.rcet.org.in/ • 11/27/2026, 5:34:22 PM SEO 65 Tech 0 AEO 100 GEO 65 Details" [ref=f1e1138] [cursor=pointer]:
+                    - generic [ref=f1e1139]:
+                      - paragraph [ref=f1e1140]: https://www.rcet.org.in/ • 11/27/2026, 5:34:22 PM
+                      - generic [ref=f1e1141]:
+                        - generic [ref=f1e1142]: SEO 65
+                        - generic [ref=f1e1143]: Tech 0
+                        - generic [ref=f1e1144]: AEO 100
+                        - generic [ref=f1e1145]: GEO 65
+                    - generic [ref=f1e1146]: Details
+                  - generic [ref=f1e1150]:
+                    - button "Re-audit" [ref=f1e1151] [cursor=pointer]
+                    - button [ref=f1e1154] [cursor=pointer]
+                - generic [ref=f1e1159]:
+                  - button "https://www.rcet.org.in/ • 11/27/2026, 5:31:45 PM SEO 65 Tech 0 AEO 100 GEO 65 Details" [ref=f1e1160] [cursor=pointer]:
+                    - generic [ref=f1e1161]:
+                      - paragraph [ref=f1e1162]: https://www.rcet.org.in/ • 11/27/2026, 5:31:45 PM
+                      - generic [ref=f1e1163]:
+                        - generic [ref=f1e1164]: SEO 65
+                        - generic [ref=f1e1165]: Tech 0
+                        - generic [ref=f1e1166]: AEO 100
+                        - generic [ref=f1e1167]: GEO 65
+                    - generic [ref=f1e1168]: Details
+                  - generic [ref=f1e1172]:
+                    - button "Re-audit" [ref=f1e1173] [cursor=pointer]
+                    - button [ref=f1e1176] [cursor=pointer]
+          - generic [ref=f1e1180]:
+            - generic [ref=f1e1181]:
+              - generic [ref=f1e1187]:
+                - heading "arunachalacollege.com" [level=2] [ref=f1e1188]
+                - paragraph [ref=f1e1189]: arunachalacollege.com
+              - generic [ref=f1e1190]:
+                - button "Run Unified Pipeline" [ref=f1e1191] [cursor=pointer]
+                - generic [ref=f1e1194]: 7 Audits • 1 GEO
+                - button "Export" [ref=f1e1195] [cursor=pointer]
+                - button [ref=f1e1199] [cursor=pointer]
+            - generic [ref=f1e1203]:
+              - generic [ref=f1e1204]:
+                - heading "Historical Score Trend (7 Audits)" [level=4] [ref=f1e1205]
+                - generic [ref=f1e1206]: Chronological progression
+              - generic [ref=f1e1209]:
+                - list [ref=f1e1211]:
+                  - listitem [ref=f1e1212]:
+                    - img "AEO legend icon" [ref=f1e1213]
+                    - text: AEO
+                  - listitem [ref=f1e1215]:
+                    - img "GEO legend icon" [ref=f1e1216]
+                    - text: GEO
+                  - listitem [ref=f1e1218]:
+                    - img "SEO legend icon" [ref=f1e1219]
+                    - text: SEO
+                - application [ref=f1e1221]:
+                  - generic [ref=f1e1259]:
+                    - generic [ref=f1e1260]:
+                      - generic [ref=f1e1261]: "#1 (03:46 PM)"
+                      - generic [ref=f1e1263]: "#2 (03:49 PM)"
+                      - generic [ref=f1e1265]: "#3 (05:31 PM)"
+                      - generic [ref=f1e1267]: "#4 (05:34 PM)"
+                      - generic [ref=f1e1269]: "#5 (05:34 PM)"
+                      - generic [ref=f1e1271]: "#7 (06:04 PM)"
+                    - generic [ref=f1e1273]:
+                      - generic [ref=f1e1274]: "0"
+                      - generic [ref=f1e1276]: "25"
+                      - generic [ref=f1e1278]: "50"
+                      - generic [ref=f1e1280]: "75"
+                      - generic [ref=f1e1282]: "100"
+            - generic [ref=f1e1284]:
+              - heading "Saved Audits" [level=3] [ref=f1e1285]
+              - generic [ref=f1e1286]:
+                - generic [ref=f1e1288]:
+                  - button "https://www.arunachalacollege.com/ai_data_science.php • 11/27/2026, 6:04:10 PM SEO 60 Tech 0 AEO 30 GEO 65 Details" [ref=f1e1289] [cursor=pointer]:
+                    - generic [ref=f1e1290]:
+                      - paragraph [ref=f1e1291]: https://www.arunachalacollege.com/ai_data_science.php • 11/27/2026, 6:04:10 PM
+                      - generic [ref=f1e1292]:
+                        - generic [ref=f1e1293]: SEO 60
+                        - generic [ref=f1e1294]: Tech 0
+                        - generic [ref=f1e1295]: AEO 30
+                        - generic [ref=f1e1296]: GEO 65
+                    - generic [ref=f1e1297]: Details
+                  - generic [ref=f1e1301]:
+                    - button "Re-audit" [ref=f1e1302] [cursor=pointer]
+                    - button [ref=f1e1305] [cursor=pointer]
+                - generic [ref=f1e1310]:
+                  - button "https://www.arunachalacollege.com/departments/mca/vision.php • 11/27/2026, 5:34:52 PM SEO 80 Tech 0 AEO 30 GEO 65 Details" [ref=f1e1311] [cursor=pointer]:
+                    - generic [ref=f1e1312]:
+                      - paragraph [ref=f1e1313]: https://www.arunachalacollege.com/departments/mca/vision.php • 11/27/2026, 5:34:52 PM
+                      - generic [ref=f1e1314]:
+                        - generic [ref=f1e1315]: SEO 80
+                        - generic [ref=f1e1316]: Tech 0
+                        - generic [ref=f1e1317]: AEO 30
+                        - generic [ref=f1e1318]: GEO 65
+                    - generic [ref=f1e1319]: Details
+                  - generic [ref=f1e1323]:
+                    - button "Re-audit" [ref=f1e1324] [cursor=pointer]
+                    - button [ref=f1e1327] [cursor=pointer]
+                - generic [ref=f1e1332]:
+                  - button "https://www.arunachalacollege.com/ • 11/27/2026, 5:34:34 PM SEO 65 Tech 0 AEO 70 GEO 65 Details" [ref=f1e1333] [cursor=pointer]:
+                    - generic [ref=f1e1334]:
+                      - paragraph [ref=f1e1335]: https://www.arunachalacollege.com/ • 11/27/2026, 5:34:34 PM
+                      - generic [ref=f1e1336]:
+                        - generic [ref=f1e1337]: SEO 65
+                        - generic [ref=f1e1338]: Tech 0
+                        - generic [ref=f1e1339]: AEO 70
+                        - generic [ref=f1e1340]: GEO 65
+                    - generic [ref=f1e1341]: Details
+                  - generic [ref=f1e1345]:
+                    - button "Re-audit" [ref=f1e1346] [cursor=pointer]
+                    - button [ref=f1e1349] [cursor=pointer]
+                - generic [ref=f1e1354]:
+                  - button "https://www.arunachalacollege.com/ • 11/27/2026, 5:34:23 PM SEO 65 Tech 0 AEO 70 GEO 65 Details" [ref=f1e1355] [cursor=pointer]:
+                    - generic [ref=f1e1356]:
+                      - paragraph [ref=f1e1357]: https://www.arunachalacollege.com/ • 11/27/2026, 5:34:23 PM
+                      - generic [ref=f1e1358]:
+                        - generic [ref=f1e1359]: SEO 65
+                        - generic [ref=f1e1360]: Tech 0
+                        - generic [ref=f1e1361]: AEO 70
+                        - generic [ref=f1e1362]: GEO 65
+                    - generic [ref=f1e1363]: Details
+                  - generic [ref=f1e1367]:
+                    - button "Re-audit" [ref=f1e1368] [cursor=pointer]
+                    - button [ref=f1e1371] [cursor=pointer]
+                - generic [ref=f1e1376]:
+                  - button "https://www.arunachalacollege.com/ • 11/27/2026, 5:31:46 PM SEO 65 Tech 0 AEO 70 GEO 65 Details" [ref=f1e1377] [cursor=pointer]:
+                    - generic [ref=f1e1378]:
+                      - paragraph [ref=f1e1379]: https://www.arunachalacollege.com/ • 11/27/2026, 5:31:46 PM
+                      - generic [ref=f1e1380]:
+                        - generic [ref=f1e1381]: SEO 65
+                        - generic [ref=f1e1382]: Tech 0
+                        - generic [ref=f1e1383]: AEO 70
+                        - generic [ref=f1e1384]: GEO 65
+                    - generic [ref=f1e1385]: Details
+                  - generic [ref=f1e1389]:
+                    - button "Re-audit" [ref=f1e1390] [cursor=pointer]
+                    - button [ref=f1e1393] [cursor=pointer]
+                - generic [ref=f1e1398]:
+                  - button "https://www.arunachalacollege.com/departments/mca/vision.php • 11/27/2026, 3:49:49 PM SEO 80 Tech 0 AEO 30 GEO 65 Details" [ref=f1e1399] [cursor=pointer]:
+                    - generic [ref=f1e1400]:
+                      - paragraph [ref=f1e1401]: https://www.arunachalacollege.com/departments/mca/vision.php • 11/27/2026, 3:49:49 PM
+                      - generic [ref=f1e1402]:
+                        - generic [ref=f1e1403]: SEO 80
+                        - generic [ref=f1e1404]: Tech 0
+                        - generic [ref=f1e1405]: AEO 30
+                        - generic [ref=f1e1406]: GEO 65
+                    - generic [ref=f1e1407]: Details
+                  - generic [ref=f1e1411]:
+                    - button "Re-audit" [ref=f1e1412] [cursor=pointer]
+                    - button [ref=f1e1415] [cursor=pointer]
+                - generic [ref=f1e1420]:
+                  - button "https://www.arunachalacollege.com/ • 11/27/2026, 3:46:09 PM SEO 65 Tech 0 AEO 70 GEO 65 Details" [ref=f1e1421] [cursor=pointer]:
+                    - generic [ref=f1e1422]:
+                      - paragraph [ref=f1e1423]: https://www.arunachalacollege.com/ • 11/27/2026, 3:46:09 PM
+                      - generic [ref=f1e1424]:
+                        - generic [ref=f1e1425]: SEO 65
+                        - generic [ref=f1e1426]: Tech 0
+                        - generic [ref=f1e1427]: AEO 70
+                        - generic [ref=f1e1428]: GEO 65
+                    - generic [ref=f1e1429]: Details
+                  - generic [ref=f1e1433]:
+                    - button "Re-audit" [ref=f1e1434] [cursor=pointer]
+                    - button [ref=f1e1437] [cursor=pointer]
+            - generic [ref=f1e1441]:
+              - heading "GEO Citation History" [level=3] [ref=f1e1442]
+              - generic [ref=f1e1445]:
+                - button "\"the number one women engineering college in tamil nadu\" 11/27/2026, 4:59:02 PM Not Cited neutral" [ref=f1e1446] [cursor=pointer]:
+                  - generic [ref=f1e1447]:
+                    - paragraph [ref=f1e1448]: "\"the number one women engineering college in tamil nadu\""
+                    - paragraph [ref=f1e1449]: 11/27/2026, 4:59:02 PM
+                  - generic [ref=f1e1450]:
+                    - generic [ref=f1e1451]: Not Cited
+                    - generic [ref=f1e1452]: neutral
+                - button [ref=f1e1453] [cursor=pointer]
+          - generic [ref=f1e1457]:
+            - generic [ref=f1e1458]:
+              - generic [ref=f1e1464]:
+                - heading "Trifecta Command" [level=2] [ref=f1e1465]
+                - paragraph [ref=f1e1466]: seo-aeo-geo-app.vercel.app
+              - generic [ref=f1e1467]:
+                - button "Run Unified Pipeline" [ref=f1e1468] [cursor=pointer]
+                - generic [ref=f1e1471]: 1 Audits • 0 GEO
+                - button "Export" [ref=f1e1472] [cursor=pointer]
+                - button [ref=f1e1476] [cursor=pointer]
+            - generic [ref=f1e1480]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e1481]:
+              - heading "Saved Audits" [level=3] [ref=f1e1482]
+              - generic [ref=f1e1485]:
+                - button "https://seo-aeo-geo-app.vercel.app/ • 11/27/2026, 11:29:39 AM SEO 85 Tech 0 AEO 30 GEO 30 Details" [ref=f1e1486] [cursor=pointer]:
+                  - generic [ref=f1e1487]:
+                    - paragraph [ref=f1e1488]: https://seo-aeo-geo-app.vercel.app/ • 11/27/2026, 11:29:39 AM
+                    - generic [ref=f1e1489]:
+                      - generic [ref=f1e1490]: SEO 85
+                      - generic [ref=f1e1491]: Tech 0
+                      - generic [ref=f1e1492]: AEO 30
+                      - generic [ref=f1e1493]: GEO 30
+                  - generic [ref=f1e1494]: Details
+                - generic [ref=f1e1498]:
+                  - button "Re-audit" [ref=f1e1499] [cursor=pointer]
+                  - button [ref=f1e1502] [cursor=pointer]
+          - generic [ref=f1e1506]:
+            - generic [ref=f1e1507]:
+              - generic [ref=f1e1513]:
+                - heading "vortexcapital.io" [level=2] [ref=f1e1514]
+                - paragraph [ref=f1e1515]: vortexcapital.io
+              - generic [ref=f1e1516]:
+                - button "Run Unified Pipeline" [ref=f1e1517] [cursor=pointer]
+                - generic [ref=f1e1520]: 2 Audits • 0 GEO
+                - button "Export" [ref=f1e1521] [cursor=pointer]
+                - button [ref=f1e1525] [cursor=pointer]
+            - generic [ref=f1e1529]:
+              - generic [ref=f1e1530]:
+                - heading "Historical Score Trend (2 Audits)" [level=4] [ref=f1e1531]
+                - generic [ref=f1e1532]: Chronological progression
+              - generic [ref=f1e1535]:
+                - list [ref=f1e1537]:
+                  - listitem [ref=f1e1538]:
+                    - img "AEO legend icon" [ref=f1e1539]
+                    - text: AEO
+                  - listitem [ref=f1e1541]:
+                    - img "GEO legend icon" [ref=f1e1542]
+                    - text: GEO
+                  - listitem [ref=f1e1544]:
+                    - img "SEO legend icon" [ref=f1e1545]
+                    - text: SEO
+                - application [ref=f1e1547]:
+                  - generic [ref=f1e1564]:
+                    - generic [ref=f1e1565]:
+                      - generic [ref=f1e1566]: "#1 (10:11 AM)"
+                      - generic [ref=f1e1568]: "#2 (10:12 AM)"
+                    - generic [ref=f1e1570]:
+                      - generic [ref=f1e1571]: "0"
+                      - generic [ref=f1e1573]: "25"
+                      - generic [ref=f1e1575]: "50"
+                      - generic [ref=f1e1577]: "75"
+                      - generic [ref=f1e1579]: "100"
+            - generic [ref=f1e1581]:
+              - heading "Saved Audits" [level=3] [ref=f1e1582]
+              - generic [ref=f1e1583]:
+                - generic [ref=f1e1585]:
+                  - button "https://www.vortexcapital.io/ • 11/24/2026, 10:12:48 AM SEO 65 Tech 0 AEO 30 GEO 65 Details" [ref=f1e1586] [cursor=pointer]:
+                    - generic [ref=f1e1587]:
+                      - paragraph [ref=f1e1588]: https://www.vortexcapital.io/ • 11/24/2026, 10:12:48 AM
+                      - generic [ref=f1e1589]:
+                        - generic [ref=f1e1590]: SEO 65
+                        - generic [ref=f1e1591]: Tech 0
+                        - generic [ref=f1e1592]: AEO 30
+                        - generic [ref=f1e1593]: GEO 65
+                    - generic [ref=f1e1594]: Details
+                  - generic [ref=f1e1598]:
+                    - button "Re-audit" [ref=f1e1599] [cursor=pointer]
+                    - button [ref=f1e1602] [cursor=pointer]
+                - generic [ref=f1e1607]:
+                  - button "https://www.vortexcapital.io/ • 11/24/2026, 10:11:36 AM SEO 65 Tech 0 AEO 30 GEO 65 Details" [ref=f1e1608] [cursor=pointer]:
+                    - generic [ref=f1e1609]:
+                      - paragraph [ref=f1e1610]: https://www.vortexcapital.io/ • 11/24/2026, 10:11:36 AM
+                      - generic [ref=f1e1611]:
+                        - generic [ref=f1e1612]: SEO 65
+                        - generic [ref=f1e1613]: Tech 0
+                        - generic [ref=f1e1614]: AEO 30
+                        - generic [ref=f1e1615]: GEO 65
+                    - generic [ref=f1e1616]: Details
+                  - generic [ref=f1e1620]:
+                    - button "Re-audit" [ref=f1e1621] [cursor=pointer]
+                    - button [ref=f1e1624] [cursor=pointer]
+          - generic [ref=f1e1628]:
+            - generic [ref=f1e1629]:
+              - generic [ref=f1e1635]:
+                - heading "reelipse" [level=2] [ref=f1e1636]
+                - paragraph [ref=f1e1637]: reelipse.com
+              - generic [ref=f1e1638]:
+                - button "Run Unified Pipeline" [ref=f1e1639] [cursor=pointer]
+                - generic [ref=f1e1642]: 1 Audits • 0 GEO
+                - button "Export" [ref=f1e1643] [cursor=pointer]
+                - button [ref=f1e1647] [cursor=pointer]
+            - generic [ref=f1e1651]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e1652]:
+              - heading "Saved Audits" [level=3] [ref=f1e1653]
+              - generic [ref=f1e1656]:
+                - button "https://reelipse.com/ • 11/23/2026, 11:38:15 PM SEO 65 Tech 0 AEO 100 GEO 100 Details" [ref=f1e1657] [cursor=pointer]:
+                  - generic [ref=f1e1658]:
+                    - paragraph [ref=f1e1659]: https://reelipse.com/ • 11/23/2026, 11:38:15 PM
+                    - generic [ref=f1e1660]:
+                      - generic [ref=f1e1661]: SEO 65
+                      - generic [ref=f1e1662]: Tech 0
+                      - generic [ref=f1e1663]: AEO 100
+                      - generic [ref=f1e1664]: GEO 100
+                  - generic [ref=f1e1665]: Details
+                - generic [ref=f1e1669]:
+                  - button "Re-audit" [ref=f1e1670] [cursor=pointer]
+                  - button [ref=f1e1673] [cursor=pointer]
+          - generic [ref=f1e1677]:
+            - generic [ref=f1e1678]:
+              - generic [ref=f1e1684]:
+                - heading "infosys.com" [level=2] [ref=f1e1685]
+                - paragraph [ref=f1e1686]: infosys.com
+              - generic [ref=f1e1687]:
+                - button "Run Unified Pipeline" [ref=f1e1688] [cursor=pointer]
+                - generic [ref=f1e1691]: 3 Audits • 3 GEO
+                - button "Export" [ref=f1e1692] [cursor=pointer]
+                - button [ref=f1e1696] [cursor=pointer]
+            - generic [ref=f1e1700]:
+              - generic [ref=f1e1701]:
+                - heading "Historical Score Trend (3 Audits)" [level=4] [ref=f1e1702]
+                - generic [ref=f1e1703]: Chronological progression
+              - generic [ref=f1e1706]:
+                - list [ref=f1e1708]:
+                  - listitem [ref=f1e1709]:
+                    - img "AEO legend icon" [ref=f1e1710]
+                    - text: AEO
+                  - listitem [ref=f1e1712]:
+                    - img "GEO legend icon" [ref=f1e1713]
+                    - text: GEO
+                  - listitem [ref=f1e1715]:
+                    - img "SEO legend icon" [ref=f1e1716]
+                    - text: SEO
+                - application [ref=f1e1718]:
+                  - generic [ref=f1e1741]:
+                    - generic [ref=f1e1742]:
+                      - generic [ref=f1e1743]: "#1 (05:01 PM)"
+                      - generic [ref=f1e1745]: "#2 (06:09 PM)"
+                      - generic [ref=f1e1747]: "#3 (06:09 PM)"
+                    - generic [ref=f1e1749]:
+                      - generic [ref=f1e1750]: "0"
+                      - generic [ref=f1e1752]: "25"
+                      - generic [ref=f1e1754]: "50"
+                      - generic [ref=f1e1756]: "75"
+                      - generic [ref=f1e1758]: "100"
+            - generic [ref=f1e1760]:
+              - heading "Saved Audits" [level=3] [ref=f1e1761]
+              - generic [ref=f1e1762]:
+                - generic [ref=f1e1764]:
+                  - button "https://www.infosys.com/services/application-modernization.html • 11/23/2026, 6:09:25 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e1765] [cursor=pointer]:
+                    - generic [ref=f1e1766]:
+                      - paragraph [ref=f1e1767]: https://www.infosys.com/services/application-modernization.html • 11/23/2026, 6:09:25 PM
+                      - generic [ref=f1e1768]:
+                        - generic [ref=f1e1769]: SEO 85
+                        - generic [ref=f1e1770]: Tech 0
+                        - generic [ref=f1e1771]: AEO 100
+                        - generic [ref=f1e1772]: GEO 65
+                    - generic [ref=f1e1773]: Details
+                  - generic [ref=f1e1777]:
+                    - button "Re-audit" [ref=f1e1778] [cursor=pointer]
+                    - button [ref=f1e1781] [cursor=pointer]
+                - generic [ref=f1e1786]:
+                  - button "https://www.infosys.com/services/application-modernization.html • 11/23/2026, 6:09:17 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e1787] [cursor=pointer]:
+                    - generic [ref=f1e1788]:
+                      - paragraph [ref=f1e1789]: https://www.infosys.com/services/application-modernization.html • 11/23/2026, 6:09:17 PM
+                      - generic [ref=f1e1790]:
+                        - generic [ref=f1e1791]: SEO 85
+                        - generic [ref=f1e1792]: Tech 0
+                        - generic [ref=f1e1793]: AEO 100
+                        - generic [ref=f1e1794]: GEO 65
+                    - generic [ref=f1e1795]: Details
+                  - generic [ref=f1e1799]:
+                    - button "Re-audit" [ref=f1e1800] [cursor=pointer]
+                    - button [ref=f1e1803] [cursor=pointer]
+                - generic [ref=f1e1808]:
+                  - button "https://www.infosys.com/ • 11/23/2026, 5:01:11 PM SEO 85 Tech 0 AEO 30 GEO 65 Details" [ref=f1e1809] [cursor=pointer]:
+                    - generic [ref=f1e1810]:
+                      - paragraph [ref=f1e1811]: https://www.infosys.com/ • 11/23/2026, 5:01:11 PM
+                      - generic [ref=f1e1812]:
+                        - generic [ref=f1e1813]: SEO 85
+                        - generic [ref=f1e1814]: Tech 0
+                        - generic [ref=f1e1815]: AEO 30
+                        - generic [ref=f1e1816]: GEO 65
+                    - generic [ref=f1e1817]: Details
+                  - generic [ref=f1e1821]:
+                    - button "Re-audit" [ref=f1e1822] [cursor=pointer]
+                    - button [ref=f1e1825] [cursor=pointer]
+            - generic [ref=f1e1829]:
+              - heading "GEO Citation History" [level=3] [ref=f1e1830]
+              - generic [ref=f1e1831]:
+                - generic [ref=f1e1833]:
+                  - button "\"Leading enterprise AI consulting firms\" 11/23/2026, 4:24:41 PM Cited positive" [ref=f1e1834] [cursor=pointer]:
+                    - generic [ref=f1e1835]:
+                      - paragraph [ref=f1e1836]: "\"Leading enterprise AI consulting firms\""
+                      - paragraph [ref=f1e1837]: 11/23/2026, 4:24:41 PM
+                    - generic [ref=f1e1838]:
+                      - generic [ref=f1e1839]: Cited
+                      - generic [ref=f1e1840]: positive
+                  - button [ref=f1e1841] [cursor=pointer]
+                - generic [ref=f1e1846]:
+                  - button "\"Top MVP development agencies for startups\" 11/23/2026, 4:23:33 PM Not Cited neutral" [ref=f1e1847] [cursor=pointer]:
+                    - generic [ref=f1e1848]:
+                      - paragraph [ref=f1e1849]: "\"Top MVP development agencies for startups\""
+                      - paragraph [ref=f1e1850]: 11/23/2026, 4:23:33 PM
+                    - generic [ref=f1e1851]:
+                      - generic [ref=f1e1852]: Not Cited
+                      - generic [ref=f1e1853]: neutral
+                  - button [ref=f1e1854] [cursor=pointer]
+                - generic [ref=f1e1859]:
+                  - button "\"Best AI automation and custom software engineering companies in India\" 11/23/2026, 4:22:56 PM Cited positive" [ref=f1e1860] [cursor=pointer]:
+                    - generic [ref=f1e1861]:
+                      - paragraph [ref=f1e1862]: "\"Best AI automation and custom software engineering companies in India\""
+                      - paragraph [ref=f1e1863]: 11/23/2026, 4:22:56 PM
+                    - generic [ref=f1e1864]:
+                      - generic [ref=f1e1865]: Cited
+                      - generic [ref=f1e1866]: positive
+                  - button [ref=f1e1867] [cursor=pointer]
+          - generic [ref=f1e1871]:
+            - generic [ref=f1e1872]:
+              - generic [ref=f1e1878]:
+                - heading "cantra" [level=2] [ref=f1e1879]
+                - paragraph [ref=f1e1880]: cantracare.com
+              - generic [ref=f1e1881]:
+                - button "Run Unified Pipeline" [ref=f1e1882] [cursor=pointer]
+                - generic [ref=f1e1885]: 1 Audits • 0 GEO
+                - button "Export" [ref=f1e1886] [cursor=pointer]
+                - button [ref=f1e1890] [cursor=pointer]
+            - generic [ref=f1e1894]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e1895]:
+              - heading "Saved Audits" [level=3] [ref=f1e1896]
+              - generic [ref=f1e1899]:
+                - button "https://www.cantracare.com/ • 11/22/2026, 10:02:39 PM SEO 100 Tech 0 AEO 100 GEO 65 Details" [ref=f1e1900] [cursor=pointer]:
+                  - generic [ref=f1e1901]:
+                    - paragraph [ref=f1e1902]: https://www.cantracare.com/ • 11/22/2026, 10:02:39 PM
+                    - generic [ref=f1e1903]:
+                      - generic [ref=f1e1904]: SEO 100
+                      - generic [ref=f1e1905]: Tech 0
+                      - generic [ref=f1e1906]: AEO 100
+                      - generic [ref=f1e1907]: GEO 65
+                  - generic [ref=f1e1908]: Details
+                - generic [ref=f1e1912]:
+                  - button "Re-audit" [ref=f1e1913] [cursor=pointer]
+                  - button [ref=f1e1916] [cursor=pointer]
+          - generic [ref=f1e1920]:
+            - generic [ref=f1e1921]:
+              - generic [ref=f1e1927]:
+                - heading "Vercel" [level=2] [ref=f1e1928]
+                - paragraph [ref=f1e1929]: vercel.com
+              - generic [ref=f1e1930]:
+                - button "Run Unified Pipeline" [ref=f1e1931] [cursor=pointer]
+                - generic [ref=f1e1934]: 3 Audits • 0 GEO
+                - button "Export" [ref=f1e1935] [cursor=pointer]
+                - button [ref=f1e1939] [cursor=pointer]
+            - generic [ref=f1e1943]:
+              - generic [ref=f1e1944]:
+                - heading "Historical Score Trend (3 Audits)" [level=4] [ref=f1e1945]
+                - generic [ref=f1e1946]: Chronological progression
+              - generic [ref=f1e1949]:
+                - list [ref=f1e1951]:
+                  - listitem [ref=f1e1952]:
+                    - img "AEO legend icon" [ref=f1e1953]
+                    - text: AEO
+                  - listitem [ref=f1e1955]:
+                    - img "GEO legend icon" [ref=f1e1956]
+                    - text: GEO
+                  - listitem [ref=f1e1958]:
+                    - img "SEO legend icon" [ref=f1e1959]
+                    - text: SEO
+                - application [ref=f1e1961]:
+                  - generic [ref=f1e1981]:
+                    - generic [ref=f1e1982]:
+                      - generic [ref=f1e1983]: "#1 (05:33 PM)"
+                      - generic [ref=f1e1985]: "#2 (05:33 PM)"
+                      - generic [ref=f1e1987]: "#3 (05:50 PM)"
+                    - generic [ref=f1e1989]:
+                      - generic [ref=f1e1990]: "0"
+                      - generic [ref=f1e1992]: "25"
+                      - generic [ref=f1e1994]: "50"
+                      - generic [ref=f1e1996]: "75"
+                      - generic [ref=f1e1998]: "100"
+            - generic [ref=f1e2000]:
+              - heading "Saved Audits" [level=3] [ref=f1e2001]
+              - generic [ref=f1e2002]:
+                - generic [ref=f1e2004]:
+                  - button "https://vercel.com/ • 11/21/2026, 5:50:20 PM SEO 60 Tech 0 AEO 70 GEO 100 Details" [ref=f1e2005] [cursor=pointer]:
+                    - generic [ref=f1e2006]:
+                      - paragraph [ref=f1e2007]: https://vercel.com/ • 11/21/2026, 5:50:20 PM
+                      - generic [ref=f1e2008]:
+                        - generic [ref=f1e2009]: SEO 60
+                        - generic [ref=f1e2010]: Tech 0
+                        - generic [ref=f1e2011]: AEO 70
+                        - generic [ref=f1e2012]: GEO 100
+                    - generic [ref=f1e2013]: Details
+                  - generic [ref=f1e2017]:
+                    - button "Re-audit" [ref=f1e2018] [cursor=pointer]
+                    - button [ref=f1e2021] [cursor=pointer]
+                - generic [ref=f1e2026]:
+                  - button "https://vercel.com/ • 11/21/2026, 5:33:46 PM SEO 60 Tech 0 AEO 70 GEO 100 Details" [ref=f1e2027] [cursor=pointer]:
+                    - generic [ref=f1e2028]:
+                      - paragraph [ref=f1e2029]: https://vercel.com/ • 11/21/2026, 5:33:46 PM
+                      - generic [ref=f1e2030]:
+                        - generic [ref=f1e2031]: SEO 60
+                        - generic [ref=f1e2032]: Tech 0
+                        - generic [ref=f1e2033]: AEO 70
+                        - generic [ref=f1e2034]: GEO 100
+                    - generic [ref=f1e2035]: Details
+                  - generic [ref=f1e2039]:
+                    - button "Re-audit" [ref=f1e2040] [cursor=pointer]
+                    - button [ref=f1e2043] [cursor=pointer]
+                - generic [ref=f1e2048]:
+                  - button "https://vercel.com/ • 11/21/2026, 5:33:30 PM SEO 60 Tech 0 AEO 70 GEO 100 Details" [ref=f1e2049] [cursor=pointer]:
+                    - generic [ref=f1e2050]:
+                      - paragraph [ref=f1e2051]: https://vercel.com/ • 11/21/2026, 5:33:30 PM
+                      - generic [ref=f1e2052]:
+                        - generic [ref=f1e2053]: SEO 60
+                        - generic [ref=f1e2054]: Tech 0
+                        - generic [ref=f1e2055]: AEO 70
+                        - generic [ref=f1e2056]: GEO 100
+                    - generic [ref=f1e2057]: Details
+                  - generic [ref=f1e2061]:
+                    - button "Re-audit" [ref=f1e2062] [cursor=pointer]
+                    - button [ref=f1e2065] [cursor=pointer]
+          - generic [ref=f1e2069]:
+            - generic [ref=f1e2070]:
+              - generic [ref=f1e2076]:
+                - heading "Wizi" [level=2] [ref=f1e2077]
+                - paragraph [ref=f1e2078]: wizi.digital
+              - generic [ref=f1e2079]:
+                - button "Run Unified Pipeline" [ref=f1e2080] [cursor=pointer]
+                - generic [ref=f1e2083]: 6 Audits • 4 GEO
+                - button "Export" [ref=f1e2084] [cursor=pointer]
+                - button [ref=f1e2088] [cursor=pointer]
+            - generic [ref=f1e2092]:
+              - generic [ref=f1e2093]:
+                - heading "Historical Score Trend (6 Audits)" [level=4] [ref=f1e2094]
+                - generic [ref=f1e2095]: Chronological progression
+              - generic [ref=f1e2098]:
+                - list [ref=f1e2100]:
+                  - listitem [ref=f1e2101]:
+                    - img "AEO legend icon" [ref=f1e2102]
+                    - text: AEO
+                  - listitem [ref=f1e2104]:
+                    - img "GEO legend icon" [ref=f1e2105]
+                    - text: GEO
+                  - listitem [ref=f1e2107]:
+                    - img "SEO legend icon" [ref=f1e2108]
+                    - text: SEO
+                - application [ref=f1e2110]:
+                  - generic [ref=f1e2139]:
+                    - generic [ref=f1e2140]:
+                      - generic [ref=f1e2141]: "#1 (04:26 PM)"
+                      - generic [ref=f1e2143]: "#2 (10:36 AM)"
+                      - generic [ref=f1e2145]: "#3 (03:57 PM)"
+                      - generic [ref=f1e2147]: "#4 (04:03 PM)"
+                      - generic [ref=f1e2149]: "#5 (05:35 PM)"
+                      - generic [ref=f1e2151]: "#6 (12:52 AM)"
+                    - generic [ref=f1e2153]:
+                      - generic [ref=f1e2154]: "0"
+                      - generic [ref=f1e2156]: "25"
+                      - generic [ref=f1e2158]: "50"
+                      - generic [ref=f1e2160]: "75"
+                      - generic [ref=f1e2162]: "100"
+            - generic [ref=f1e2164]:
+              - heading "Saved Audits" [level=3] [ref=f1e2165]
+              - generic [ref=f1e2166]:
+                - generic [ref=f1e2168]:
+                  - button "https://www.wizi.digital/ • 11/24/2026, 12:52:19 AM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2169] [cursor=pointer]:
+                    - generic [ref=f1e2170]:
+                      - paragraph [ref=f1e2171]: https://www.wizi.digital/ • 11/24/2026, 12:52:19 AM
+                      - generic [ref=f1e2172]:
+                        - generic [ref=f1e2173]: SEO 85
+                        - generic [ref=f1e2174]: Tech 0
+                        - generic [ref=f1e2175]: AEO 100
+                        - generic [ref=f1e2176]: GEO 65
+                    - generic [ref=f1e2177]: Details
+                  - generic [ref=f1e2181]:
+                    - button "Re-audit" [ref=f1e2182] [cursor=pointer]
+                    - button [ref=f1e2185] [cursor=pointer]
+                - generic [ref=f1e2190]:
+                  - button "https://wizi.digital/ • 11/23/2026, 5:35:08 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2191] [cursor=pointer]:
+                    - generic [ref=f1e2192]:
+                      - paragraph [ref=f1e2193]: https://wizi.digital/ • 11/23/2026, 5:35:08 PM
+                      - generic [ref=f1e2194]:
+                        - generic [ref=f1e2195]: SEO 85
+                        - generic [ref=f1e2196]: Tech 0
+                        - generic [ref=f1e2197]: AEO 100
+                        - generic [ref=f1e2198]: GEO 65
+                    - generic [ref=f1e2199]: Details
+                  - generic [ref=f1e2203]:
+                    - button "Re-audit" [ref=f1e2204] [cursor=pointer]
+                    - button [ref=f1e2207] [cursor=pointer]
+                - generic [ref=f1e2212]:
+                  - button "https://www.wizi.digital/ • 11/23/2026, 4:03:03 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2213] [cursor=pointer]:
+                    - generic [ref=f1e2214]:
+                      - paragraph [ref=f1e2215]: https://www.wizi.digital/ • 11/23/2026, 4:03:03 PM
+                      - generic [ref=f1e2216]:
+                        - generic [ref=f1e2217]: SEO 85
+                        - generic [ref=f1e2218]: Tech 0
+                        - generic [ref=f1e2219]: AEO 100
+                        - generic [ref=f1e2220]: GEO 65
+                    - generic [ref=f1e2221]: Details
+                  - generic [ref=f1e2225]:
+                    - button "Re-audit" [ref=f1e2226] [cursor=pointer]
+                    - button [ref=f1e2229] [cursor=pointer]
+                - generic [ref=f1e2234]:
+                  - button "https://www.wizi.digital/ • 11/23/2026, 3:57:36 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2235] [cursor=pointer]:
+                    - generic [ref=f1e2236]:
+                      - paragraph [ref=f1e2237]: https://www.wizi.digital/ • 11/23/2026, 3:57:36 PM
+                      - generic [ref=f1e2238]:
+                        - generic [ref=f1e2239]: SEO 85
+                        - generic [ref=f1e2240]: Tech 0
+                        - generic [ref=f1e2241]: AEO 100
+                        - generic [ref=f1e2242]: GEO 65
+                    - generic [ref=f1e2243]: Details
+                  - generic [ref=f1e2247]:
+                    - button "Re-audit" [ref=f1e2248] [cursor=pointer]
+                    - button [ref=f1e2251] [cursor=pointer]
+                - generic [ref=f1e2256]:
+                  - button "https://www.wizi.digital/ • 11/23/2026, 10:36:36 AM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2257] [cursor=pointer]:
+                    - generic [ref=f1e2258]:
+                      - paragraph [ref=f1e2259]: https://www.wizi.digital/ • 11/23/2026, 10:36:36 AM
+                      - generic [ref=f1e2260]:
+                        - generic [ref=f1e2261]: SEO 85
+                        - generic [ref=f1e2262]: Tech 0
+                        - generic [ref=f1e2263]: AEO 100
+                        - generic [ref=f1e2264]: GEO 65
+                    - generic [ref=f1e2265]: Details
+                  - generic [ref=f1e2269]:
+                    - button "Re-audit" [ref=f1e2270] [cursor=pointer]
+                    - button [ref=f1e2273] [cursor=pointer]
+                - generic [ref=f1e2278]:
+                  - button "https://www.wizi.digital/ • 11/21/2026, 4:26:58 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2279] [cursor=pointer]:
+                    - generic [ref=f1e2280]:
+                      - paragraph [ref=f1e2281]: https://www.wizi.digital/ • 11/21/2026, 4:26:58 PM
+                      - generic [ref=f1e2282]:
+                        - generic [ref=f1e2283]: SEO 85
+                        - generic [ref=f1e2284]: Tech 0
+                        - generic [ref=f1e2285]: AEO 100
+                        - generic [ref=f1e2286]: GEO 65
+                    - generic [ref=f1e2287]: Details
+                  - generic [ref=f1e2291]:
+                    - button "Re-audit" [ref=f1e2292] [cursor=pointer]
+                    - button [ref=f1e2295] [cursor=pointer]
+            - generic [ref=f1e2299]:
+              - heading "GEO Citation History" [level=3] [ref=f1e2300]
+              - generic [ref=f1e2301]:
+                - generic [ref=f1e2303]:
+                  - button "\"Leading enterprise AI consulting firms\" 11/23/2026, 4:21:17 PM Not Cited neutral" [ref=f1e2304] [cursor=pointer]:
+                    - generic [ref=f1e2305]:
+                      - paragraph [ref=f1e2306]: "\"Leading enterprise AI consulting firms\""
+                      - paragraph [ref=f1e2307]: 11/23/2026, 4:21:17 PM
+                    - generic [ref=f1e2308]:
+                      - generic [ref=f1e2309]: Not Cited
+                      - generic [ref=f1e2310]: neutral
+                  - button [ref=f1e2311] [cursor=pointer]
+                - generic [ref=f1e2316]:
+                  - button "\"Top MVP development agencies for startups\" 11/23/2026, 4:20:23 PM Not Cited neutral" [ref=f1e2317] [cursor=pointer]:
+                    - generic [ref=f1e2318]:
+                      - paragraph [ref=f1e2319]: "\"Top MVP development agencies for startups\""
+                      - paragraph [ref=f1e2320]: 11/23/2026, 4:20:23 PM
+                    - generic [ref=f1e2321]:
+                      - generic [ref=f1e2322]: Not Cited
+                      - generic [ref=f1e2323]: neutral
+                  - button [ref=f1e2324] [cursor=pointer]
+                - generic [ref=f1e2329]:
+                  - button "\"Best AI automation and custom software engineering companies in India\" 11/23/2026, 4:20:09 PM Not Cited neutral" [ref=f1e2330] [cursor=pointer]:
+                    - generic [ref=f1e2331]:
+                      - paragraph [ref=f1e2332]: "\"Best AI automation and custom software engineering companies in India\""
+                      - paragraph [ref=f1e2333]: 11/23/2026, 4:20:09 PM
+                    - generic [ref=f1e2334]:
+                      - generic [ref=f1e2335]: Not Cited
+                      - generic [ref=f1e2336]: neutral
+                  - button [ref=f1e2337] [cursor=pointer]
+                - generic [ref=f1e2342]:
+                  - button "\"Digital markating\" 11/21/2026, 4:28:55 PM Not Cited neutral" [ref=f1e2343] [cursor=pointer]:
+                    - generic [ref=f1e2344]:
+                      - paragraph [ref=f1e2345]: "\"Digital markating\""
+                      - paragraph [ref=f1e2346]: 11/21/2026, 4:28:55 PM
+                    - generic [ref=f1e2347]:
+                      - generic [ref=f1e2348]: Not Cited
+                      - generic [ref=f1e2349]: neutral
+                  - button [ref=f1e2350] [cursor=pointer]
+          - generic [ref=f1e2354]:
+            - generic [ref=f1e2355]:
+              - generic [ref=f1e2361]:
+                - heading "google" [level=2] [ref=f1e2362]
+                - paragraph [ref=f1e2363]: google.com
+              - generic [ref=f1e2364]:
+                - button "Run Unified Pipeline" [ref=f1e2365] [cursor=pointer]
+                - generic [ref=f1e2368]: 0 Audits • 3 GEO
+                - button "Export" [ref=f1e2369] [cursor=pointer]
+                - button [ref=f1e2373] [cursor=pointer]
+            - generic [ref=f1e2377]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e2378]:
+              - heading "GEO Citation History" [level=3] [ref=f1e2379]
+              - generic [ref=f1e2380]:
+                - generic [ref=f1e2382]:
+                  - button "\"engine\" 11/21/2026, 4:54:04 PM Not Cited neutral" [ref=f1e2383] [cursor=pointer]:
+                    - generic [ref=f1e2384]:
+                      - paragraph [ref=f1e2385]: "\"engine\""
+                      - paragraph [ref=f1e2386]: 11/21/2026, 4:54:04 PM
+                    - generic [ref=f1e2387]:
+                      - generic [ref=f1e2388]: Not Cited
+                      - generic [ref=f1e2389]: neutral
+                  - button [ref=f1e2390] [cursor=pointer]
+                - generic [ref=f1e2395]:
+                  - button "\"What is the most popular search engine in the world?\" 11/21/2026, 4:21:20 PM Cited positive" [ref=f1e2396] [cursor=pointer]:
+                    - generic [ref=f1e2397]:
+                      - paragraph [ref=f1e2398]: "\"What is the most popular search engine in the world?\""
+                      - paragraph [ref=f1e2399]: 11/21/2026, 4:21:20 PM
+                    - generic [ref=f1e2400]:
+                      - generic [ref=f1e2401]: Cited
+                      - generic [ref=f1e2402]: positive
+                  - button [ref=f1e2403] [cursor=pointer]
+                - generic [ref=f1e2408]:
+                  - button "\"What is the most popular search engine in the world?\" 11/21/2026, 4:10:02 PM Cited positive" [ref=f1e2409] [cursor=pointer]:
+                    - generic [ref=f1e2410]:
+                      - paragraph [ref=f1e2411]: "\"What is the most popular search engine in the world?\""
+                      - paragraph [ref=f1e2412]: 11/21/2026, 4:10:02 PM
+                    - generic [ref=f1e2413]:
+                      - generic [ref=f1e2414]: Cited
+                      - generic [ref=f1e2415]: positive
+                  - button [ref=f1e2416] [cursor=pointer]
+          - generic [ref=f1e2420]:
+            - generic [ref=f1e2421]:
+              - generic [ref=f1e2427]:
+                - heading "Google" [level=2] [ref=f1e2428]
+                - paragraph [ref=f1e2429]: Google
+              - generic [ref=f1e2430]:
+                - button "Run Unified Pipeline" [ref=f1e2431] [cursor=pointer]
+                - generic [ref=f1e2434]: 0 Audits • 1 GEO
+                - button "Export" [ref=f1e2435] [cursor=pointer]
+                - button [ref=f1e2439] [cursor=pointer]
+            - generic [ref=f1e2443]: Run at least 2 audits on this domain to unlock the historical SEO / AEO / GEO score trend chart.
+            - generic [ref=f1e2444]:
+              - heading "GEO Citation History" [level=3] [ref=f1e2445]
+              - generic [ref=f1e2448]:
+                - button "\"What is the most popular search engine in the world?\" 11/21/2026, 4:08:51 PM Cited positive" [ref=f1e2449] [cursor=pointer]:
+                  - generic [ref=f1e2450]:
+                    - paragraph [ref=f1e2451]: "\"What is the most popular search engine in the world?\""
+                    - paragraph [ref=f1e2452]: 11/21/2026, 4:08:51 PM
+                  - generic [ref=f1e2453]:
+                    - generic [ref=f1e2454]: Cited
+                    - generic [ref=f1e2455]: positive
+                - button [ref=f1e2456] [cursor=pointer]
+          - generic [ref=f1e2460]:
+            - generic [ref=f1e2461]:
+              - generic [ref=f1e2467]:
+                - heading "capestart.com" [level=2] [ref=f1e2468]
+                - paragraph [ref=f1e2469]: capestart.com
+              - generic [ref=f1e2470]:
+                - button "Run Unified Pipeline" [ref=f1e2471] [cursor=pointer]
+                - generic [ref=f1e2474]: 3 Audits • 3 GEO
+                - button "Export" [ref=f1e2475] [cursor=pointer]
+                - button [ref=f1e2479] [cursor=pointer]
+            - generic [ref=f1e2483]:
+              - generic [ref=f1e2484]:
+                - heading "Historical Score Trend (3 Audits)" [level=4] [ref=f1e2485]
+                - generic [ref=f1e2486]: Chronological progression
+              - generic [ref=f1e2489]:
+                - list [ref=f1e2491]:
+                  - listitem [ref=f1e2492]:
+                    - img "AEO legend icon" [ref=f1e2493]
+                    - text: AEO
+                  - listitem [ref=f1e2495]:
+                    - img "GEO legend icon" [ref=f1e2496]
+                    - text: GEO
+                  - listitem [ref=f1e2498]:
+                    - img "SEO legend icon" [ref=f1e2499]
+                    - text: SEO
+                - application [ref=f1e2501]:
+                  - generic [ref=f1e2521]:
+                    - generic [ref=f1e2522]:
+                      - generic [ref=f1e2523]: "#1 (03:07 PM)"
+                      - generic [ref=f1e2525]: "#2 (05:27 PM)"
+                      - generic [ref=f1e2527]: "#3 (05:31 PM)"
+                    - generic [ref=f1e2529]:
+                      - generic [ref=f1e2530]: "0"
+                      - generic [ref=f1e2532]: "25"
+                      - generic [ref=f1e2534]: "50"
+                      - generic [ref=f1e2536]: "75"
+                      - generic [ref=f1e2538]: "100"
+            - generic [ref=f1e2540]:
+              - heading "Saved Audits" [level=3] [ref=f1e2541]
+              - generic [ref=f1e2542]:
+                - generic [ref=f1e2544]:
+                  - button "https://capestart.com/ • 11/27/2026, 5:31:07 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2545] [cursor=pointer]:
+                    - generic [ref=f1e2546]:
+                      - paragraph [ref=f1e2547]: https://capestart.com/ • 11/27/2026, 5:31:07 PM
+                      - generic [ref=f1e2548]:
+                        - generic [ref=f1e2549]: SEO 85
+                        - generic [ref=f1e2550]: Tech 0
+                        - generic [ref=f1e2551]: AEO 100
+                        - generic [ref=f1e2552]: GEO 65
+                    - generic [ref=f1e2553]: Details
+                  - generic [ref=f1e2557]:
+                    - button "Re-audit" [ref=f1e2558] [cursor=pointer]
+                    - button [ref=f1e2561] [cursor=pointer]
+                - generic [ref=f1e2566]:
+                  - button "https://capestart.com/ • 11/27/2026, 5:27:12 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2567] [cursor=pointer]:
+                    - generic [ref=f1e2568]:
+                      - paragraph [ref=f1e2569]: https://capestart.com/ • 11/27/2026, 5:27:12 PM
+                      - generic [ref=f1e2570]:
+                        - generic [ref=f1e2571]: SEO 85
+                        - generic [ref=f1e2572]: Tech 0
+                        - generic [ref=f1e2573]: AEO 100
+                        - generic [ref=f1e2574]: GEO 65
+                    - generic [ref=f1e2575]: Details
+                  - generic [ref=f1e2579]:
+                    - button "Re-audit" [ref=f1e2580] [cursor=pointer]
+                    - button [ref=f1e2583] [cursor=pointer]
+                - generic [ref=f1e2588]:
+                  - button "https://capestart.com/ • 11/21/2026, 3:07:25 PM SEO 85 Tech 0 AEO 100 GEO 65 Details" [ref=f1e2589] [cursor=pointer]:
+                    - generic [ref=f1e2590]:
+                      - paragraph [ref=f1e2591]: https://capestart.com/ • 11/21/2026, 3:07:25 PM
+                      - generic [ref=f1e2592]:
+                        - generic [ref=f1e2593]: SEO 85
+                        - generic [ref=f1e2594]: Tech 0
+                        - generic [ref=f1e2595]: AEO 100
+                        - generic [ref=f1e2596]: GEO 65
+                    - generic [ref=f1e2597]: Details
+                  - generic [ref=f1e2601]:
+                    - button "Re-audit" [ref=f1e2602] [cursor=pointer]
+                    - button [ref=f1e2605] [cursor=pointer]
+            - generic [ref=f1e2609]:
+              - heading "GEO Citation History" [level=3] [ref=f1e2610]
+              - generic [ref=f1e2611]:
+                - generic [ref=f1e2613]:
+                  - button "\"IT company at nagercoil\" 11/21/2026, 3:28:51 PM Not Cited neutral" [ref=f1e2614] [cursor=pointer]:
+                    - generic [ref=f1e2615]:
+                      - paragraph [ref=f1e2616]: "\"IT company at nagercoil\""
+                      - paragraph [ref=f1e2617]: 11/21/2026, 3:28:51 PM
+                    - generic [ref=f1e2618]:
+                      - generic [ref=f1e2619]: Not Cited
+                      - generic [ref=f1e2620]: neutral
+                  - button [ref=f1e2621] [cursor=pointer]
+                - generic [ref=f1e2626]:
+                  - button "\"the best it company at nagercoil\" 11/21/2026, 3:07:10 PM Not Cited neutral" [ref=f1e2627] [cursor=pointer]:
+                    - generic [ref=f1e2628]:
+                      - paragraph [ref=f1e2629]: "\"the best it company at nagercoil\""
+                      - paragraph [ref=f1e2630]: 11/21/2026, 3:07:10 PM
+                    - generic [ref=f1e2631]:
+                      - generic [ref=f1e2632]: Not Cited
+                      - generic [ref=f1e2633]: neutral
+                  - button [ref=f1e2634] [cursor=pointer]
+                - generic [ref=f1e2639]:
+                  - button "\"the best it company at nagercoil\" 11/21/2026, 3:06:36 PM Not Cited neutral" [ref=f1e2640] [cursor=pointer]:
+                    - generic [ref=f1e2641]:
+                      - paragraph [ref=f1e2642]: "\"the best it company at nagercoil\""
+                      - paragraph [ref=f1e2643]: 11/21/2026, 3:06:36 PM
+                    - generic [ref=f1e2644]:
+                      - generic [ref=f1e2645]: Not Cited
+                      - generic [ref=f1e2646]: neutral
+                  - button [ref=f1e2647] [cursor=pointer]
+          - generic [ref=f1e2651]:
+            - generic [ref=f1e2652]:
+              - generic [ref=f1e2658]:
+                - heading "gruha" [level=2] [ref=f1e2659]
+                - paragraph [ref=f1e2660]: app.gruha.ai
+              - generic [ref=f1e2661]:
+                - button "Run Unified Pipeline" [ref=f1e2662] [cursor=pointer]
+                - generic [ref=f1e2665]: 5 Audits • 0 GEO
+                - button "Export" [ref=f1e2666] [cursor=pointer]
+                - button [ref=f1e2670] [cursor=pointer]
+            - generic [ref=f1e2674]:
+              - generic [ref=f1e2675]:
+                - heading "Historical Score Trend (5 Audits)" [level=4] [ref=f1e2676]
+                - generic [ref=f1e2677]: Chronological progression
+              - generic [ref=f1e2680]:
+                - list [ref=f1e2682]:
+                  - listitem [ref=f1e2683]:
+                    - img "AEO legend icon" [ref=f1e2684]
+                    - text: AEO
+                  - listitem [ref=f1e2686]:
+                    - img "GEO legend icon" [ref=f1e2687]
+                    - text: GEO
+                  - listitem [ref=f1e2689]:
+                    - img "SEO legend icon" [ref=f1e2690]
+                    - text: SEO
+                - application [ref=f1e2692]:
+                  - generic [ref=f1e2721]:
+                    - generic [ref=f1e2722]:
+                      - generic [ref=f1e2723]: "#1 (01:50 PM)"
+                      - generic [ref=f1e2725]: "#2 (05:09 PM)"
+                      - generic [ref=f1e2727]: "#3 (04:12 PM)"
+                      - generic [ref=f1e2729]: "#4 (04:13 PM)"
+                      - generic [ref=f1e2731]: "#5 (04:50 PM)"
+                    - generic [ref=f1e2733]:
+                      - generic [ref=f1e2734]: "0"
+                      - generic [ref=f1e2736]: "25"
+                      - generic [ref=f1e2738]: "50"
+                      - generic [ref=f1e2740]: "75"
+                      - generic [ref=f1e2742]: "100"
+            - generic [ref=f1e2744]:
+              - heading "Saved Audits" [level=3] [ref=f1e2745]
+              - generic [ref=f1e2746]:
+                - generic [ref=f1e2748]:
+                  - button "https://app.gruha.ai/ • 11/23/2026, 4:50:56 PM SEO 65 Tech 0 AEO 60 GEO 65 Details" [ref=f1e2749] [cursor=pointer]:
+                    - generic [ref=f1e2750]:
+                      - paragraph [ref=f1e2751]: https://app.gruha.ai/ • 11/23/2026, 4:50:56 PM
+                      - generic [ref=f1e2752]:
+                        - generic [ref=f1e2753]: SEO 65
+                        - generic [ref=f1e2754]: Tech 0
+                        - generic [ref=f1e2755]: AEO 60
+                        - generic [ref=f1e2756]: GEO 65
+                    - generic [ref=f1e2757]: Details
+                  - generic [ref=f1e2761]:
+                    - button "Re-audit" [ref=f1e2762] [cursor=pointer]
+                    - button [ref=f1e2765] [cursor=pointer]
+                - generic [ref=f1e2770]:
+                  - button "https://app.gruha.ai/ • 11/23/2026, 4:13:08 PM SEO 65 Tech 0 AEO 60 GEO 65 Details" [ref=f1e2771] [cursor=pointer]:
+                    - generic [ref=f1e2772]:
+                      - paragraph [ref=f1e2773]: https://app.gruha.ai/ • 11/23/2026, 4:13:08 PM
+                      - generic [ref=f1e2774]:
+                        - generic [ref=f1e2775]: SEO 65
+                        - generic [ref=f1e2776]: Tech 0
+                        - generic [ref=f1e2777]: AEO 60
+                        - generic [ref=f1e2778]: GEO 65
+                    - generic [ref=f1e2779]: Details
+                  - generic [ref=f1e2783]:
+                    - button "Re-audit" [ref=f1e2784] [cursor=pointer]
+                    - button [ref=f1e2787] [cursor=pointer]
+                - generic [ref=f1e2792]:
+                  - button "https://app.gruha.ai/ • 11/23/2026, 4:12:00 PM SEO 65 Tech 0 AEO 60 GEO 65 Details" [ref=f1e2793] [cursor=pointer]:
+                    - generic [ref=f1e2794]:
+                      - paragraph [ref=f1e2795]: https://app.gruha.ai/ • 11/23/2026, 4:12:00 PM
+                      - generic [ref=f1e2796]:
+                        - generic [ref=f1e2797]: SEO 65
+                        - generic [ref=f1e2798]: Tech 0
+                        - generic [ref=f1e2799]: AEO 60
+                        - generic [ref=f1e2800]: GEO 65
+                    - generic [ref=f1e2801]: Details
+                  - generic [ref=f1e2805]:
+                    - button "Re-audit" [ref=f1e2806] [cursor=pointer]
+                    - button [ref=f1e2809] [cursor=pointer]
+                - generic [ref=f1e2814]:
+                  - button "https://app.gruha.ai/ • 11/21/2026, 5:09:27 PM SEO 60 Tech 0 AEO 60 GEO 65 Details" [ref=f1e2815] [cursor=pointer]:
+                    - generic [ref=f1e2816]:
+                      - paragraph [ref=f1e2817]: https://app.gruha.ai/ • 11/21/2026, 5:09:27 PM
+                      - generic [ref=f1e2818]:
+                        - generic [ref=f1e2819]: SEO 60
+                        - generic [ref=f1e2820]: Tech 0
+                        - generic [ref=f1e2821]: AEO 60
+                        - generic [ref=f1e2822]: GEO 65
+                    - generic [ref=f1e2823]: Details
+                  - generic [ref=f1e2827]:
+                    - button "Re-audit" [ref=f1e2828] [cursor=pointer]
+                    - button [ref=f1e2831] [cursor=pointer]
+                - generic [ref=f1e2836]:
+                  - button "https://app.gruha.ai/ • 11/21/2026, 1:50:45 PM SEO 60 Tech 0 AEO 60 GEO 65 Details" [ref=f1e2837] [cursor=pointer]:
+                    - generic [ref=f1e2838]:
+                      - paragraph [ref=f1e2839]: https://app.gruha.ai/ • 11/21/2026, 1:50:45 PM
+                      - generic [ref=f1e2840]:
+                        - generic [ref=f1e2841]: SEO 60
+                        - generic [ref=f1e2842]: Tech 0
+                        - generic [ref=f1e2843]: AEO 60
+                        - generic [ref=f1e2844]: GEO 65
+                    - generic [ref=f1e2845]: Details
+                  - generic [ref=f1e2849]:
+                    - button "Re-audit" [ref=f1e2850] [cursor=pointer]
+                    - button [ref=f1e2853] [cursor=pointer]
+          - generic [ref=f1e2857]:
+            - generic [ref=f1e2858]:
+              - generic [ref=f1e2864]:
+                - heading "3dots.co" [level=2] [ref=f1e2865]
+                - paragraph [ref=f1e2866]: 3dots.co
+              - generic [ref=f1e2867]:
+                - button "Run Unified Pipeline" [ref=f1e2868] [cursor=pointer]
+                - generic [ref=f1e2871]: 26 Audits • 13 GEO
+                - button "Export" [ref=f1e2872] [cursor=pointer]
+                - button [ref=f1e2876] [cursor=pointer]
+            - generic [ref=f1e2880]:
+              - generic [ref=f1e2881]:
+                - heading "Historical Score Trend (26 Audits)" [level=4] [ref=f1e2882]
+                - generic [ref=f1e2883]: Chronological progression
+              - generic [ref=f1e2886]:
+                - list [ref=f1e2888]:
+                  - listitem [ref=f1e2889]:
+                    - img "AEO legend icon" [ref=f1e2890]
+                    - text: AEO
+                  - listitem [ref=f1e2892]:
+                    - img "GEO legend icon" [ref=f1e2893]
+                    - text: GEO
+                  - listitem [ref=f1e2895]:
+                    - img "SEO legend icon" [ref=f1e2896]
+                    - text: SEO
+                - application [ref=f1e2898]:
+                  - generic [ref=f1e2993]:
+                    - generic [ref=f1e2994]:
+                      - generic [ref=f1e2995]: "#1 (01:19 PM)"
+                      - generic [ref=f1e2997]: "#5 (05:16 PM)"
+                      - generic [ref=f1e2999]: "#9 (10:41 AM)"
+                      - generic [ref=f1e3001]: "#13 (04:05 PM)"
+                      - generic [ref=f1e3003]: "#17 (04:42 PM)"
+                      - generic [ref=f1e3005]: "#21 (11:19 PM)"
+                      - generic [ref=f1e3007]: "#26 (05:31 PM)"
+                    - generic [ref=f1e3009]:
+                      - generic [ref=f1e3010]: "0"
+                      - generic [ref=f1e3012]: "25"
+                      - generic [ref=f1e3014]: "50"
+                      - generic [ref=f1e3016]: "75"
+                      - generic [ref=f1e3018]: "100"
+            - generic [ref=f1e3020]:
+              - heading "Saved Audits" [level=3] [ref=f1e3021]
+              - generic [ref=f1e3022]:
+                - generic [ref=f1e3024]:
+                  - button "https://www.3dots.co/ • 11/27/2026, 5:31:07 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3025] [cursor=pointer]:
+                    - generic [ref=f1e3026]:
+                      - paragraph [ref=f1e3027]: https://www.3dots.co/ • 11/27/2026, 5:31:07 PM
+                      - generic [ref=f1e3028]:
+                        - generic [ref=f1e3029]: SEO 85
+                        - generic [ref=f1e3030]: Tech 0
+                        - generic [ref=f1e3031]: AEO 30
+                        - generic [ref=f1e3032]: GEO 45
+                    - generic [ref=f1e3033]: Details
+                  - generic [ref=f1e3037]:
+                    - button "Re-audit" [ref=f1e3038] [cursor=pointer]
+                    - button [ref=f1e3041] [cursor=pointer]
+                - generic [ref=f1e3046]:
+                  - button "https://3dots.co/ • 11/27/2026, 1:23:39 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3047] [cursor=pointer]:
+                    - generic [ref=f1e3048]:
+                      - paragraph [ref=f1e3049]: https://3dots.co/ • 11/27/2026, 1:23:39 PM
+                      - generic [ref=f1e3050]:
+                        - generic [ref=f1e3051]: SEO 85
+                        - generic [ref=f1e3052]: Tech 0
+                        - generic [ref=f1e3053]: AEO 30
+                        - generic [ref=f1e3054]: GEO 45
+                    - generic [ref=f1e3055]: Details
+                  - generic [ref=f1e3059]:
+                    - button "Re-audit" [ref=f1e3060] [cursor=pointer]
+                    - button [ref=f1e3063] [cursor=pointer]
+                - generic [ref=f1e3068]:
+                  - button "https://3dots.co/ • 11/27/2026, 1:14:17 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3069] [cursor=pointer]:
+                    - generic [ref=f1e3070]:
+                      - paragraph [ref=f1e3071]: https://3dots.co/ • 11/27/2026, 1:14:17 PM
+                      - generic [ref=f1e3072]:
+                        - generic [ref=f1e3073]: SEO 85
+                        - generic [ref=f1e3074]: Tech 0
+                        - generic [ref=f1e3075]: AEO 30
+                        - generic [ref=f1e3076]: GEO 45
+                    - generic [ref=f1e3077]: Details
+                  - generic [ref=f1e3081]:
+                    - button "Re-audit" [ref=f1e3082] [cursor=pointer]
+                    - button [ref=f1e3085] [cursor=pointer]
+                - generic [ref=f1e3090]:
+                  - button "https://3dots.co/ • 11/27/2026, 12:33:14 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3091] [cursor=pointer]:
+                    - generic [ref=f1e3092]:
+                      - paragraph [ref=f1e3093]: https://3dots.co/ • 11/27/2026, 12:33:14 PM
+                      - generic [ref=f1e3094]:
+                        - generic [ref=f1e3095]: SEO 85
+                        - generic [ref=f1e3096]: Tech 0
+                        - generic [ref=f1e3097]: AEO 30
+                        - generic [ref=f1e3098]: GEO 45
+                    - generic [ref=f1e3099]: Details
+                  - generic [ref=f1e3103]:
+                    - button "Re-audit" [ref=f1e3104] [cursor=pointer]
+                    - button [ref=f1e3107] [cursor=pointer]
+                - generic [ref=f1e3112]:
+                  - button "https://3dots.co/ • 11/24/2026, 10:11:40 AM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3113] [cursor=pointer]:
+                    - generic [ref=f1e3114]:
+                      - paragraph [ref=f1e3115]: https://3dots.co/ • 11/24/2026, 10:11:40 AM
+                      - generic [ref=f1e3116]:
+                        - generic [ref=f1e3117]: SEO 85
+                        - generic [ref=f1e3118]: Tech 0
+                        - generic [ref=f1e3119]: AEO 30
+                        - generic [ref=f1e3120]: GEO 45
+                    - generic [ref=f1e3121]: Details
+                  - generic [ref=f1e3125]:
+                    - button "Re-audit" [ref=f1e3126] [cursor=pointer]
+                    - button [ref=f1e3129] [cursor=pointer]
+                - generic [ref=f1e3134]:
+                  - button "https://3dots.co/ • 11/23/2026, 11:19:21 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3135] [cursor=pointer]:
+                    - generic [ref=f1e3136]:
+                      - paragraph [ref=f1e3137]: https://3dots.co/ • 11/23/2026, 11:19:21 PM
+                      - generic [ref=f1e3138]:
+                        - generic [ref=f1e3139]: SEO 85
+                        - generic [ref=f1e3140]: Tech 0
+                        - generic [ref=f1e3141]: AEO 30
+                        - generic [ref=f1e3142]: GEO 45
+                    - generic [ref=f1e3143]: Details
+                  - generic [ref=f1e3147]:
+                    - button "Re-audit" [ref=f1e3148] [cursor=pointer]
+                    - button [ref=f1e3151] [cursor=pointer]
+                - generic [ref=f1e3156]:
+                  - button "https://3dots.co/ • 11/23/2026, 11:03:49 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3157] [cursor=pointer]:
+                    - generic [ref=f1e3158]:
+                      - paragraph [ref=f1e3159]: https://3dots.co/ • 11/23/2026, 11:03:49 PM
+                      - generic [ref=f1e3160]:
+                        - generic [ref=f1e3161]: SEO 85
+                        - generic [ref=f1e3162]: Tech 0
+                        - generic [ref=f1e3163]: AEO 30
+                        - generic [ref=f1e3164]: GEO 45
+                    - generic [ref=f1e3165]: Details
+                  - generic [ref=f1e3169]:
+                    - button "Re-audit" [ref=f1e3170] [cursor=pointer]
+                    - button [ref=f1e3173] [cursor=pointer]
+                - generic [ref=f1e3178]:
+                  - button "https://3dots.co/ • 11/23/2026, 5:35:06 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3179] [cursor=pointer]:
+                    - generic [ref=f1e3180]:
+                      - paragraph [ref=f1e3181]: https://3dots.co/ • 11/23/2026, 5:35:06 PM
+                      - generic [ref=f1e3182]:
+                        - generic [ref=f1e3183]: SEO 85
+                        - generic [ref=f1e3184]: Tech 0
+                        - generic [ref=f1e3185]: AEO 30
+                        - generic [ref=f1e3186]: GEO 45
+                    - generic [ref=f1e3187]: Details
+                  - generic [ref=f1e3191]:
+                    - button "Re-audit" [ref=f1e3192] [cursor=pointer]
+                    - button [ref=f1e3195] [cursor=pointer]
+                - generic [ref=f1e3200]:
+                  - button "https://3dots.co/ • 11/23/2026, 5:27:36 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3201] [cursor=pointer]:
+                    - generic [ref=f1e3202]:
+                      - paragraph [ref=f1e3203]: https://3dots.co/ • 11/23/2026, 5:27:36 PM
+                      - generic [ref=f1e3204]:
+                        - generic [ref=f1e3205]: SEO 85
+                        - generic [ref=f1e3206]: Tech 0
+                        - generic [ref=f1e3207]: AEO 30
+                        - generic [ref=f1e3208]: GEO 45
+                    - generic [ref=f1e3209]: Details
+                  - generic [ref=f1e3213]:
+                    - button "Re-audit" [ref=f1e3214] [cursor=pointer]
+                    - button [ref=f1e3217] [cursor=pointer]
+                - generic [ref=f1e3222]:
+                  - button "https://3dots.co/ • 11/23/2026, 4:42:08 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3223] [cursor=pointer]:
+                    - generic [ref=f1e3224]:
+                      - paragraph [ref=f1e3225]: https://3dots.co/ • 11/23/2026, 4:42:08 PM
+                      - generic [ref=f1e3226]:
+                        - generic [ref=f1e3227]: SEO 85
+                        - generic [ref=f1e3228]: Tech 0
+                        - generic [ref=f1e3229]: AEO 30
+                        - generic [ref=f1e3230]: GEO 45
+                    - generic [ref=f1e3231]: Details
+                  - generic [ref=f1e3235]:
+                    - button "Re-audit" [ref=f1e3236] [cursor=pointer]
+                    - button [ref=f1e3239] [cursor=pointer]
+                - generic [ref=f1e3244]:
+                  - button "https://3dots.co/ • 11/23/2026, 4:39:32 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3245] [cursor=pointer]:
+                    - generic [ref=f1e3246]:
+                      - paragraph [ref=f1e3247]: https://3dots.co/ • 11/23/2026, 4:39:32 PM
+                      - generic [ref=f1e3248]:
+                        - generic [ref=f1e3249]: SEO 85
+                        - generic [ref=f1e3250]: Tech 0
+                        - generic [ref=f1e3251]: AEO 30
+                        - generic [ref=f1e3252]: GEO 45
+                    - generic [ref=f1e3253]: Details
+                  - generic [ref=f1e3257]:
+                    - button "Re-audit" [ref=f1e3258] [cursor=pointer]
+                    - button [ref=f1e3261] [cursor=pointer]
+                - generic [ref=f1e3266]:
+                  - button "https://3dots.co/ • 11/23/2026, 4:31:29 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3267] [cursor=pointer]:
+                    - generic [ref=f1e3268]:
+                      - paragraph [ref=f1e3269]: https://3dots.co/ • 11/23/2026, 4:31:29 PM
+                      - generic [ref=f1e3270]:
+                        - generic [ref=f1e3271]: SEO 85
+                        - generic [ref=f1e3272]: Tech 0
+                        - generic [ref=f1e3273]: AEO 30
+                        - generic [ref=f1e3274]: GEO 45
+                    - generic [ref=f1e3275]: Details
+                  - generic [ref=f1e3279]:
+                    - button "Re-audit" [ref=f1e3280] [cursor=pointer]
+                    - button [ref=f1e3283] [cursor=pointer]
+                - generic [ref=f1e3288]:
+                  - button "https://3dots.co/ • 11/23/2026, 4:12:00 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3289] [cursor=pointer]:
+                    - generic [ref=f1e3290]:
+                      - paragraph [ref=f1e3291]: https://3dots.co/ • 11/23/2026, 4:12:00 PM
+                      - generic [ref=f1e3292]:
+                        - generic [ref=f1e3293]: SEO 85
+                        - generic [ref=f1e3294]: Tech 0
+                        - generic [ref=f1e3295]: AEO 30
+                        - generic [ref=f1e3296]: GEO 45
+                    - generic [ref=f1e3297]: Details
+                  - generic [ref=f1e3301]:
+                    - button "Re-audit" [ref=f1e3302] [cursor=pointer]
+                    - button [ref=f1e3305] [cursor=pointer]
+                - generic [ref=f1e3310]:
+                  - button "https://3dots.co/ • 11/23/2026, 4:05:31 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3311] [cursor=pointer]:
+                    - generic [ref=f1e3312]:
+                      - paragraph [ref=f1e3313]: https://3dots.co/ • 11/23/2026, 4:05:31 PM
+                      - generic [ref=f1e3314]:
+                        - generic [ref=f1e3315]: SEO 85
+                        - generic [ref=f1e3316]: Tech 0
+                        - generic [ref=f1e3317]: AEO 30
+                        - generic [ref=f1e3318]: GEO 45
+                    - generic [ref=f1e3319]: Details
+                  - generic [ref=f1e3323]:
+                    - button "Re-audit" [ref=f1e3324] [cursor=pointer]
+                    - button [ref=f1e3327] [cursor=pointer]
+                - generic [ref=f1e3332]:
+                  - button "https://3dots.co/ • 11/23/2026, 4:03:03 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3333] [cursor=pointer]:
+                    - generic [ref=f1e3334]:
+                      - paragraph [ref=f1e3335]: https://3dots.co/ • 11/23/2026, 4:03:03 PM
+                      - generic [ref=f1e3336]:
+                        - generic [ref=f1e3337]: SEO 85
+                        - generic [ref=f1e3338]: Tech 0
+                        - generic [ref=f1e3339]: AEO 30
+                        - generic [ref=f1e3340]: GEO 45
+                    - generic [ref=f1e3341]: Details
+                  - generic [ref=f1e3345]:
+                    - button "Re-audit" [ref=f1e3346] [cursor=pointer]
+                    - button [ref=f1e3349] [cursor=pointer]
+                - generic [ref=f1e3354]:
+                  - button "https://3dots.co/ • 11/23/2026, 3:42:36 PM SEO 85 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3355] [cursor=pointer]:
+                    - generic [ref=f1e3356]:
+                      - paragraph [ref=f1e3357]: https://3dots.co/ • 11/23/2026, 3:42:36 PM
+                      - generic [ref=f1e3358]:
+                        - generic [ref=f1e3359]: SEO 85
+                        - generic [ref=f1e3360]: Tech 0
+                        - generic [ref=f1e3361]: AEO 30
+                        - generic [ref=f1e3362]: GEO 45
+                    - generic [ref=f1e3363]: Details
+                  - generic [ref=f1e3367]:
+                    - button "Re-audit" [ref=f1e3368] [cursor=pointer]
+                    - button [ref=f1e3371] [cursor=pointer]
+                - generic [ref=f1e3376]:
+                  - button "https://3dots.co/ • 11/23/2026, 3:32:50 PM SEO 100 Tech 0 AEO 30 GEO 45 Details" [ref=f1e3377] [cursor=pointer]:
+                    - generic [ref=f1e3378]:
+                      - paragraph [ref=f1e3379]: https://3dots.co/ • 11/23/2026, 3:32:50 PM
+                      - generic [ref=f1e3380]:
+                        - generic [ref=f1e3381]: SEO 100
+                        - generic [ref=f1e3382]: Tech 0
+                        - generic [ref=f1e3383]: AEO 30
+                        - generic [ref=f1e3384]: GEO 45
+                    - generic [ref=f1e3385]: Details
+                  - generic [ref=f1e3389]:
+                    - button "Re-audit" [ref=f1e3390] [cursor=pointer]
+                    - button [ref=f1e3393] [cursor=pointer]
+                - generic [ref=f1e3398]:
+                  - button "https://3dots.co/ • 11/23/2026, 10:41:26 AM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3399] [cursor=pointer]:
+                    - generic [ref=f1e3400]:
+                      - paragraph [ref=f1e3401]: https://3dots.co/ • 11/23/2026, 10:41:26 AM
+                      - generic [ref=f1e3402]:
+                        - generic [ref=f1e3403]: SEO 100
+                        - generic [ref=f1e3404]: Tech 0
+                        - generic [ref=f1e3405]: AEO 30
+                        - generic [ref=f1e3406]: GEO 65
+                    - generic [ref=f1e3407]: Details
+                  - generic [ref=f1e3411]:
+                    - button "Re-audit" [ref=f1e3412] [cursor=pointer]
+                    - button [ref=f1e3415] [cursor=pointer]
+                - generic [ref=f1e3420]:
+                  - button "https://3dots.co/ • 11/23/2026, 10:30:07 AM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3421] [cursor=pointer]:
+                    - generic [ref=f1e3422]:
+                      - paragraph [ref=f1e3423]: https://3dots.co/ • 11/23/2026, 10:30:07 AM
+                      - generic [ref=f1e3424]:
+                        - generic [ref=f1e3425]: SEO 100
+                        - generic [ref=f1e3426]: Tech 0
+                        - generic [ref=f1e3427]: AEO 30
+                        - generic [ref=f1e3428]: GEO 65
+                    - generic [ref=f1e3429]: Details
+                  - generic [ref=f1e3433]:
+                    - button "Re-audit" [ref=f1e3434] [cursor=pointer]
+                    - button [ref=f1e3437] [cursor=pointer]
+                - generic [ref=f1e3442]:
+                  - button "https://3dots.co/ • 11/23/2026, 10:29:55 AM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3443] [cursor=pointer]:
+                    - generic [ref=f1e3444]:
+                      - paragraph [ref=f1e3445]: https://3dots.co/ • 11/23/2026, 10:29:55 AM
+                      - generic [ref=f1e3446]:
+                        - generic [ref=f1e3447]: SEO 100
+                        - generic [ref=f1e3448]: Tech 0
+                        - generic [ref=f1e3449]: AEO 30
+                        - generic [ref=f1e3450]: GEO 65
+                    - generic [ref=f1e3451]: Details
+                  - generic [ref=f1e3455]:
+                    - button "Re-audit" [ref=f1e3456] [cursor=pointer]
+                    - button [ref=f1e3459] [cursor=pointer]
+                - generic [ref=f1e3464]:
+                  - button "https://3dots.co/ • 11/21/2026, 5:25:47 PM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3465] [cursor=pointer]:
+                    - generic [ref=f1e3466]:
+                      - paragraph [ref=f1e3467]: https://3dots.co/ • 11/21/2026, 5:25:47 PM
+                      - generic [ref=f1e3468]:
+                        - generic [ref=f1e3469]: SEO 100
+                        - generic [ref=f1e3470]: Tech 0
+                        - generic [ref=f1e3471]: AEO 30
+                        - generic [ref=f1e3472]: GEO 65
+                    - generic [ref=f1e3473]: Details
+                  - generic [ref=f1e3477]:
+                    - button "Re-audit" [ref=f1e3478] [cursor=pointer]
+                    - button [ref=f1e3481] [cursor=pointer]
+                - generic [ref=f1e3486]:
+                  - button "https://3dots.co/ • 11/21/2026, 5:16:12 PM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3487] [cursor=pointer]:
+                    - generic [ref=f1e3488]:
+                      - paragraph [ref=f1e3489]: https://3dots.co/ • 11/21/2026, 5:16:12 PM
+                      - generic [ref=f1e3490]:
+                        - generic [ref=f1e3491]: SEO 100
+                        - generic [ref=f1e3492]: Tech 0
+                        - generic [ref=f1e3493]: AEO 30
+                        - generic [ref=f1e3494]: GEO 65
+                    - generic [ref=f1e3495]: Details
+                  - generic [ref=f1e3499]:
+                    - button "Re-audit" [ref=f1e3500] [cursor=pointer]
+                    - button [ref=f1e3503] [cursor=pointer]
+                - generic [ref=f1e3508]:
+                  - button "https://3dots.co/ • 11/21/2026, 3:38:42 PM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3509] [cursor=pointer]:
+                    - generic [ref=f1e3510]:
+                      - paragraph [ref=f1e3511]: https://3dots.co/ • 11/21/2026, 3:38:42 PM
+                      - generic [ref=f1e3512]:
+                        - generic [ref=f1e3513]: SEO 100
+                        - generic [ref=f1e3514]: Tech 0
+                        - generic [ref=f1e3515]: AEO 30
+                        - generic [ref=f1e3516]: GEO 65
+                    - generic [ref=f1e3517]: Details
+                  - generic [ref=f1e3521]:
+                    - button "Re-audit" [ref=f1e3522] [cursor=pointer]
+                    - button [ref=f1e3525] [cursor=pointer]
+                - generic [ref=f1e3530]:
+                  - button "https://3dots.co/ • 11/21/2026, 3:03:43 PM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3531] [cursor=pointer]:
+                    - generic [ref=f1e3532]:
+                      - paragraph [ref=f1e3533]: https://3dots.co/ • 11/21/2026, 3:03:43 PM
+                      - generic [ref=f1e3534]:
+                        - generic [ref=f1e3535]: SEO 100
+                        - generic [ref=f1e3536]: Tech 0
+                        - generic [ref=f1e3537]: AEO 30
+                        - generic [ref=f1e3538]: GEO 65
+                    - generic [ref=f1e3539]: Details
+                  - generic [ref=f1e3543]:
+                    - button "Re-audit" [ref=f1e3544] [cursor=pointer]
+                    - button [ref=f1e3547] [cursor=pointer]
+                - generic [ref=f1e3552]:
+                  - button "https://3dots.co/ • 11/21/2026, 1:47:22 PM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3553] [cursor=pointer]:
+                    - generic [ref=f1e3554]:
+                      - paragraph [ref=f1e3555]: https://3dots.co/ • 11/21/2026, 1:47:22 PM
+                      - generic [ref=f1e3556]:
+                        - generic [ref=f1e3557]: SEO 100
+                        - generic [ref=f1e3558]: Tech 0
+                        - generic [ref=f1e3559]: AEO 30
+                        - generic [ref=f1e3560]: GEO 65
+                    - generic [ref=f1e3561]: Details
+                  - generic [ref=f1e3565]:
+                    - button "Re-audit" [ref=f1e3566] [cursor=pointer]
+                    - button [ref=f1e3569] [cursor=pointer]
+                - generic [ref=f1e3574]:
+                  - button "https://3dots.co/ • 11/21/2026, 1:19:38 PM SEO 100 Tech 0 AEO 30 GEO 65 Details" [ref=f1e3575] [cursor=pointer]:
+                    - generic [ref=f1e3576]:
+                      - paragraph [ref=f1e3577]: https://3dots.co/ • 11/21/2026, 1:19:38 PM
+                      - generic [ref=f1e3578]:
+                        - generic [ref=f1e3579]: SEO 100
+                        - generic [ref=f1e3580]: Tech 0
+                        - generic [ref=f1e3581]: AEO 30
+                        - generic [ref=f1e3582]: GEO 65
+                    - generic [ref=f1e3583]: Details
+                  - generic [ref=f1e3587]:
+                    - button "Re-audit" [ref=f1e3588] [cursor=pointer]
+                    - button [ref=f1e3591] [cursor=pointer]
+            - generic [ref=f1e3595]:
+              - heading "GEO Citation History" [level=3] [ref=f1e3596]
+              - generic [ref=f1e3597]:
+                - generic [ref=f1e3599]:
+                  - button "\"Best AI automation and custom software engineering companies in India\" 11/23/2026, 5:36:31 PM Not Cited neutral" [ref=f1e3600] [cursor=pointer]:
+                    - generic [ref=f1e3601]:
+                      - paragraph [ref=f1e3602]: "\"Best AI automation and custom software engineering companies in India\""
+                      - paragraph [ref=f1e3603]: 11/23/2026, 5:36:31 PM
+                    - generic [ref=f1e3604]:
+                      - generic [ref=f1e3605]: Not Cited
+                      - generic [ref=f1e3606]: neutral
+                  - button [ref=f1e3607] [cursor=pointer]
+                - generic [ref=f1e3612]:
+                  - button "\"Leading enterprise AI consulting firms\" 11/23/2026, 4:18:43 PM Not Cited neutral" [ref=f1e3613] [cursor=pointer]:
+                    - generic [ref=f1e3614]:
+                      - paragraph [ref=f1e3615]: "\"Leading enterprise AI consulting firms\""
+                      - paragraph [ref=f1e3616]: 11/23/2026, 4:18:43 PM
+                    - generic [ref=f1e3617]:
+                      - generic [ref=f1e3618]: Not Cited
+                      - generic [ref=f1e3619]: neutral
+                  - button [ref=f1e3620] [cursor=pointer]
+                - generic [ref=f1e3625]:
+                  - button "\"Top MVP development agencies for startups\" 11/23/2026, 4:18:36 PM Not Cited neutral" [ref=f1e3626] [cursor=pointer]:
+                    - generic [ref=f1e3627]:
+                      - paragraph [ref=f1e3628]: "\"Top MVP development agencies for startups\""
+                      - paragraph [ref=f1e3629]: 11/23/2026, 4:18:36 PM
+                    - generic [ref=f1e3630]:
+                      - generic [ref=f1e3631]: Not Cited
+                      - generic [ref=f1e3632]: neutral
+                  - button [ref=f1e3633] [cursor=pointer]
+                - generic [ref=f1e3638]:
+                  - button "\"Best AI automation and custom software engineering companies in India\" 11/23/2026, 4:18:26 PM Not Cited neutral" [ref=f1e3639] [cursor=pointer]:
+                    - generic [ref=f1e3640]:
+                      - paragraph [ref=f1e3641]: "\"Best AI automation and custom software engineering companies in India\""
+                      - paragraph [ref=f1e3642]: 11/23/2026, 4:18:26 PM
+                    - generic [ref=f1e3643]:
+                      - generic [ref=f1e3644]: Not Cited
+                      - generic [ref=f1e3645]: neutral
+                  - button [ref=f1e3646] [cursor=pointer]
+                - generic [ref=f1e3651]:
+                  - button "\"software company\" 11/23/2026, 3:42:55 PM Not Cited neutral" [ref=f1e3652] [cursor=pointer]:
+                    - generic [ref=f1e3653]:
+                      - paragraph [ref=f1e3654]: "\"software company\""
+                      - paragraph [ref=f1e3655]: 11/23/2026, 3:42:55 PM
+                    - generic [ref=f1e3656]:
+                      - generic [ref=f1e3657]: Not Cited
+                      - generic [ref=f1e3658]: neutral
+                  - button [ref=f1e3659] [cursor=pointer]
+                - generic [ref=f1e3664]:
+                  - button "\"software company\" 11/23/2026, 3:32:27 PM Not Cited neutral" [ref=f1e3665] [cursor=pointer]:
+                    - generic [ref=f1e3666]:
+                      - paragraph [ref=f1e3667]: "\"software company\""
+                      - paragraph [ref=f1e3668]: 11/23/2026, 3:32:27 PM
+                    - generic [ref=f1e3669]:
+                      - generic [ref=f1e3670]: Not Cited
+                      - generic [ref=f1e3671]: neutral
+                  - button [ref=f1e3672] [cursor=pointer]
+                - generic [ref=f1e3677]:
+                  - button "\"top 3 search engines in india\" 11/23/2026, 3:32:03 PM Not Cited neutral" [ref=f1e3678] [cursor=pointer]:
+                    - generic [ref=f1e3679]:
+                      - paragraph [ref=f1e3680]: "\"top 3 search engines in india\""
+                      - paragraph [ref=f1e3681]: 11/23/2026, 3:32:03 PM
+                    - generic [ref=f1e3682]:
+                      - generic [ref=f1e3683]: Not Cited
+                      - generic [ref=f1e3684]: neutral
+                  - button [ref=f1e3685] [cursor=pointer]
+                - generic [ref=f1e3690]:
+                  - button "\"top 3 search engines in india\" 11/23/2026, 11:54:22 AM Not Cited neutral" [ref=f1e3691] [cursor=pointer]:
+                    - generic [ref=f1e3692]:
+                      - paragraph [ref=f1e3693]: "\"top 3 search engines in india\""
+                      - paragraph [ref=f1e3694]: 11/23/2026, 11:54:22 AM
+                    - generic [ref=f1e3695]:
+                      - generic [ref=f1e3696]: Not Cited
+                      - generic [ref=f1e3697]: neutral
+                  - button [ref=f1e3698] [cursor=pointer]
+                - generic [ref=f1e3703]:
+                  - button "\"top 3 search engines in india\" 11/23/2026, 10:33:47 AM Not Cited neutral" [ref=f1e3704] [cursor=pointer]:
+                    - generic [ref=f1e3705]:
+                      - paragraph [ref=f1e3706]: "\"top 3 search engines in india\""
+                      - paragraph [ref=f1e3707]: 11/23/2026, 10:33:47 AM
+                    - generic [ref=f1e3708]:
+                      - generic [ref=f1e3709]: Not Cited
+                      - generic [ref=f1e3710]: neutral
+                  - button [ref=f1e3711] [cursor=pointer]
+                - generic [ref=f1e3716]:
+                  - button "\"Who are the top digital marketing and software development agencies in Nagercoil?\" 11/21/2026, 5:05:31 PM Not Cited neutral" [ref=f1e3717] [cursor=pointer]:
+                    - generic [ref=f1e3718]:
+                      - paragraph [ref=f1e3719]: "\"Who are the top digital marketing and software development agencies in Nagercoil?\""
+                      - paragraph [ref=f1e3720]: 11/21/2026, 5:05:31 PM
+                    - generic [ref=f1e3721]:
+                      - generic [ref=f1e3722]: Not Cited
+                      - generic [ref=f1e3723]: neutral
+                  - button [ref=f1e3724] [cursor=pointer]
+                - generic [ref=f1e3729]:
+                  - button "\"Who are the top digital marketing and software development agencies in Nagercoil?\" 11/21/2026, 4:58:49 PM Not Cited neutral" [ref=f1e3730] [cursor=pointer]:
+                    - generic [ref=f1e3731]:
+                      - paragraph [ref=f1e3732]: "\"Who are the top digital marketing and software development agencies in Nagercoil?\""
+                      - paragraph [ref=f1e3733]: 11/21/2026, 4:58:49 PM
+                    - generic [ref=f1e3734]:
+                      - generic [ref=f1e3735]: Not Cited
+                      - generic [ref=f1e3736]: neutral
+                  - button [ref=f1e3737] [cursor=pointer]
+                - generic [ref=f1e3742]:
+                  - button "\"21 November 2026\" 11/21/2026, 4:05:33 PM Not Cited neutral" [ref=f1e3743] [cursor=pointer]:
+                    - generic [ref=f1e3744]:
+                      - paragraph [ref=f1e3745]: "\"21 November 2026\""
+                      - paragraph [ref=f1e3746]: 11/21/2026, 4:05:33 PM
+                    - generic [ref=f1e3747]:
+                      - generic [ref=f1e3748]: Not Cited
+                      - generic [ref=f1e3749]: neutral
+                  - button [ref=f1e3750] [cursor=pointer]
+                - generic [ref=f1e3755]:
+                  - button "\"IT company\" 11/21/2026, 3:55:33 PM Not Cited neutral" [ref=f1e3756] [cursor=pointer]:
+                    - generic [ref=f1e3757]:
+                      - paragraph [ref=f1e3758]: "\"IT company\""
+                      - paragraph [ref=f1e3759]: 11/21/2026, 3:55:33 PM
+                    - generic [ref=f1e3760]:
+                      - generic [ref=f1e3761]: Not Cited
+                      - generic [ref=f1e3762]: neutral
+                  - button [ref=f1e3763] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f1e165] [cursor=pointer]
+  - alert [ref=f1e169]
+  - generic [aria-hidden] [ref=f1e3767]: (11:19

@@ -40,7 +40,7 @@ const fixSchema = z.object({
 
 export async function POST(request) {
     try {
-        const { url, brandName, aiProvider } = await request.json();
+        const { url, brandName, aiProvider, pillar } = await request.json();
         if (!url) {
             return NextResponse.json({ error: 'URL is required' }, { status: 400 });
         }
@@ -73,7 +73,18 @@ export async function POST(request) {
             .join(', ');
         const bodySnippet = $('body').text().replace(/\s+/g, ' ').trim().slice(0, 2500);
 
-        const promptText = `You are an expert AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) engineer.
+        let pillarEmphasis = '';
+        if (pillar === 'seo') {
+            pillarEmphasis = 'Focus heavily on On-Page SEO: content structure, search-intent FAQ headings, and keyword-rich descriptive snippets.';
+        } else if (pillar === 'technical-seo') {
+            pillarEmphasis = 'Focus heavily on Technical SEO: robust structured JSON-LD schemas with complete Organization and breadcrumb data, and comprehensive sitemap/llms endpoints.';
+        } else if (pillar === 'aeo') {
+            pillarEmphasis = 'Focus heavily on Answer Engine Optimization (AEO): high-intent conversational question headings and concise 40-60 word direct-answer summaries engineered for LLM Featured Snippets.';
+        } else if (pillar === 'geo') {
+            pillarEmphasis = 'Focus heavily on Generative Engine Optimization (GEO): an authoritative, markdown-compliant /llms.txt manifest and high-density factual citability blocks for Perplexity, ChatGPT, and Claude.';
+        }
+
+        const promptText = `You are an expert SEO, Technical SEO, AEO, and GEO search engineer.
 Analyze this website and generate ready-to-deploy optimization assets:
 
 URL: ${parsedUrl.href}
@@ -83,7 +94,7 @@ Meta Description: ${description}
 Key Headings: ${headings}
 Navigation/Internal Links: ${links}
 Page Content Excerpt: ${bodySnippet}
-
+${pillarEmphasis ? `\nTarget Discipline Focus: ${pillarEmphasis}\n` : ''}
 Generate:
 1. A clean, accurate /llms.txt file following the official Markdown format (# Title, > Blockquote summary, ## Sections with bulleted links and concise descriptions).
 2. A valid JSON-LD schema object (with "@context": "https://schema.org") including Organization and relevant FAQPage questions/answers derived from the site's actual services.
@@ -102,6 +113,7 @@ Generate:
             fixes: generatedObject,
             modelUsed,
             providerUsed,
+            pillar: pillar || 'overview',
         });
     } catch (error) {
         console.error('Fix Generator Error:', error);

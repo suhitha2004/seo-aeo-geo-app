@@ -1,0 +1,71 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - complementary [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e11]:
+          - paragraph [ref=f1e12]: Trifecta
+          - paragraph [ref=f1e13]: SEO • AEO • GEO
+        - navigation [ref=f1e14]:
+          - generic [ref=f1e15]:
+            - paragraph [ref=f1e16]: Diagnostics
+            - generic [ref=f1e17]:
+              - button "Site Audit" [ref=f1e18]
+              - button "SEO (On-Page)" [ref=f1e23]
+              - button "Technical SEO" [ref=f1e28]
+              - button "AEO (Answer Engine)" [ref=f1e34]
+              - button "GEO (Generative Engine)" [ref=f1e39]
+              - button "Blockers & Gaps" [ref=f1e44]
+              - button "Analyst Approval" [ref=f1e48]
+              - button "GEO Citation Check" [ref=f1e54]
+              - button "Auto Tech Fixer" [ref=f1e59]
+              - button "AI Bot X-Ray" [ref=f1e63]
+              - button "Sitemap Finder" [ref=f1e68]
+          - generic [ref=f1e75]:
+            - paragraph [ref=f1e76]: Intelligence
+            - generic [ref=f1e77]:
+              - button "Competitor Duel" [ref=f1e78]
+              - button "GEO Share of Voice" [ref=f1e89]
+              - button "History 0" [ref=f1e93]:
+                - generic [ref=f1e98]: History
+                - generic [ref=f1e99]: "0"
+      - generic [ref=f1e100]:
+        - generic [ref=f1e101]: Neon PostgreSQL Online
+        - generic [ref=f1e106]: "Engine: Auto Fallback"
+    - generic [ref=f1e110]:
+      - banner [ref=f1e111]:
+        - generic [ref=f1e112]:
+          - generic [ref=f1e113]: Command Center
+          - generic [ref=f1e114]: /
+          - generic [ref=f1e115]: Site Audit
+        - generic [ref=f1e116]:
+          - generic [ref=f1e117]:
+            - generic [ref=f1e121]: "AI Engine:"
+            - combobox "AI Engine:" [ref=f1e122] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=f1e123] [cursor=pointer]:
+            - generic [ref=f1e126]: Dark
+          - button "Export PDF" [ref=f1e127] [cursor=pointer]
+      - main [ref=f1e133]:
+        - generic [ref=f1e135]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=f1e136]
+          - paragraph [ref=f1e137]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=f1e138]:
+          - generic [ref=f1e140]:
+            - generic [ref=f1e141]:
+              - generic [ref=f1e142]: Target Website URL
+              - textbox "https://example.com" [ref=f1e143]
+            - generic [ref=f1e144]:
+              - generic [ref=f1e145]: Brand Name (optional)
+              - textbox "Your Brand" [ref=f1e146]
+            - button "Run Full Audit" [ref=f1e148] [cursor=pointer]
+          - generic [ref=f1e153]:
+            - heading "No audit results yet" [level=3] [ref=f1e158]
+            - paragraph [ref=f1e159]: Enter a URL above and click 'Run Full Audit' to analyze On-Page SEO, Technical SEO, AEO, and GEO readiness.
+  - button "Open Next.js Dev Tools" [ref=f1e165] [cursor=pointer]
+  - alert [ref=f1e169]

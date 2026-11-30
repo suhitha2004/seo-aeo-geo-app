@@ -1,0 +1,504 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Trifecta
+          - paragraph [ref=e13]: SEO • AEO • GEO
+        - navigation [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: Diagnostics
+            - generic [ref=e17]:
+              - button "Site Audit" [ref=e18]
+              - button "SEO (On-Page)" [ref=e23]
+              - button "Technical SEO" [ref=e28]
+              - button "AEO (Answer Engine)" [ref=e34]
+              - button "GEO (Generative Engine)" [ref=e39]
+              - button "Auto Tech Fixer" [ref=e44]
+              - button "AI Bot X-Ray" [ref=e48]
+              - button "Sitemap Finder" [ref=e53]
+          - generic [ref=e60]:
+            - paragraph [ref=e61]: Intelligence
+            - generic [ref=e62]:
+              - button "Competitor Duel" [ref=e63]
+              - button "GEO Share of Voice" [ref=e74]
+              - button "History 21" [ref=e199]:
+                - generic [ref=e83]: History
+                - generic [ref=e84]: "21"
+      - generic [ref=e85]:
+        - generic [ref=e86]: Neon PostgreSQL Online
+        - generic [ref=e91]: "Engine: Auto Fallback"
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]: Command Center
+          - generic [ref=e99]: /
+          - generic [ref=e100]: Competitor Duel
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e106]: "AI Engine:"
+            - combobox "AI Engine:" [ref=e107] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=e108] [cursor=pointer]:
+            - generic [ref=e111]: Dark
+          - button "Export PDF" [ref=e112] [cursor=pointer]
+      - main [ref=e118]:
+        - generic [ref=e120]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=e121]
+          - paragraph [ref=e122]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=e164]:
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e168]: Your Website URL
+              - textbox "https://yoursite.com" [ref=e169]: https://example.com
+            - generic [ref=e170]:
+              - generic [ref=e171]: Competitor URL
+              - textbox "https://competitor.com" [ref=e172]: https://iana.org
+            - button "Run Duel" [ref=e200] [cursor=pointer]
+          - generic [ref=e201]:
+            - generic [ref=e204]:
+              - generic [ref=e205]:
+                - generic [ref=e214]:
+                  - generic [ref=e215]:
+                    - generic [ref=e216]: Head-to-Head Duel Outcome
+                    - generic [ref=e217]: Competitor Advantage
+                  - heading "iana.org Leads the Race" [level=2] [ref=e218]
+                  - paragraph [ref=e219]: 102 pts vs 196 pts (94 pt point spread)
+                - generic [ref=e220]:
+                  - button "Generate Closing Fixes" [ref=e221] [cursor=pointer]
+                  - button "Auto-Fix Site" [ref=e225] [cursor=pointer]
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - generic [ref=e230]:
+                    - generic [ref=e232]: example.com
+                    - generic [ref=e233]: 102 pts (34%)
+                  - generic [ref=e234]:
+                    - generic [ref=e235]: •
+                    - generic [ref=e236]: 94 pt gap (iana.org ahead)
+                    - generic [ref=e237]: •
+                  - generic [ref=e238]:
+                    - generic [ref=e239]: (66%) 196 pts
+                    - generic [ref=e240]: iana.org
+                - generic [ref=e242]:
+                  - generic [ref=e243]: 34%
+                  - generic [ref=e245]: 66%
+            - generic [ref=e246]:
+              - generic [ref=e247]:
+                - generic [ref=e248]:
+                  - generic [ref=e249]:
+                    - heading "4-Axis Discipline Radar" [level=3] [ref=e250]
+                    - generic [ref=e255]: Polygon Overlay
+                  - paragraph [ref=e256]: Visual symmetry comparison across all four core search algorithms.
+                - generic [ref=e258]:
+                  - img [ref=e259]:
+                    - generic [ref=e260]: "25"
+                    - generic [ref=e263]: "50"
+                    - generic [ref=e266]: "75"
+                    - generic [ref=e269]: "100"
+                    - generic [ref=e287]: On-Page SEO
+                    - generic [ref=e288]: Technical SEO
+                    - generic [ref=e289]: AEO Readiness
+                    - generic [ref=e290]: GEO Authority
+                  - generic [ref=e291]:
+                    - generic [ref=e292]: example.com
+                    - generic [ref=e295]: iana.org
+                - paragraph [ref=e298]: Larger outer polygon indicates superior multi-engine search authority.
+              - generic [ref=e299]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]:
+                    - heading "Pillar Head-to-Head & Deltas" [level=3] [ref=e302]
+                    - generic [ref=e305]: Normalized 0–100
+                  - paragraph [ref=e306]: Direct score comparison with color-coded point leads and deficits.
+                - generic [ref=e307]:
+                  - generic [ref=e308]:
+                    - generic [ref=e309]:
+                      - generic [ref=e310]: On-Page SEO
+                      - generic [ref=e316]: "-26 pts behind"
+                    - generic [ref=e320]:
+                      - generic [ref=e321]:
+                        - generic [ref=e322]: example.com
+                        - generic [ref=e325]: "30"
+                      - generic [ref=e326]:
+                        - generic [ref=e327]: iana.org
+                        - generic [ref=e330]: "56"
+                  - generic [ref=e331]:
+                    - generic [ref=e332]:
+                      - generic [ref=e333]: Technical SEO
+                      - generic [ref=e340]: "-44 pts behind"
+                    - generic [ref=e344]:
+                      - generic [ref=e345]:
+                        - generic [ref=e346]: example.com
+                        - generic [ref=e349]: "30"
+                      - generic [ref=e350]:
+                        - generic [ref=e351]: iana.org
+                        - generic [ref=e354]: "74"
+                  - generic [ref=e355]:
+                    - generic [ref=e356]:
+                      - generic [ref=e357]: AEO Readiness
+                      - generic [ref=e363]: "-22 pts behind"
+                    - generic [ref=e367]:
+                      - generic [ref=e368]:
+                        - generic [ref=e369]: example.com
+                        - generic [ref=e372]: "5"
+                      - generic [ref=e373]:
+                        - generic [ref=e374]: iana.org
+                        - generic [ref=e377]: "27"
+                  - generic [ref=e378]:
+                    - generic [ref=e379]:
+                      - generic [ref=e380]: GEO Authority
+                      - generic [ref=e386]: "-2 pts behind"
+                    - generic [ref=e390]:
+                      - generic [ref=e391]:
+                        - generic [ref=e392]: example.com
+                        - generic [ref=e395]: "37"
+                      - generic [ref=e396]:
+                        - generic [ref=e397]: iana.org
+                        - generic [ref=e400]: "39"
+            - generic [ref=e401]:
+              - generic [ref=e402]:
+                - generic [ref=e403]:
+                  - heading "Comparison Matrix & Signal Inspection" [level=3] [ref=e404]
+                  - paragraph [ref=e409]: Audit signals, content word density, crawler permissions, and schema tags.
+                - generic [ref=e410]:
+                  - generic [ref=e411]: example.com
+                  - generic [ref=e412]: vs
+                  - generic [ref=e413]: iana.org
+              - table [ref=e415]:
+                - rowgroup [ref=e416]:
+                  - row [ref=e417]:
+                    - columnheader "Dimension / Signal" [ref=e418]
+                    - columnheader "example.com" [ref=e419]
+                    - columnheader "iana.org" [ref=e420]
+                    - columnheader "Advantage & Delta" [ref=e421]
+                - rowgroup [ref=e422]:
+                  - row [ref=e423]:
+                    - cell "SEO On-Page SEO Score" [ref=e424]:
+                      - generic [ref=e425]:
+                        - generic [ref=e426]: SEO
+                        - generic [ref=e427]: On-Page SEO Score
+                    - cell "30/100" [ref=e428]
+                    - cell "56/100" [ref=e431]
+                    - cell "-26 pts (Behind)" [ref=e440]
+                  - row [ref=e444]:
+                    - cell "Tech Technical SEO Score" [ref=e445]:
+                      - generic [ref=e446]:
+                        - generic [ref=e447]: Tech
+                        - generic [ref=e448]: Technical SEO Score
+                    - cell "30/100" [ref=e449]
+                    - cell "74/100" [ref=e452]
+                    - cell "-44 pts (Behind)" [ref=e461]
+                  - row [ref=e465]:
+                    - cell "AEO AEO Readiness Score" [ref=e466]:
+                      - generic [ref=e467]:
+                        - generic [ref=e468]: AEO
+                        - generic [ref=e469]: AEO Readiness Score
+                    - cell "5/100" [ref=e470]
+                    - cell "27/100" [ref=e473]
+                    - cell "-22 pts (Behind)" [ref=e482]
+                  - row [ref=e486]:
+                    - cell "GEO GEO Authority Score" [ref=e487]:
+                      - generic [ref=e488]:
+                        - generic [ref=e489]: GEO
+                        - generic [ref=e490]: GEO Authority Score
+                    - cell "37/100" [ref=e491]
+                    - cell "39/100" [ref=e494]
+                    - cell "-2 pts (Behind)" [ref=e503]
+                  - row [ref=e507]:
+                    - cell "GEO /llms.txt Manifest" [ref=e508]:
+                      - generic [ref=e509]:
+                        - generic [ref=e510]: GEO
+                        - generic [ref=e511]: /llms.txt Manifest
+                    - cell "Missing" [ref=e512]
+                    - cell "Missing" [ref=e518]
+                    - cell "Tied" [ref=e524]
+                  - row [ref=e525]:
+                    - cell "Tech XML Sitemap Directives" [ref=e526]:
+                      - generic [ref=e527]:
+                        - generic [ref=e528]: Tech
+                        - generic [ref=e529]: XML Sitemap Directives
+                    - cell "Missing" [ref=e530]
+                    - cell "Missing" [ref=e536]
+                    - cell "Tied" [ref=e542]
+                  - row [ref=e543]:
+                    - cell "AEO Structured JSON-LD Schemas" [ref=e544]:
+                      - generic [ref=e545]:
+                        - generic [ref=e546]: AEO
+                        - generic [ref=e547]: Structured JSON-LD Schemas
+                    - cell "0 Schemas" [ref=e548]
+                    - cell "0 Schemas" [ref=e551]
+                    - cell "Tied" [ref=e554]
+                  - row [ref=e555]:
+                    - cell "SEO SSR / DOM Content Words" [ref=e556]:
+                      - generic [ref=e557]:
+                        - generic [ref=e558]: SEO
+                        - generic [ref=e559]: SSR / DOM Content Words
+                    - cell "69w" [ref=e560]
+                    - cell "109w" [ref=e563]
+                    - cell "-40 words (Behind)" [ref=e572]
+                  - row [ref=e576]:
+                    - cell "GEO AI Bots Allowed in robots.txt" [ref=e577]:
+                      - generic [ref=e578]:
+                        - generic [ref=e579]: GEO
+                        - generic [ref=e580]: AI Bots Allowed in robots.txt
+                    - cell "5/5 Allowed" [ref=e581]
+                    - cell "5/5 Allowed" [ref=e584]
+                    - cell "Tied" [ref=e587]
+            - generic [ref=e588]:
+              - generic [ref=e589]:
+                - generic [ref=e590]:
+                  - heading "Prioritized Competitive Gap Finder & Action Plan" [level=2] [ref=e596]
+                  - paragraph [ref=e597]: Ranked deficits and quick-win opportunities sorted by potential score gain.
+                - generic [ref=e598]:
+                  - button "All Gaps (16)" [ref=e599] [cursor=pointer]
+                  - button "Critical (0)" [ref=e600] [cursor=pointer]
+                  - button "Moderate (6)" [ref=e601] [cursor=pointer]
+                  - button "Quick Wins (10)" [active] [ref=e602] [cursor=pointer]
+              - generic [ref=e603]:
+                - generic [ref=e604]:
+                  - generic [ref=e605]:
+                    - generic [ref=e606]:
+                      - generic [ref=e607]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e608]: AEO
+                      - heading "JSON-LD Base & Rich Schemas (30 pts)" [level=3] [ref=e1084]
+                    - generic [ref=e610]: +30 pts Potential Gain
+                  - generic [ref=e612]:
+                    - generic [ref=e613]:
+                      - generic [ref=e614]: Your Site (example.com)
+                      - paragraph [ref=e615]: 0/30 pts (Unclaimed)
+                    - generic [ref=e616]:
+                      - generic [ref=e617]: Competitor (iana.org)
+                      - paragraph [ref=e618]: 0/30 pts (Unclaimed by iana.org)
+                  - generic [ref=e619]:
+                    - generic [ref=e620]:
+                      - generic [ref=e621]: "Why Competitor Leads:"
+                      - generic [ref=e622]: Neither you nor iana.org have fully captured these +30 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e623]:
+                      - generic [ref=e624]: "Recommended Action:"
+                      - generic [ref=e625]: Implement valid JSON-LD structured data combining Organization and FAQPage schemas tailored to your business.
+                  - generic [ref=e626]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e627] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e630] [cursor=pointer]
+                - generic [ref=e634]:
+                  - generic [ref=e635]:
+                    - generic [ref=e636]:
+                      - generic [ref=e637]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e638]: SEO
+                      - heading "Meta Description Optimization (100–165 chars)" [level=3] [ref=e1085]
+                    - generic [ref=e640]: +25 pts Potential Gain
+                  - generic [ref=e642]:
+                    - generic [ref=e643]:
+                      - generic [ref=e644]: Your Site (example.com)
+                      - paragraph [ref=e645]: 0/25 pts (Unclaimed)
+                    - generic [ref=e646]:
+                      - generic [ref=e647]: Competitor (iana.org)
+                      - paragraph [ref=e648]: 0/25 pts (Unclaimed by iana.org)
+                  - generic [ref=e649]:
+                    - generic [ref=e650]:
+                      - generic [ref=e651]: "Why Competitor Leads:"
+                      - generic [ref=e652]: Neither you nor iana.org have fully captured these +25 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e653]:
+                      - generic [ref=e654]: "Recommended Action:"
+                      - generic [ref=e655]: Write a compelling 100–165 character meta description including a clear value proposition and call to action.
+                  - generic [ref=e656]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e657] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e660] [cursor=pointer]
+                - generic [ref=e664]:
+                  - generic [ref=e665]:
+                    - generic [ref=e666]:
+                      - generic [ref=e667]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e668]: GEO
+                      - heading "Domain Root /llms.txt Manifest (200 text/markdown)" [level=3] [ref=e1086]
+                    - generic [ref=e670]: +25 pts Potential Gain
+                  - generic [ref=e672]:
+                    - generic [ref=e673]:
+                      - generic [ref=e674]: Your Site (example.com)
+                      - paragraph [ref=e675]: 0/25 pts (Unclaimed)
+                    - generic [ref=e676]:
+                      - generic [ref=e677]: Competitor (iana.org)
+                      - paragraph [ref=e678]: 0/25 pts (Unclaimed by iana.org)
+                  - generic [ref=e679]:
+                    - generic [ref=e680]:
+                      - generic [ref=e681]: "Why Competitor Leads:"
+                      - generic [ref=e682]: Neither you nor iana.org have fully captured these +25 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e683]:
+                      - generic [ref=e684]: "Recommended Action:"
+                      - generic [ref=e685]: Deploy an official /llms.txt markdown manifest at https://example.com/llms.txt.
+                  - generic [ref=e686]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e687] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e690] [cursor=pointer]
+                - generic [ref=e694]:
+                  - generic [ref=e695]:
+                    - generic [ref=e696]:
+                      - generic [ref=e697]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e698]: AEO
+                      - heading "Question-Formatted H2/H3 Headings" [level=3] [ref=e1087]
+                    - generic [ref=e700]: +20 pts Potential Gain
+                  - generic [ref=e702]:
+                    - generic [ref=e703]:
+                      - generic [ref=e704]: Your Site (example.com)
+                      - paragraph [ref=e705]: 0/20 pts (Unclaimed)
+                    - generic [ref=e706]:
+                      - generic [ref=e707]: Competitor (iana.org)
+                      - paragraph [ref=e708]: 0/20 pts (Unclaimed by iana.org)
+                  - generic [ref=e709]:
+                    - generic [ref=e710]:
+                      - generic [ref=e711]: "Why Competitor Leads:"
+                      - generic [ref=e712]: Neither you nor iana.org have fully captured these +20 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e713]:
+                      - generic [ref=e714]: "Recommended Action:"
+                      - generic [ref=e715]: Convert 3–5 headings into natural question queries (e.g. 'What is...', 'How does...') targeted for Featured Snippets.
+                  - generic [ref=e716]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e717] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e720] [cursor=pointer]
+                - generic [ref=e724]:
+                  - generic [ref=e725]:
+                    - generic [ref=e726]:
+                      - generic [ref=e727]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e728]: AEO
+                      - heading "Concise 40–60 Word Direct Answers" [level=3] [ref=e1088]
+                    - generic [ref=e730]: +20 pts Potential Gain
+                  - generic [ref=e732]:
+                    - generic [ref=e733]:
+                      - generic [ref=e734]: Your Site (example.com)
+                      - paragraph [ref=e735]: 0/20 pts (Unclaimed)
+                    - generic [ref=e736]:
+                      - generic [ref=e737]: Competitor (iana.org)
+                      - paragraph [ref=e738]: 0/20 pts (Unclaimed by iana.org)
+                  - generic [ref=e739]:
+                    - generic [ref=e740]:
+                      - generic [ref=e741]: "Why Competitor Leads:"
+                      - generic [ref=e742]: Neither you nor iana.org have fully captured these +20 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e743]:
+                      - generic [ref=e744]: "Recommended Action:"
+                      - generic [ref=e745]: Add 40–60 word answer-first paragraphs directly beneath question headings for immediate quote extraction.
+                  - generic [ref=e746]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e747] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e750] [cursor=pointer]
+                - generic [ref=e754]:
+                  - generic [ref=e755]:
+                    - generic [ref=e756]:
+                      - generic [ref=e757]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e758]: SEO
+                      - heading "Content Depth & Topical Coverage" [level=3] [ref=e1089]
+                    - generic [ref=e760]: +15 pts Potential Gain
+                  - generic [ref=e762]:
+                    - generic [ref=e763]:
+                      - generic [ref=e764]: Your Site (example.com)
+                      - paragraph [ref=e765]: 0/15 pts (Unclaimed)
+                    - generic [ref=e766]:
+                      - generic [ref=e767]: Competitor (iana.org)
+                      - paragraph [ref=e768]: 0/15 pts (Unclaimed by iana.org)
+                  - generic [ref=e769]:
+                    - generic [ref=e770]:
+                      - generic [ref=e771]: "Why Competitor Leads:"
+                      - generic [ref=e772]: Neither you nor iana.org have fully captured these +15 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e773]:
+                      - generic [ref=e774]: "Recommended Action:"
+                      - generic [ref=e775]: Expand topical content to 600+ comprehensive words answering user search intent in depth.
+                  - generic [ref=e776]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e777] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e780] [cursor=pointer]
+                - generic [ref=e784]:
+                  - generic [ref=e785]:
+                    - generic [ref=e786]:
+                      - generic [ref=e787]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e788]: GEO
+                      - heading "Substantive Word Count & Rendering Architecture" [level=3] [ref=e1090]
+                    - generic [ref=e790]: +15 pts Potential Gain
+                  - generic [ref=e792]:
+                    - generic [ref=e793]:
+                      - generic [ref=e794]: Your Site (example.com)
+                      - paragraph [ref=e795]: 5/20 pts (Unclaimed)
+                    - generic [ref=e796]:
+                      - generic [ref=e797]: Competitor (iana.org)
+                      - paragraph [ref=e798]: 5/20 pts (Unclaimed by iana.org)
+                  - generic [ref=e799]:
+                    - generic [ref=e800]:
+                      - generic [ref=e801]: "Why Competitor Leads:"
+                      - generic [ref=e802]: Neither you nor iana.org have fully captured these +15 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e803]:
+                      - generic [ref=e804]: "Recommended Action:"
+                      - generic [ref=e805]: Ensure primary content is rendered server-side so AI search scrapers can read it without running heavy JavaScript.
+                  - generic [ref=e806]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e807] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e810] [cursor=pointer]
+                - generic [ref=e814]:
+                  - generic [ref=e815]:
+                    - generic [ref=e816]:
+                      - generic [ref=e817]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e818]: TECHNICAL-SEO
+                      - heading "Mobile Viewport & OpenGraph Social Meta" [level=3] [ref=e1091]
+                    - generic [ref=e820]: +10 pts Potential Gain
+                  - generic [ref=e822]:
+                    - generic [ref=e823]:
+                      - generic [ref=e824]: Your Site (example.com)
+                      - paragraph [ref=e825]: 10/20 pts (Unclaimed)
+                    - generic [ref=e826]:
+                      - generic [ref=e827]: Competitor (iana.org)
+                      - paragraph [ref=e828]: 10/20 pts (Unclaimed by iana.org)
+                  - generic [ref=e829]:
+                    - generic [ref=e830]:
+                      - generic [ref=e831]: "Why Competitor Leads:"
+                      - generic [ref=e832]: Neither you nor iana.org have fully captured these +10 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e833]:
+                      - generic [ref=e834]: "Recommended Action:"
+                      - generic [ref=e835]: Include <meta name="viewport" content="width=device-width, initial-scale=1"> and OpenGraph (og:title, og:image) tags.
+                  - generic [ref=e836]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e837] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e840] [cursor=pointer]
+                - generic [ref=e844]:
+                  - generic [ref=e845]:
+                    - generic [ref=e846]:
+                      - generic [ref=e847]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e848]: GEO
+                      - heading "AI-Scored Factual Citability & Data Density" [level=3] [ref=e1092]
+                    - generic [ref=e850]: +14 pts Potential Gain
+                  - generic [ref=e852]:
+                    - generic [ref=e853]:
+                      - generic [ref=e854]: Your Site (example.com)
+                      - paragraph [ref=e855]: 1/15 pts (Unclaimed)
+                    - generic [ref=e856]:
+                      - generic [ref=e857]: Competitor (iana.org)
+                      - paragraph [ref=e858]: 5/15 pts (Unclaimed by iana.org)
+                  - generic [ref=e859]:
+                    - generic [ref=e860]:
+                      - generic [ref=e861]: "Why Competitor Leads:"
+                      - generic [ref=e862]: Neither you nor iana.org have fully captured these +14 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e863]:
+                      - generic [ref=e864]: "Recommended Action:"
+                      - generic [ref=e865]: Add statistics, proprietary metrics, and authoritative citations that LLMs love to quote.
+                  - generic [ref=e866]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e867] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e870] [cursor=pointer]
+                - generic [ref=e874]:
+                  - generic [ref=e875]:
+                    - generic [ref=e876]:
+                      - generic [ref=e877]: QUICK WIN / FIRST-MOVER OPPORTUNITY
+                      - generic [ref=e878]: AEO
+                      - heading "AI-Scored Answer Clarity & Snippet Readiness" [level=3] [ref=e1093]
+                    - generic [ref=e880]: +10 pts Potential Gain
+                  - generic [ref=e882]:
+                    - generic [ref=e883]:
+                      - generic [ref=e884]: Your Site (example.com)
+                      - paragraph [ref=e885]: 5/15 pts (Unclaimed)
+                    - generic [ref=e886]:
+                      - generic [ref=e887]: Competitor (iana.org)
+                      - paragraph [ref=e888]: 8/15 pts (Unclaimed by iana.org)
+                  - generic [ref=e889]:
+                    - generic [ref=e890]:
+                      - generic [ref=e891]: "Why Competitor Leads:"
+                      - generic [ref=e892]: Neither you nor iana.org have fully captured these +10 points. Implementing this now gives you an immediate competitive edge!
+                    - generic [ref=e893]:
+                      - generic [ref=e894]: "Recommended Action:"
+                      - generic [ref=e895]: Refactor marketing jargon into clear, authoritative, factual explanations with high clarity.
+                  - generic [ref=e896]:
+                    - button "Apply Fix in Auto Tech Fixer" [ref=e897] [cursor=pointer]
+                    - button "Generate Fix Code" [ref=e900] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=e160] [cursor=pointer]
+  - alert [ref=e158]

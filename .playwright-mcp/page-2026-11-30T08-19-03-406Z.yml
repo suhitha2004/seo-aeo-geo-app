@@ -1,0 +1,63 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - complementary [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e11]:
+          - paragraph [ref=f1e12]: Trifecta
+          - paragraph [ref=f1e13]: SEO • AEO • GEO
+        - navigation [ref=f1e14]:
+          - generic [ref=f1e15]:
+            - paragraph [ref=f1e16]: Diagnostics
+            - generic [ref=f1e17]:
+              - button "Site Audit" [ref=f1e18]
+              - button "Auto Tech Fixer" [ref=f1e23]
+              - button "AI Bot X-Ray" [ref=f1e27]
+              - button "Sitemap Finder" [ref=f1e32]
+          - generic [ref=f1e39]:
+            - paragraph [ref=f1e40]: Intelligence
+            - generic [ref=f1e41]:
+              - button "Competitor Duel" [ref=f1e42]
+              - button "GEO Share of Voice" [ref=f1e53]
+              - button "History 16" [ref=f1e127]:
+                - generic [ref=f1e62]: History
+                - generic [ref=f1e63]: "16"
+      - generic [ref=f1e64]:
+        - generic [ref=f1e65]: Neon PostgreSQL Online
+        - generic [ref=f1e70]: "Engine: Auto Fallback"
+    - generic [ref=f1e74]:
+      - banner [ref=f1e75]:
+        - generic [ref=f1e76]:
+          - generic [ref=f1e77]: Command Center
+          - generic [ref=f1e78]: /
+          - generic [ref=f1e79]: Site Audit
+        - generic [ref=f1e80]:
+          - generic [ref=f1e81]:
+            - generic [ref=f1e85]: "AI Engine:"
+            - combobox "AI Engine:" [ref=f1e86] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=f1e87] [cursor=pointer]:
+            - generic [ref=f1e90]: Dark
+          - button "Export PDF" [ref=f1e91] [cursor=pointer]
+      - main [ref=f1e97]:
+        - generic [ref=f1e99]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=f1e100]
+          - paragraph [ref=f1e101]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=f1e102]:
+          - generic [ref=f1e104]:
+            - generic [ref=f1e105]:
+              - generic [ref=f1e106]: Target Website URL
+              - textbox "https://example.com" [ref=f1e107]: https://prisma.io
+            - generic [ref=f1e108]:
+              - generic [ref=f1e109]: Brand Name (optional)
+              - textbox "Your Brand" [ref=f1e110]
+            - button "Auditing..." [disabled] [ref=f1e723]
+          - generic [ref=f1e725]:
+            - heading "No audit results yet" [level=3] [ref=f1e730]
+            - paragraph [ref=f1e731]: Enter a URL above and click 'Run Full Audit' to analyze SEO, AEO, and GEO readiness.
+  - alert [ref=f1e124]

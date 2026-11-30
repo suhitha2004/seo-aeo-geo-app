@@ -67,7 +67,7 @@ const FixerOutputSchema = z.object({
 
 export async function POST(req) {
     try {
-        const { url, brandName, githubRepo, githubToken, aiProvider } = await req.json();
+        const { url, brandName, githubRepo, githubToken, aiProvider, approvedPatches } = await req.json();
         if (!url) {
             return NextResponse.json({ error: 'Target URL is required.' }, { status: 400 });
         }
@@ -77,6 +77,213 @@ export async function POST(req) {
         const origin = parsedUrl.origin;
         const brand = brandName?.trim() || parsedUrl.hostname.replace(/^www\./, '');
         const token = githubToken?.trim() || process.env.GITHUB_TOKEN;
+
+        // =========================================================================
+        // SPECIAL PATH: Analyst Approval Queue Direct Staging
+        // =========================================================================
+        if (Array.isArray(approvedPatches) && approvedPatches.length > 0) {
+            if (!githubRepo) {
+                return NextResponse.json(
+                    { error: 'GitHub repository (owner/repo) is required to stage approved patches.' },
+                    { status: 400 }
+                );
+            }
+            const parsedRepo = normalizeGithubRepo(githubRepo);
+            if (!parsedRepo) {
+                return NextResponse.json(
+                    { error: `Invalid repository "${githubRepo}". Use "owner/repo" or a valid GitHub URL.` },
+                    { status: 400 }
+                );
+            }
+            if (!token) {
+                return NextResponse.json(
+                    { error: 'GitHub Personal Access Token is required to open an analyst-approved pull request.' },
+                    { status: 401 }
+                );
+            }
+
+            const { owner, repo, fullName } = parsedRepo;
+            const ghHeaders = {
+                Authorization: `Bearer ${token}`,
+                Accept: 'application/vnd.github+json',
+                'X-GitHub-Api-Version': '2022-11-28',
+                'User-Agent': 'TrifectaTechFixer/2.0',
+            };
+
+            // 1. Fetch repo details for default branch
+            const repoRes = await fetch(`https://api.github.com/repos/${owner}/${repo}`, { headers: ghHeaders });
+            if (!repoRes.ok) {
+                const errBody = await repoRes.text();
+                return NextResponse.json({ error: `GitHub error fetching repo ${fullName}: ${errBody}` }, { status: repoRes.status });
+            }
+            const repoData = await repoRes.json();
+            const defaultBranch = repoData.default_branch || 'main';
+
+            // 2. Fetch base commit
+            const refRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/ref/heads/${defaultBranch}`, { headers: ghHeaders });
+            if (!refRes.ok) {
+                const errBody = await refRes.text();
+                return NextResponse.json({ error: `Could not resolve default branch "${defaultBranch}": ${errBody}` }, { status: refRes.status });
+            }
+            const refData = await refRes.json();
+            const baseCommitSha = refData.object.sha;
+
+            // 3. Fetch tree SHA
+            const commitRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/commits/${baseCommitSha}`, { headers: ghHeaders });
+            if (!commitRes.ok) {
+                const errBody = await commitRes.text();
+                return NextResponse.json({ error: `Could not fetch base commit tree: ${errBody}` }, { status: commitRes.status });
+            }
+            const commitData = await commitRes.json();
+            const baseTreeSha = commitData.tree.sha;
+
+            // 4. Construct tree with ONLY the approved files
+            const filesChanged = [];
+            const treeEntries = [];
+
+            approvedPatches.forEach((patch) => {
+                let filePath = patch.targetFile || 'public/fix.txt';
+                if (filePath.includes('<head>') || filePath.includes('layout')) {
+                    filePath = 'public/seo-head-tags.html';
+                }
+                treeEntries.push({
+                    path: filePath,
+                    mode: '100644',
+                    type: 'blob',
+                    content: patch.fixedSnippet || patch.content || '',
+                });
+                filesChanged.push(filePath);
+            });
+
+            // Add documentation of analyst approval
+            const approvalMarkdown = `# Trifecta Analyst Approval Queue: Staged Fixes
+**Target Site**: ${normalizedUrl}
+**Brand**: ${brand}
+**Approved Date**: ${new Date().toISOString()}
+**Approved Patches**: ${approvedPatches.length} items
+
+## Analyst Review Summary
+The following production-ready patches were reviewed and approved by the analyst:
+
+${approvedPatches
+    .map(
+        (p, idx) => `### ${idx + 1}. [${p.category || 'SEO'}] ${p.title}
+- **Target File**: \`${p.targetFile}\`
+- **Impact**: ${p.impact || 'Score boost'}
+- **Justification**: ${p.explanation || 'Approved by analyst.'}
+
+\`\`\`
+${p.fixedSnippet || ''}
+\`\`\`
+`
+    )
+    .join('\n\n')}
+
+---
+*Generated by Trifecta SEO • AEO • GEO Command Center.*
+`;
+
+            treeEntries.push({
+                path: 'TRIFECTA_ANALYST_APPROVAL.md',
+                mode: '100644',
+                type: 'blob',
+                content: approvalMarkdown,
+            });
+            filesChanged.push('TRIFECTA_ANALYST_APPROVAL.md');
+
+            // 5. Create Git Tree
+            const createTreeRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/trees`, {
+                method: 'POST',
+                headers: ghHeaders,
+                body: JSON.stringify({ base_tree: baseTreeSha, tree: treeEntries }),
+            });
+            if (!createTreeRes.ok) {
+                const errBody = await createTreeRes.text();
+                return NextResponse.json({ error: `Failed to create Git tree: ${errBody}` }, { status: 500 });
+            }
+            const treeData = await createTreeRes.json();
+            const newTreeSha = treeData.sha;
+
+            // 6. Create Git Commit
+            const commitMsg = `fix(trifecta): stage ${approvedPatches.length} analyst-approved SEO, AEO & GEO patches\n\nApproved via Human-in-the-Loop Analyst Gate for ${brand}.`;
+            const createCommitRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/commits`, {
+                method: 'POST',
+                headers: ghHeaders,
+                body: JSON.stringify({ message: commitMsg, tree: newTreeSha, parents: [baseCommitSha] }),
+            });
+            if (!createCommitRes.ok) {
+                const errBody = await createCommitRes.text();
+                return NextResponse.json({ error: `Failed to create Git commit: ${errBody}` }, { status: 500 });
+            }
+            const newCommitData = await createCommitRes.json();
+            const newCommitSha = newCommitData.sha;
+
+            // 7. Create Branch
+            const newBranch = `trifecta/approved-fixes-${Date.now()}`;
+            const createRefRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/refs`, {
+                method: 'POST',
+                headers: ghHeaders,
+                body: JSON.stringify({ ref: `refs/heads/${newBranch}`, sha: newCommitSha }),
+            });
+            if (!createRefRes.ok) {
+                const errBody = await createRefRes.text();
+                return NextResponse.json({ error: `Failed to create branch "${newBranch}": ${errBody}` }, { status: 500 });
+            }
+
+            // 8. Open Pull Request
+            const prBody = `## 🛡️ Trifecta Analyst Approval Queue: Verified Production Patches
+**Target Site**: [${normalizedUrl}](${normalizedUrl})
+**Brand**: **${brand}**
+**Sign-off**: ✅ **${approvedPatches.length} Patches Reviewed & Approved by Analyst**
+
+### Staged Files:
+${filesChanged.map((f) => `- \`${f}\``).join('\n')}
+
+### Approved Remediation Details:
+${approvedPatches
+    .map(
+        (p) => `#### ${p.title} (\`${p.targetFile}\`)
+*${p.explanation}*
+- **Impact**: ${p.impact || 'High'}
+`
+    )
+    .join('\n')}
+
+---
+**Human-in-the-Loop Deployment**: You can merge this Pull Request directly on GitHub or click **Merge PR to Deploy Live** in the Trifecta Command Center.`;
+
+            const prRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/pulls`, {
+                method: 'POST',
+                headers: ghHeaders,
+                body: JSON.stringify({
+                    title: `fix(trifecta): ${approvedPatches.length} Analyst-Approved SEO, AEO & GEO Patches`,
+                    head: newBranch,
+                    base: defaultBranch,
+                    body: prBody,
+                }),
+            });
+
+            if (!prRes.ok) {
+                const errBody = await prRes.text();
+                return NextResponse.json({ error: `Failed to open Pull Request: ${errBody}` }, { status: 500 });
+            }
+
+            const prData = await prRes.json();
+            const branchSlug = newBranch.toLowerCase().replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').slice(0, 40);
+            const vercelPreviewUrl = `https://${repo.toLowerCase()}-git-${branchSlug}-${owner.toLowerCase()}.vercel.app`;
+
+            return NextResponse.json({
+                success: true,
+                analystApproved: true,
+                approvedCount: approvedPatches.length,
+                prUrl: prData.html_url,
+                prNumber: prData.number,
+                branchName: newBranch,
+                vercelPreviewUrl,
+                filesChanged,
+                message: `Pull Request #${prData.number} staged successfully on branch "${newBranch}"!`,
+            });
+        }
 
         // =========================================================================
         // STEP 1: Deep Site Crawl (Sitemap check + BFS link spider up to 100 pages)

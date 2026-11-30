@@ -148,6 +148,7 @@ export async function generateTextWithFallback(options, preferredProvider = 'aut
 
             return {
                 ...result,
+                text: result.text,
                 modelUsed: candidate.modelId,
                 providerUsed: candidate.provider,
             };
@@ -185,6 +186,7 @@ export async function generateObjectWithFallback(options, preferredProvider = 'a
 
             return {
                 ...result,
+                object: result.object,
                 modelUsed: candidate.modelId,
                 providerUsed: candidate.provider,
             };

@@ -1,0 +1,227 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Trifecta
+          - paragraph [ref=e13]: SEO • AEO • GEO
+        - navigation [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: Diagnostics
+            - generic [ref=e17]:
+              - button "Site Audit" [ref=e18]
+              - button "SEO (On-Page)" [ref=e23]
+              - button "Technical SEO" [ref=e28]
+              - button "AEO (Answer Engine)" [ref=e34]
+              - button "GEO (Generative Engine)" [ref=e39]
+              - button "Auto Tech Fixer" [ref=e44]
+              - button "AI Bot X-Ray" [ref=e48]
+              - button "Sitemap Finder" [ref=e53]
+          - generic [ref=e60]:
+            - paragraph [ref=e61]: Intelligence
+            - generic [ref=e62]:
+              - button "Competitor Duel" [ref=e63]
+              - button "GEO Share of Voice" [ref=e74]
+              - button "History 17" [ref=e146]:
+                - generic [ref=e83]: History
+                - generic [ref=e84]: "17"
+      - generic [ref=e85]:
+        - generic [ref=e86]: Neon PostgreSQL Online
+        - generic [ref=e91]: "Engine: Auto Fallback"
+    - generic [ref=e95]:
+      - banner [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]: Command Center
+          - generic [ref=e99]: /
+          - generic [ref=e100]: Technical SEO
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e106]: "AI Engine:"
+            - combobox "AI Engine:" [ref=e107] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=e108] [cursor=pointer]:
+            - generic [ref=e111]: Dark
+          - button "Export PDF" [ref=e112] [cursor=pointer]
+      - main [ref=e118]:
+        - generic [ref=e120]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=e121]
+          - paragraph [ref=e122]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=e123]:
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - generic [ref=e127]: Target Website URL
+              - textbox "https://example.com" [ref=e128]
+            - generic [ref=e129]:
+              - generic [ref=e130]: Brand Name (optional)
+              - textbox "Your Brand" [ref=e131]: Example
+            - button "Run Full Audit" [ref=e162] [cursor=pointer]
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - button "Overview 27" [ref=e165] [cursor=pointer]:
+                - generic [ref=e169]: Overview
+                - generic [ref=e170]: "27"
+              - button "SEO (On-Page) 30" [ref=e171] [cursor=pointer]:
+                - generic [ref=e175]: SEO (On-Page)
+                - generic [ref=e176]: "30"
+              - button "Technical SEO 30" [ref=e177] [cursor=pointer]:
+                - generic [ref=e182]: Technical SEO
+                - generic [ref=e183]: "30"
+              - button "AEO (Answer Engine) 9" [ref=e184] [cursor=pointer]:
+                - generic [ref=e188]: AEO (Answer Engine)
+                - generic [ref=e189]: "9"
+              - button "GEO (Generative Engine) 39" [ref=e190] [cursor=pointer]:
+                - generic [ref=e194]: GEO (Generative Engine)
+                - generic [ref=e195]: "39"
+            - generic [ref=e199]:
+              - generic [ref=e200]:
+                - generic [ref=e201]:
+                  - generic [ref=e202]: D
+                  - generic [ref=e203]: 30/100
+                - generic [ref=e204]:
+                  - generic [ref=e205]: Technical SEO Performance
+                  - heading "Critical Technical SEO Gaps" [level=2] [ref=e209]
+                  - paragraph [ref=e210]: HTTPS Security, Canonical URL, robots.txt, sitemap.xml & Viewport Directives
+                  - paragraph [ref=e211]: https://example.com/
+              - generic [ref=e212]:
+                - button "Generate Tech Fixes" [ref=e213] [cursor=pointer]
+                - button "Auto-Fix" [ref=e217] [cursor=pointer]
+                - button "Print PDF" [ref=e220] [cursor=pointer]
+            - generic [ref=e225]:
+              - generic [ref=e227] [cursor=pointer]:
+                - generic [ref=e228]:
+                  - paragraph [ref=e233]: On-Page SEO
+                  - generic [ref=e234]:
+                    - generic [ref=e235]: "30"
+                    - generic [ref=e236]: /100
+                  - generic [ref=e237]: 25% weight
+                - generic [ref=e238]: "30"
+              - generic [ref=e247] [cursor=pointer]:
+                - generic [ref=e248]:
+                  - paragraph [ref=e254]: Technical SEO
+                  - generic [ref=e255]:
+                    - generic [ref=e256]: "30"
+                    - generic [ref=e257]: /100
+                  - generic [ref=e258]: 25% weight
+                - generic [ref=e259]: "30"
+              - generic [ref=e268] [cursor=pointer]:
+                - generic [ref=e269]:
+                  - paragraph [ref=e274]: AEO Readiness
+                  - generic [ref=e275]:
+                    - generic [ref=e276]: "9"
+                    - generic [ref=e277]: /100
+                  - generic [ref=e278]: 25% weight
+                - generic [ref=e279]: "9"
+              - generic [ref=e288] [cursor=pointer]:
+                - generic [ref=e289]:
+                  - paragraph [ref=e294]: GEO Authority
+                  - generic [ref=e295]:
+                    - generic [ref=e296]: "39"
+                    - generic [ref=e297]: /100
+                  - generic [ref=e298]: 25% weight
+                - generic [ref=e299]: "39"
+            - generic [ref=e307]:
+              - generic [ref=e308]:
+                - generic [ref=e309]:
+                  - heading "Itemized Mathematical Score Breakdown" [level=2] [ref=e313]
+                  - paragraph [ref=e314]: Every point is mathematically verified from real HTML, HTTP headers, robots.txt directives, and AI citation signals.
+                - generic [ref=e316]:
+                  - generic [ref=e317]: "Filtered: Technical SEO (5 checks)"
+                  - button "View All" [ref=e318] [cursor=pointer]
+              - generic [ref=e319]:
+                - generic [ref=e321]:
+                  - generic [ref=e322]: "Technical SEO Verified Points:"
+                  - generic [ref=e323]: 30 earned
+                  - generic [ref=e324]: /
+                  - generic [ref=e325]: 100 maximum pts
+                  - generic [ref=e326]: "(Normalized Score: 30/100)"
+                - generic [ref=e327]:
+                  - generic [ref=e328]: =
+                  - generic [ref=e329]: 30 / 100
+              - generic [ref=e330]:
+                - generic [ref=e331]:
+                  - generic [ref=e332]:
+                    - generic [ref=e333]:
+                      - generic [ref=e334]: Technical SEO
+                      - generic [ref=e335]: HTTPS Security & 200 OK Status
+                    - paragraph [ref=e336]: Secure HTTPS connection with HTTP 200 OK (https://example.com/).
+                  - generic [ref=e337]:
+                    - generic [ref=e339]:
+                      - generic [ref=e340]: "+20"
+                      - generic [ref=e341]: / 20 pts
+                    - generic [ref=e344]: Pass
+                - generic [ref=e348]:
+                  - generic [ref=e349]:
+                    - generic [ref=e350]:
+                      - generic [ref=e351]: Technical SEO
+                      - generic [ref=e352]: Canonical URL Tag Implementation
+                    - paragraph [ref=e353]: Missing <link rel="canonical"> tag in HTML head.
+                  - generic [ref=e354]:
+                    - generic [ref=e356]:
+                      - generic [ref=e357]: "+0"
+                      - generic [ref=e358]: / 20 pts
+                    - generic [ref=e360]: Fail
+                - generic [ref=e365]:
+                  - generic [ref=e366]:
+                    - generic [ref=e367]:
+                      - generic [ref=e368]: Technical SEO
+                      - generic [ref=e369]: Root robots.txt & sitemap.xml Directives
+                    - paragraph [ref=e370]: "0/20 pts: robots.txt missing | sitemap.xml missing."
+                  - generic [ref=e371]:
+                    - generic [ref=e373]:
+                      - generic [ref=e374]: "+0"
+                      - generic [ref=e375]: / 20 pts
+                    - generic [ref=e377]: Fail
+                - generic [ref=e382]:
+                  - generic [ref=e383]:
+                    - generic [ref=e384]:
+                      - generic [ref=e385]: Technical SEO
+                      - generic [ref=e386]: Mobile Viewport & OpenGraph Social Meta
+                    - paragraph [ref=e387]: "10/20 pts: Mobile viewport meta tag configured | Missing OpenGraph meta tags."
+                  - generic [ref=e388]:
+                    - generic [ref=e390]:
+                      - generic [ref=e391]: "+10"
+                      - generic [ref=e392]: / 20 pts
+                    - generic [ref=e395]: Partial
+                - generic [ref=e398]:
+                  - generic [ref=e399]:
+                    - generic [ref=e400]:
+                      - generic [ref=e401]: Technical SEO
+                      - generic [ref=e402]: Internal Link Architecture & Crawlability
+                    - paragraph [ref=e403]: 0 internal page links discovered on site for search crawler discovery.
+                  - generic [ref=e404]:
+                    - generic [ref=e406]:
+                      - generic [ref=e407]: "+0"
+                      - generic [ref=e408]: / 20 pts
+                    - generic [ref=e410]: Fail
+            - generic [ref=e416]:
+              - generic [ref=e417]:
+                - generic [ref=e418]: "Brand: Example"
+                - generic [ref=e423]: "llms.txt: Missing"
+                - generic [ref=e427]: "Schemas: None"
+                - generic [ref=e433]: Rendered DOM (56w)
+                - generic [ref=e437]: "sitemap.xml: Missing"
+              - button "Generate Tech Fixes" [ref=e444] [cursor=pointer]
+            - generic [ref=e449]:
+              - generic [ref=e450]: "AI Crawlers:"
+              - generic [ref=e451]: "GPTBot: Allowed"
+              - generic [ref=e455]: "OAI-SearchBot: Allowed"
+              - generic [ref=e459]: "Google-Extended: Allowed"
+              - generic [ref=e463]: "ClaudeBot: Allowed"
+              - generic [ref=e467]: "PerplexityBot: Allowed"
+            - generic [ref=e471]:
+              - generic [ref=e472]:
+                - heading "Diagnostic Findings (Technical SEO)" [level=2] [ref=e473]
+                - generic [ref=e476]: 5 issues
+              - paragraph [ref=e483]: "[Technical SEO] Missing canonical link tag (<link rel=\"canonical\">) to prevent duplicate content indexing."
+              - paragraph [ref=e490]: "[Technical SEO] Missing /robots.txt at https://example.com/robots.txt."
+              - paragraph [ref=e497]: "[Technical SEO] Missing /sitemap.xml at https://example.com/sitemap.xml."
+              - paragraph [ref=e504]: "[Technical SEO] Missing OpenGraph meta tags (og:title, og:image) for social scrapers."
+              - paragraph [ref=e511]: "[Technical SEO] No internal links discovered across page or sitemap."
+  - button "Open Next.js Dev Tools" [ref=e152] [cursor=pointer]
+  - alert [ref=e145]

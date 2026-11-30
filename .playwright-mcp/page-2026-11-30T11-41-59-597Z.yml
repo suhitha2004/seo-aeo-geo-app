@@ -1,0 +1,77 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Trifecta
+          - paragraph [ref=e13]: SEO • AEO • GEO
+        - navigation [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: Diagnostics
+            - generic [ref=e17]:
+              - button "Site Audit" [ref=e18]
+              - button "SEO (On-Page)" [ref=e23]
+              - button "Technical SEO" [ref=e28]
+              - button "AEO (Answer Engine)" [ref=e34]
+              - button "GEO (Generative Engine)" [ref=e39]
+              - button "Blockers & Gaps" [ref=e44]
+              - button "Analyst Approval" [ref=e48]
+              - button "GEO Citation Check" [ref=e54]
+              - button "Auto Tech Fixer" [ref=e59]
+              - button "AI Bot X-Ray" [ref=e63]
+              - button "Sitemap Finder" [ref=e68]
+          - generic [ref=e75]:
+            - paragraph [ref=e76]: Intelligence
+            - generic [ref=e77]:
+              - button "Competitor Duel" [ref=e78]
+              - button "GEO Share of Voice" [ref=e89]
+              - button "History 0" [ref=e93]:
+                - generic [ref=e98]: History
+                - generic [ref=e99]: "0"
+      - generic [ref=e100]:
+        - generic [ref=e101]: Neon PostgreSQL Online
+        - generic [ref=e106]: "Engine: Auto Fallback"
+    - generic [ref=e110]:
+      - banner [ref=e111]:
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e118]: "Workspace:"
+            - combobox "Workspace:" [ref=e119] [cursor=pointer]:
+              - option "+ New Workspace..." [selected]
+          - generic [ref=e120]:
+            - generic [ref=e123]: "Project:"
+            - combobox "Project:" [ref=e124] [cursor=pointer]:
+              - option "Select Project ▾ (0)" [selected]
+              - option "+ Add Project Once..."
+          - button "Add Project Once" [ref=e125] [cursor=pointer]
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - generic [ref=e133]: "AI Engine:"
+            - combobox "AI Engine:" [ref=e134] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=e135] [cursor=pointer]:
+            - generic [ref=e138]: Dark
+          - button "Export PDF" [ref=e139] [cursor=pointer]
+      - main [ref=e145]:
+        - generic [ref=e147]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=e148]
+          - paragraph [ref=e149]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=e150]:
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - generic [ref=e154]: Target Website URL
+              - textbox "https://example.com" [ref=e155]
+            - generic [ref=e156]:
+              - generic [ref=e157]: Brand Name (optional)
+              - textbox "Your Brand" [ref=e158]
+            - button "Run Full Audit" [ref=e160] [cursor=pointer]
+          - generic [ref=e165]:
+            - heading "No audit results yet" [level=3] [ref=e170]
+            - paragraph [ref=e171]: Enter a URL above and click 'Run Full Audit' to analyze On-Page SEO, Technical SEO, AEO, and GEO readiness.
+  - button "Open Next.js Dev Tools" [ref=e177] [cursor=pointer]

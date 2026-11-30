@@ -1,10 +1,19 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/prisma';
 
-export async function GET() {
+export async function GET(request) {
     try {
+        const { searchParams } = new URL(request.url);
+        const workspaceId = searchParams.get('workspaceId');
+
+        const whereClause = {};
+        if (workspaceId && workspaceId !== 'all') {
+            whereClause.workspaceId = workspaceId;
+        }
+
         const projects = await prisma.project.findMany({
-            orderBy: { createdAt: 'desc' },
+            where: whereClause,
+            orderBy: { updatedAt: 'desc' },
             include: {
                 audits: {
                     orderBy: { createdAt: 'desc' },

@@ -1,0 +1,157 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - complementary [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e11]:
+          - paragraph [ref=f1e12]: Trifecta
+          - paragraph [ref=f1e13]: SEO • AEO • GEO
+        - navigation [ref=f1e14]:
+          - generic [ref=f1e15]:
+            - paragraph [ref=f1e16]: Diagnostics
+            - generic [ref=f1e17]:
+              - button "Site Audit" [ref=f1e18]
+              - button "SEO (On-Page)" [ref=f1e23]
+              - button "Technical SEO" [ref=f1e28]
+              - button "AEO (Answer Engine)" [ref=f1e34]
+              - button "GEO (Generative Engine)" [ref=f1e39]
+              - button "Blockers & Gaps" [ref=f1e44]
+              - button "Analyst Approval" [ref=f1e48]
+              - button "GEO Citation Check" [ref=f1e54]
+              - button "Auto Tech Fixer" [ref=f1e59]
+              - button "AI Bot X-Ray" [ref=f1e63]
+              - button "Sitemap Finder" [ref=f1e68]
+          - generic [ref=f1e75]:
+            - paragraph [ref=f1e76]: Intelligence
+            - generic [ref=f1e77]:
+              - button "Competitor Duel" [ref=f1e78]
+              - button "GEO Share of Voice" [ref=f1e89]
+              - button "History 21" [ref=f1e170]:
+                - generic [ref=f1e98]: History
+                - generic [ref=f1e99]: "21"
+      - generic [ref=f1e100]:
+        - generic [ref=f1e101]: Neon PostgreSQL Online
+        - generic [ref=f1e106]: "Engine: Auto Fallback"
+    - generic [ref=f1e110]:
+      - banner [ref=f1e111]:
+        - generic [ref=f1e112]:
+          - generic [ref=f1e113]: Command Center
+          - generic [ref=f1e114]: /
+          - generic [ref=f1e115]: GEO Citation Check
+        - generic [ref=f1e116]:
+          - generic [ref=f1e117]:
+            - generic [ref=f1e121]: "AI Engine:"
+            - combobox "AI Engine:" [ref=f1e122] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Switch to Dark Theme" [ref=f1e123] [cursor=pointer]:
+            - generic [ref=f1e126]: Dark
+          - button "Export PDF" [ref=f1e127] [cursor=pointer]
+      - main [ref=f1e133]:
+        - generic [ref=f1e135]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=f1e136]
+          - paragraph [ref=f1e137]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=f1e3768]:
+          - generic [ref=f1e3770]:
+            - generic [ref=f1e3771]:
+              - generic [ref=f1e3772]: Target Website URL
+              - textbox "https://example.com" [ref=f1e3773]: https://iana.org
+            - generic [ref=f1e3774]:
+              - generic [ref=f1e3775]: Brand Name (optional)
+              - textbox "Your Brand" [ref=f1e3776]: Iana
+            - button "Run Full Audit" [ref=f1e3853] [cursor=pointer]
+          - generic [ref=f1e3782]:
+            - generic [ref=f1e3783]:
+              - generic [ref=f1e3788]:
+                - generic [ref=f1e3789]:
+                  - heading "Backend Crawl & Pipeline Telemetry" [level=3] [ref=f1e3790]
+                  - generic [ref=f1e3791]: 5/5 Steps Verified
+                - paragraph [ref=f1e3792]: Real-time HTTP statuses, response latencies, bot simulation, and fallback decisions.
+              - generic [ref=f1e3793]:
+                - generic [ref=f1e3857]:
+                  - generic [ref=f1e3858]: 13312 ms
+                  - generic [ref=f1e3859]: •
+                  - generic [ref=f1e3860]: 14.4 KB
+                - button "Collapse" [ref=f1e3794] [cursor=pointer]
+            - generic [ref=f1e3799]:
+              - generic [ref=f1e3800] [cursor=pointer]:
+                - generic [ref=f1e3801]:
+                  - generic [ref=f1e3802]: Step 1
+                  - generic [ref=f1e3803]: 200 OK
+                - paragraph [ref=f1e3804]: Root Domain & AI Bot Policy Discovery
+                - paragraph [ref=f1e3805]: https://iana.org/robots.txt
+                - generic [ref=f1e3806]:
+                  - generic [ref=f1e3807]: 952ms
+                  - generic [ref=f1e3808]: 24B
+              - generic [ref=f1e3809] [cursor=pointer]:
+                - generic [ref=f1e3810]:
+                  - generic [ref=f1e3811]: Step 2
+                  - generic [ref=f1e3812]: 404 Missing
+                - paragraph [ref=f1e3813]: XML Sitemap Discovery & Subpage Sampling
+                - paragraph [ref=f1e3814]: https://iana.org/sitemap.xml
+                - generic [ref=f1e3815]:
+                  - generic [ref=f1e3816]: 950ms
+                  - generic [ref=f1e3817]: 4216B
+              - generic [ref=f1e3818] [cursor=pointer]:
+                - generic [ref=f1e3819]:
+                  - generic [ref=f1e3820]: Step 3
+                  - generic [ref=f1e3821]: 200 OK
+                - paragraph [ref=f1e3822]: Primary HTML Fetch & DOM Evaluation
+                - paragraph [ref=f1e3823]: https://iana.org/
+                - generic [ref=f1e3824]:
+                  - generic [ref=f1e3825]: 975ms
+                  - generic [ref=f1e3826]: 6253B
+              - generic [ref=f1e3827] [cursor=pointer]:
+                - generic [ref=f1e3828]:
+                  - generic [ref=f1e3829]: Step 4
+                  - generic [ref=f1e3830]: 404 Missing
+                - paragraph [ref=f1e3831]: Structured Data, /llms.txt & Meta Signal Extraction
+                - paragraph [ref=f1e3832]: https://iana.org/llms.txt
+                - generic [ref=f1e3833]:
+                  - generic [ref=f1e3834]: 959ms
+                  - generic [ref=f1e3835]: 4216B
+              - generic [ref=f1e3836] [cursor=pointer]:
+                - generic [ref=f1e3837]:
+                  - generic [ref=f1e3838]: Step 5
+                  - generic [ref=f1e3839]: Calculated
+                - paragraph [ref=f1e3840]: Deterministic Weighted Scoring & GEO Citation Check
+                - paragraph [ref=f1e3841]: https://iana.org/
+                - generic [ref=f1e3842]:
+                  - generic [ref=f1e3843]: 9476ms
+                  - generic [ref=f1e3844]: "--"
+          - generic [ref=f1e3867]:
+            - generic [ref=f1e3868]:
+              - button "Overview 48" [ref=f1e3869] [cursor=pointer]:
+                - generic [ref=f1e3873]: Overview
+                - generic [ref=f1e3874]: "48"
+              - button "SEO (On-Page) 56" [ref=f1e3875] [cursor=pointer]:
+                - generic [ref=f1e3879]: SEO (On-Page)
+                - generic [ref=f1e3880]: "56"
+              - button "Technical SEO 74" [ref=f1e3881] [cursor=pointer]:
+                - generic [ref=f1e3886]: Technical SEO
+                - generic [ref=f1e3887]: "74"
+              - button "AEO (Answer) 24" [ref=f1e3888] [cursor=pointer]:
+                - generic [ref=f1e3892]: AEO (Answer)
+                - generic [ref=f1e3893]: "24"
+              - button "GEO (Generative) 38" [ref=f1e3894] [cursor=pointer]:
+                - generic [ref=f1e3898]: GEO (Generative)
+                - generic [ref=f1e3899]: "38"
+              - button "Blockers & Gaps 12" [ref=f1e3900] [cursor=pointer]:
+                - generic [ref=f1e3903]: Blockers & Gaps
+                - generic [ref=f1e3904]: "12"
+              - button "Analyst Queue 5" [ref=f1e3905] [cursor=pointer]:
+                - generic [ref=f1e3910]: Analyst Queue
+                - generic [ref=f1e3911]: "5"
+              - button "GEO Citation Check 38" [active] [ref=f1e3912] [cursor=pointer]:
+                - generic [ref=f1e3916]: GEO Citation Check
+                - generic [ref=f1e3917]: "38"
+            - generic [ref=f1e4615]:
+              - heading "No GEO Citation Data Yet" [level=3] [ref=f1e4619]
+              - paragraph [ref=f1e4620]: Run a site audit to compute deterministic GEO citation authority and buyer-intent prompt readiness.
+  - button "Open Next.js Dev Tools" [ref=f1e165] [cursor=pointer]
+  - alert [ref=f1e169]
+  - generic [aria-hidden] [ref=f1e3767]: (11:19
