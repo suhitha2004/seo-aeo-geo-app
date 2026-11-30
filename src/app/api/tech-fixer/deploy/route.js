@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { normalizeGithubRepo } from '@/lib/github';
 
 export async function POST(req) {
     try {
@@ -6,7 +7,7 @@ export async function POST(req) {
 
         if (!githubRepo || !prNumber) {
             return NextResponse.json(
-                { error: 'GitHub repository (owner/repo) and PR number are required for deployment.' },
+                { error: 'GitHub repository and PR number are required for deployment.' },
                 { status: 400 }
             );
         }
@@ -22,15 +23,15 @@ export async function POST(req) {
             );
         }
 
-        const parts = githubRepo.trim().split('/');
-        if (parts.length !== 2 || !parts[0] || !parts[1]) {
+        const parsedRepo = normalizeGithubRepo(githubRepo);
+        if (!parsedRepo) {
             return NextResponse.json(
-                { error: 'Invalid GitHub repository format. Use "owner/repo" (e.g., suhitha2004/seo-aeo-geo-app).' },
+                { error: `Invalid repository "${githubRepo}". Use "owner/repo" or a valid GitHub URL.` },
                 { status: 400 }
             );
         }
 
-        const [owner, repo] = parts;
+        const { owner, repo, fullName } = parsedRepo;
         const mergeUrl = `https://api.github.com/repos/${owner}/${repo}/pulls/${prNumber}/merge`;
 
         const response = await fetch(mergeUrl, {
@@ -55,7 +56,7 @@ export async function POST(req) {
                 {
                     error:
                         data.message ||
-                        `GitHub merge failed with status ${response.status}. Ensure the PR is not conflicted and the token has 'repo' write permissions.`,
+                        `GitHub merge failed with status ${response.status}. Ensure the PR has no conflicts and your token has write access.`,
                     details: data,
                 },
                 { status: response.status }
@@ -68,9 +69,9 @@ export async function POST(req) {
             sha: data.sha,
             message:
                 data.message ||
-                `Pull request #${prNumber} successfully merged into production branch. Vercel production deployment initiated.`,
+                `Pull request #${prNumber} successfully merged into default branch. Production deployment triggered!`,
             prNumber,
-            repo: `${owner}/${repo}`,
+            repo: fullName,
         });
     } catch (err) {
         console.error('Tech Fixer Deploy Error:', err);

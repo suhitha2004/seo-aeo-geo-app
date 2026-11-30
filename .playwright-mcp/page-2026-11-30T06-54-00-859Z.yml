@@ -1,0 +1,70 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e11]:
+          - paragraph [ref=e12]: Trifecta
+          - paragraph [ref=e13]: SEO • AEO • GEO
+        - navigation [ref=e14]:
+          - generic [ref=e15]:
+            - paragraph [ref=e16]: Diagnostics
+            - generic [ref=e17]:
+              - button "Site Audit" [ref=e18]
+              - button "Auto Tech Fixer" [ref=e23]
+              - button "AI Bot X-Ray" [ref=e27]
+              - button "Sitemap Finder" [ref=e32]
+          - generic [ref=e39]:
+            - paragraph [ref=e40]: Intelligence
+            - generic [ref=e41]:
+              - button "Competitor Duel" [ref=e42]
+              - button "GEO Share of Voice" [active] [ref=e53]
+              - button "History 15" [ref=e129]:
+                - generic [ref=e62]: History
+                - generic [ref=e63]: "15"
+      - generic [ref=e64]:
+        - generic [ref=e65]: Neon PostgreSQL Online
+        - generic [ref=e70]: "Engine: Auto Fallback"
+    - generic [ref=e74]:
+      - banner [ref=e75]:
+        - generic [ref=e76]:
+          - generic [ref=e77]: Command Center
+          - generic [ref=e78]: /
+          - generic [ref=e79]: GEO Share of Voice
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - generic [ref=e85]: "AI Engine:"
+            - combobox "AI Engine:" [ref=e86] [cursor=pointer]:
+              - option "⚡ Auto Fallback (Resilient)" [selected]
+              - option "Google Gemini (3.8 Flash)"
+              - option "Groq (GPT-OSS 120B)"
+              - option "OpenRouter (Free)"
+              - option "Mistral (Free)"
+              - option "OpenAI (GPT-4o Mini)"
+              - option "Anthropic Claude (Sonnet 4.6)"
+          - button "Export PDF" [ref=e87]
+      - main [ref=e93]:
+        - generic [ref=e95]:
+          - heading "Unified SEO • AEO • GEO Command Center" [level=1] [ref=e96]
+          - paragraph [ref=e97]: Audit search readiness, auto-patch technical SEO defects, inspect AI crawler views, duel competitors, and measure LLM Share of Voice.
+        - generic [ref=e130]:
+          - generic [ref=e132]:
+            - generic [ref=e133]:
+              - generic [ref=e134]:
+                - generic [ref=e135]: Target Brand Name
+                - textbox "Your Brand" [ref=e136]
+              - generic [ref=e137]:
+                - generic [ref=e138]: Brand Domain
+                - textbox "yoursite.com" [ref=e139]
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - generic [ref=e142]: Buyer-Intent AI Prompts (1-5)
+                - button "+ Fill Samples" [ref=e143]
+              - textbox "One prompt per line..." [ref=e144]
+            - generic [ref=e145]:
+              - generic [ref=e146]: Runs up to 5 prompts and calculates AI Share of Voice.
+              - button "Measure Share of Voice" [ref=e147]
+          - generic [ref=e151]:
+            - heading "No GEO analysis yet" [level=3] [ref=e155]
+            - paragraph [ref=e156]: Enter your brand and buyer-intent prompts to measure your AI Share of Voice.
+  - button "Open Next.js Dev Tools" [ref=e125] [cursor=pointer]
+  - alert [ref=e157]

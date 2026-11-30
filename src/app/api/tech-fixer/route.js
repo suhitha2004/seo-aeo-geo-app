@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import * as cheerio from 'cheerio';
 import { generateObjectWithFallback } from '@/lib/ai-provider';
+import { normalizeGithubRepo } from '@/lib/github';
 import { z } from 'zod';
 
 const BROWSER_HEADERS = {
@@ -337,26 +338,34 @@ Requirements for Output:
         let prUrl = null;
         let prNumber = null;
         let branchName = null;
+        let vercelPreviewUrl = null;
+        let githubError = null;
         const filesChanged = [];
 
-        if (githubRepo && token) {
-            try {
-                const repoTrimmed = githubRepo.trim();
-                const parts = repoTrimmed.split('/');
-                if (parts.length === 2 && parts[0] && parts[1]) {
-                    const [owner, repo] = parts;
-                    const ghHeaders = {
-                        Authorization: `Bearer ${token}`,
-                        Accept: 'application/vnd.github+json',
-                        'X-GitHub-Api-Version': '2022-11-28',
-                        'User-Agent': 'TrifectaTechFixer/2.0',
-                    };
+        if (githubRepo) {
+            const parsedRepo = normalizeGithubRepo(githubRepo);
+            if (!parsedRepo) {
+                githubError = `Invalid repository "${githubRepo}". Please enter "owner/repo" or a valid GitHub URL.`;
+            } else if (!token) {
+                githubError = 'GitHub Personal Access Token is required to open a pull request.';
+            } else {
+                const { owner, repo, fullName } = parsedRepo;
+                const ghHeaders = {
+                    Authorization: `Bearer ${token}`,
+                    Accept: 'application/vnd.github+json',
+                    'X-GitHub-Api-Version': '2022-11-28',
+                    'User-Agent': 'TrifectaTechFixer/2.0',
+                };
 
+                try {
                     // 1. Get repository details to discover default branch
                     const repoRes = await fetch(`https://api.github.com/repos/${owner}/${repo}`, {
                         headers: ghHeaders,
                     });
-                    if (repoRes.ok) {
+                    if (!repoRes.ok) {
+                        const errBody = await repoRes.text();
+                        githubError = `GitHub error (${repoRes.status}) fetching repo ${fullName}: ${errBody}`;
+                    } else {
                         const repoData = await repoRes.json();
                         const defaultBranch = repoData.default_branch || 'main';
 
@@ -365,7 +374,10 @@ Requirements for Output:
                             `https://api.github.com/repos/${owner}/${repo}/git/ref/heads/${defaultBranch}`,
                             { headers: ghHeaders }
                         );
-                        if (refRes.ok) {
+                        if (!refRes.ok) {
+                            const errBody = await refRes.text();
+                            githubError = `Could not resolve default branch "${defaultBranch}": ${errBody}`;
+                        } else {
                             const refData = await refRes.json();
                             const baseCommitSha = refData.object.sha;
 
@@ -374,7 +386,10 @@ Requirements for Output:
                                 `https://api.github.com/repos/${owner}/${repo}/git/commits/${baseCommitSha}`,
                                 { headers: ghHeaders }
                             );
-                            if (commitRes.ok) {
+                            if (!commitRes.ok) {
+                                const errBody = await commitRes.text();
+                                githubError = `Could not fetch base commit tree: ${errBody}`;
+                            } else {
                                 const commitData = await commitRes.json();
                                 const baseTreeSha = commitData.tree.sha;
 
@@ -403,13 +418,14 @@ ${generatedObject.summary}
 1. \`public/llms.txt\` - Official llmstxt.org AI crawler manifest.
 2. \`public/robots.txt\` - Optimized crawler permissions allowing AI and search engines.
 3. \`public/sitemap.xml\` - XML sitemap indexing all reachable site pages.
-4. \`public/seo-schema.json\` - JSON-LD Organization & WebSite structured data schema.
-5. \`TRIFECTA_FIX_REPORT.md\` - Full audit report and change log.
+4. \`public/schema.json\` - JSON-LD Organization & WebSite structured data schema.
+5. \`public/seo-schema.json\` - Mirror copy for legacy schema consumers.
+6. \`TRIFECTA_FIX_REPORT.md\` - Full audit report and change log.
 
 ## Granular Code Patches
 ${generatedObject.patches
-                                    .map(
-                                        (p) => `### [${p.severity.toUpperCase()}] ${p.category} — ${p.issueTitle}
+    .map(
+        (p) => `### [${p.severity.toUpperCase()}] ${p.category} — ${p.issueTitle}
 **Target Location**: \`${p.targetLocation}\`
 *${p.explanation}*
 
@@ -421,14 +437,14 @@ ${p.currentSnippet}
 ${p.fixedSnippet}
 \`\`\`
 `
-                                    )
-                                    .join('\n\n')}
+    )
+    .join('\n\n')}
 
 ---
 *Generated by Trifecta SEO • AEO • GEO Command Center.*
 `;
 
-                                // 4. Create Git Tree with all 5 files
+                                // 4. Create Git Tree with all files
                                 const treePayload = {
                                     base_tree: baseTreeSha,
                                     tree: [
@@ -449,6 +465,12 @@ ${p.fixedSnippet}
                                             mode: '100644',
                                             type: 'blob',
                                             content: generatedObject.sitemapXmlContent,
+                                        },
+                                        {
+                                            path: 'public/schema.json',
+                                            mode: '100644',
+                                            type: 'blob',
+                                            content: generatedObject.seoSchemaJsonContent,
                                         },
                                         {
                                             path: 'public/seo-schema.json',
@@ -474,7 +496,10 @@ ${p.fixedSnippet}
                                     }
                                 );
 
-                                if (createTreeRes.ok) {
+                                if (!createTreeRes.ok) {
+                                    const errBody = await createTreeRes.text();
+                                    githubError = `Could not create Git tree: ${errBody}`;
+                                } else {
                                     const treeData = await createTreeRes.json();
                                     const newTreeSha = treeData.sha;
 
@@ -493,12 +518,15 @@ ${p.fixedSnippet}
                                         }
                                     );
 
-                                    if (createCommitRes.ok) {
+                                    if (!createCommitRes.ok) {
+                                        const errBody = await createCommitRes.text();
+                                        githubError = `Could not create Git commit: ${errBody}`;
+                                    } else {
                                         const newCommitData = await createCommitRes.json();
                                         const newCommitSha = newCommitData.sha;
 
                                         // 6. Create staging branch pointing to new commit
-                                        const newBranch = `trifecta-auto-fix-${Date.now()}`;
+                                        const newBranch = `trifecta/seo-aeo-geo-fixes-${Date.now()}`;
                                         const createRefRes = await fetch(
                                             `https://api.github.com/repos/${owner}/${repo}/git/refs`,
                                             {
@@ -511,15 +539,27 @@ ${p.fixedSnippet}
                                             }
                                         );
 
-                                        if (createRefRes.ok) {
+                                        if (!createRefRes.ok) {
+                                            const errBody = await createRefRes.text();
+                                            githubError = `Could not create branch "${newBranch}": ${errBody}`;
+                                        } else {
                                             branchName = newBranch;
                                             filesChanged.push(
                                                 'public/llms.txt',
                                                 'public/robots.txt',
                                                 'public/sitemap.xml',
+                                                'public/schema.json',
                                                 'public/seo-schema.json',
                                                 'TRIFECTA_FIX_REPORT.md'
                                             );
+
+                                            // Calculate Vercel preview URL
+                                            const branchSlug = newBranch
+                                                .toLowerCase()
+                                                .replace(/[^a-z0-9-]/g, '-')
+                                                .replace(/-+/g, '-')
+                                                .slice(0, 40);
+                                            vercelPreviewUrl = `https://${repo.toLowerCase()}-git-${branchSlug}-${owner.toLowerCase()}.vercel.app`;
 
                                             // 7. Open Pull Request against default branch
                                             const prBody = `## 🚀 Trifecta Autonomous Tech Fixer: Optimization Patches
@@ -533,11 +573,12 @@ ${generatedObject.summary}
 - \`public/llms.txt\` - Machine-readable AI crawler manifest following llmstxt.org specification.
 - \`public/robots.txt\` - Optimized crawler permissions allowing Googlebot & AI answer engines.
 - \`public/sitemap.xml\` - Comprehensive XML sitemap covering all discovered internal URLs.
-- \`public/seo-schema.json\` - Structured JSON-LD schema (Organization, WebSite).
+- \`public/schema.json\` - Structured JSON-LD schema (Organization, WebSite).
+- \`public/seo-schema.json\` - Structured JSON-LD mirror schema.
 - \`TRIFECTA_FIX_REPORT.md\` - Full audit report & granular Before/After patch diffs.
 
 ---
-⚠️ **Human-in-the-Loop Approval Required**: Review the changes below. You can merge this PR directly on GitHub or approve deployment directly from the Trifecta Command Center.`;
+⚠️ **Human-in-the-Loop Approval Required**: Review the changes below. You can merge this PR directly on GitHub or click **Approve & Merge PR to Deploy Live** in the Trifecta Command Center.`;
 
                                             const prRes = await fetch(
                                                 `https://api.github.com/repos/${owner}/${repo}/pulls`,
@@ -558,7 +599,8 @@ ${generatedObject.summary}
                                                 prUrl = prData.html_url;
                                                 prNumber = prData.number;
                                             } else {
-                                                console.warn('Failed to open PR:', await prRes.text());
+                                                const errBody = await prRes.text();
+                                                githubError = `Could not create Pull Request: ${errBody}`;
                                             }
                                         }
                                     }
@@ -566,9 +608,10 @@ ${generatedObject.summary}
                             }
                         }
                     }
+                } catch (ghErr) {
+                    console.error('GitHub API PR workflow error:', ghErr);
+                    githubError = ghErr.message || 'Network error communicating with GitHub API';
                 }
-            } catch (ghErr) {
-                console.error('GitHub API PR workflow error:', ghErr);
             }
         }
 
@@ -576,11 +619,13 @@ ${generatedObject.summary}
             url: normalizedUrl,
             brandName: brand,
             snapshot: diagnosticSnapshot,
-            githubRepo: githubRepo || null,
+            githubRepo: githubRepo ? (normalizeGithubRepo(githubRepo)?.fullName || githubRepo) : null,
             prUrl,
             prNumber,
             branchName,
             filesChanged,
+            vercelPreviewUrl,
+            githubError,
             modelUsed,
             providerUsed,
             ...generatedObject,

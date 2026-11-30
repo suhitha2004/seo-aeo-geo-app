@@ -2,18 +2,19 @@
 
 import { useState, useEffect } from 'react';
 import ScoreTrendChart from '@/components/ScoreTrendChart';
+import { normalizeGithubRepo } from '@/lib/github';
 import {
   Search, MessageSquare, History, Swords, Layers, Network, Bot, Wrench, Code2,
   CheckCircle2, XCircle, AlertTriangle, Sparkles, Trophy, Copy, Check, Globe,
   RefreshCw, FolderKanban, ChevronDown, ChevronUp, Download, Trash2, BarChart3,
   Printer, Award, ExternalLink, Zap, Shield, TrendingUp, Target, Gauge,
-  ArrowUpRight, CircleDot, FileCode2, Rocket, Eye, Fingerprint, Activity,
+  ArrowUpRight, CircleDot, FileCode2, Rocket, Eye, Fingerprint, Activity, Calculator,
 } from 'lucide-react';
 
 // ==================== UTILS ====================
 
 function getTrifectaGrade(seo = 0, aeo = 0, geo = 0) {
-  const weighted = Math.round(seo * 0.3 + aeo * 0.35 + geo * 0.35);
+  const weighted = Math.round(seo * 0.35 + aeo * 0.35 + geo * 0.30);
   if (weighted >= 90) return { score: weighted, grade: 'A+', label: 'AI & Search Leader', tone: 'emerald' };
   if (weighted >= 80) return { score: weighted, grade: 'A', label: 'Strong Readiness', tone: 'emerald' };
   if (weighted >= 65) return { score: weighted, grade: 'B', label: 'Moderate AI Visibility', tone: 'sky' };
@@ -197,6 +198,7 @@ export default function Home() {
   const [brandNameInput, setBrandNameInput] = useState('');
   const [auditLoading, setAuditLoading] = useState(false);
   const [auditResult, setAuditResult] = useState(null);
+  const [breakdownCategory, setBreakdownCategory] = useState('all');
   const [multiCrawlLoading, setMultiCrawlLoading] = useState(false);
   const [multiCrawlResults, setMultiCrawlResults] = useState(null);
   const [fixLoading, setFixLoading] = useState(false);
@@ -356,13 +358,15 @@ export default function Home() {
     e.preventDefault(); if (!fixerUrl.trim()) return;
     setError(''); setDeployError(''); setDeployResult(null); setFixerLoading(true); setFixerResult(null);
     try {
+      const norm = normalizeGithubRepo(fixerRepo.trim());
+      const repoPayload = norm ? norm.fullName : fixerRepo.trim();
       const res = await fetch('/api/tech-fixer', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           url: fixerUrl.trim(),
           brandName: fixerBrand.trim(),
-          githubRepo: fixerRepo.trim(),
+          githubRepo: repoPayload,
           githubToken: fixerToken.trim(),
           aiProvider: selectedAiEngine,
         }),
@@ -379,11 +383,13 @@ export default function Home() {
     setDeployLoading(true);
     setDeployError('');
     try {
-      const res = await fetch('/api/tech-fixer/deploy', {
+      const norm = normalizeGithubRepo(fixerRepo.trim());
+      const repoPayload = norm ? norm.fullName : fixerRepo.trim();
+      const res = await fetch('/api/deploy', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          githubRepo: fixerRepo.trim(),
+          githubRepo: repoPayload,
           githubToken: fixerToken.trim(),
           prNumber: fixerResult.prNumber,
         }),
@@ -677,7 +683,20 @@ export default function Home() {
 
               {auditResult && (() => {
                 const report = auditResult.report || auditResult.scores || auditResult;
-                const findings = Array.isArray(report.issues) ? report.issues : Array.isArray(auditResult.diagnostics) ? auditResult.diagnostics : [];
+                const findings = Array.isArray(report.issues)
+                  ? report.issues
+                  : Array.isArray(report.issues?.list)
+                  ? report.issues.list
+                  : Array.isArray(auditResult.diagnostics)
+                  ? auditResult.diagnostics
+                  : [];
+                const breakdown = Array.isArray(auditResult.scoreBreakdown)
+                  ? auditResult.scoreBreakdown
+                  : Array.isArray(report.scoreBreakdown)
+                  ? report.scoreBreakdown
+                  : Array.isArray(report.issues?.scoreBreakdown)
+                  ? report.issues.scoreBreakdown
+                  : [];
                 const discoveredCount = auditResult.discoveredUrls?.length || 0;
                 const trifecta = getTrifectaGrade(report.seoScore ?? 0, report.aeoScore ?? 0, report.geoScore ?? 0);
                 const t = TONES[trifecta.tone];
@@ -716,16 +735,21 @@ export default function Home() {
                     {/* 3 pillar cards */}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                       {[
-                        { label: 'Traditional SEO', score: report.seoScore ?? 0, tone: 'indigo' },
-                        { label: 'AEO Readiness', score: report.aeoScore ?? 0, tone: 'sky' },
-                        { label: 'GEO Authority', score: report.geoScore ?? 0, tone: 'emerald' },
+                        { label: 'Traditional SEO', score: report.seoScore ?? 0, tone: 'indigo', weight: '35% weight' },
+                        { label: 'AEO Readiness', score: report.aeoScore ?? 0, tone: 'sky', weight: '35% weight' },
+                        { label: 'GEO Authority', score: report.geoScore ?? 0, tone: 'emerald', weight: '30% weight' },
                       ].map((item) => {
                         const tone = TONES[item.tone];
                         return (
                           <Card key={item.label} className="p-5" hover>
                             <div className="flex items-center justify-between">
                               <div>
-                                <p className="text-xs font-medium text-zinc-500">{item.label}</p>
+                                <div className="flex items-center gap-1.5">
+                                  <p className="text-xs font-medium text-zinc-500">{item.label}</p>
+                                  <span className="text-[10px] font-mono text-zinc-600 bg-zinc-900 border border-zinc-800 px-1.5 py-0.5 rounded">
+                                    {item.weight}
+                                  </span>
+                                </div>
                                 <div className="flex items-baseline gap-1 mt-2">
                                   <span className={`text-3xl font-black tabular-nums ${tone.text}`}>{item.score}</span>
                                   <span className="text-xs font-mono text-zinc-600">/100</span>
@@ -772,6 +796,113 @@ export default function Home() {
                         </div>
                       </div>
                     </Card>
+
+                    {/* Itemized Mathematical Score Breakdown */}
+                    {breakdown.length > 0 && (
+                      <Card className="p-6 space-y-5">
+                        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-zinc-800/60 pb-4">
+                          <div>
+                            <div className="flex items-center gap-2">
+                              <Calculator className="w-4 h-4 text-indigo-400" />
+                              <h2 className="text-sm font-semibold text-zinc-100">Itemized Mathematical Score Breakdown</h2>
+                            </div>
+                            <p className="text-xs text-zinc-400 mt-1">
+                              Every point is mathematically verified from real HTML, HTTP headers, robots.txt directives, and AI citation signals.
+                            </p>
+                          </div>
+
+                          <div className="flex items-center gap-1.5 p-1 bg-zinc-950/60 border border-zinc-800/80 rounded-xl text-xs print:hidden">
+                            {['all', 'SEO', 'AEO', 'GEO'].map((cat) => {
+                              const isActive = breakdownCategory === cat;
+                              const count = cat === 'all' ? breakdown.length : breakdown.filter((b) => b.category === cat).length;
+                              return (
+                                <button
+                                  key={cat}
+                                  onClick={() => setBreakdownCategory(cat)}
+                                  className={`px-3 py-1.5 rounded-lg font-medium transition ${
+                                    isActive
+                                      ? 'bg-indigo-500/20 text-indigo-300 border border-indigo-500/30'
+                                      : 'text-zinc-400 hover:text-zinc-200'
+                                  }`}
+                                >
+                                  {cat === 'all' ? `All (${count})` : `${cat} (${count})`}
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+
+                        {/* Exact Mathematical Formula Banner */}
+                        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 p-3.5 rounded-xl bg-zinc-950/70 border border-zinc-800/80 text-xs font-mono">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="text-zinc-500 font-sans font-medium">Weighted Readiness Formula:</span>
+                            <span className="text-indigo-400 font-bold">SEO {report.seoScore} × 35%</span>
+                            <span className="text-zinc-600">+</span>
+                            <span className="text-sky-400 font-bold">AEO {report.aeoScore} × 35%</span>
+                            <span className="text-zinc-600">+</span>
+                            <span className="text-emerald-400 font-bold">GEO {report.geoScore} × 30%</span>
+                          </div>
+                          <div className="flex items-center gap-2 text-zinc-200">
+                            <span className="text-zinc-500">=</span>
+                            <span className="text-sm font-black text-indigo-300">{trifecta.score} / 100</span>
+                          </div>
+                        </div>
+
+                        {/* Checks Itemized List */}
+                        <div className="divide-y divide-zinc-800/40">
+                          {breakdown
+                            .filter((item) => breakdownCategory === 'all' || item.category === breakdownCategory)
+                            .map((item) => {
+                              const isPass = item.status === 'pass';
+                              const isPartial = item.status === 'partial';
+                              const pct = Math.round((item.earnedPoints / item.maxPoints) * 100);
+                              const tone = isPass ? 'emerald' : isPartial ? 'amber' : 'rose';
+                              const toneStyle = TONES[tone];
+
+                              return (
+                                <div key={item.id} className="py-3.5 flex flex-col md:flex-row md:items-start md:justify-between gap-3 text-xs hover:bg-zinc-900/20 px-2 rounded-lg transition">
+                                  <div className="space-y-1.5 min-w-0 flex-1">
+                                    <div className="flex items-center gap-2 flex-wrap">
+                                      <Badge tone={item.category === 'SEO' ? 'indigo' : item.category === 'AEO' ? 'sky' : 'emerald'}>
+                                        {item.category}
+                                      </Badge>
+                                      <span className="font-semibold text-zinc-200">{item.name}</span>
+                                    </div>
+                                    <p className="text-xs text-zinc-400 font-mono leading-relaxed break-words">
+                                      {item.evidence}
+                                    </p>
+                                  </div>
+
+                                  <div className="flex items-center gap-3 shrink-0 self-start md:self-center">
+                                    <div className="text-right">
+                                      <div className="flex items-center gap-1 font-mono font-bold">
+                                        <span className={toneStyle.text}>+{item.earnedPoints}</span>
+                                        <span className="text-zinc-500">/ {item.maxPoints} pts</span>
+                                      </div>
+                                      <div className="w-20 h-1.5 bg-zinc-800/80 rounded-full overflow-hidden mt-1">
+                                        <div
+                                          className={`h-full ${toneStyle.bg} rounded-full transition-all`}
+                                          style={{ width: `${pct}%` }}
+                                        />
+                                      </div>
+                                    </div>
+
+                                    <Badge tone={tone} className="w-20 justify-center">
+                                      {isPass ? (
+                                        <><CheckCircle2 className="w-3 h-3" /> Pass</>
+                                      ) : isPartial ? (
+                                        <><AlertTriangle className="w-3 h-3" /> Partial</>
+                                      ) : (
+                                        <><XCircle className="w-3 h-3" /> Fail</>
+                                      )}
+                                    </Badge>
+                                  </div>
+                                </div>
+                              );
+                            })}
+                        </div>
+                      </Card>
+                    )}
 
                     {/* Multi-page matrix */}
                     {multiCrawlResults && (
@@ -936,83 +1067,146 @@ export default function Home() {
 
               {fixerResult ? (
                 <div className="space-y-6">
-                  {/* Human-in-the-Loop Permission Gate Card (Prominently displayed when PR is created) */}
+                  {/* GitHub Error Notification (if PR creation failed) */}
+                  {fixerResult.githubError && (
+                    <Card className="p-5 border-rose-500/30 bg-rose-500/10">
+                      <div className="flex items-start gap-3">
+                        <XCircle className="w-5 h-5 text-rose-400 shrink-0 mt-0.5" />
+                        <div className="space-y-1">
+                          <p className="text-sm font-semibold text-rose-200">GitHub Pull Request Staging Notice</p>
+                          <p className="text-xs text-rose-300 font-mono leading-relaxed">{fixerResult.githubError}</p>
+                          <p className="text-xs text-zinc-400 mt-2">
+                            Fixes were generated and are ready for preview below, but automated branch staging on GitHub requires a valid repository (e.g. <code className="text-zinc-200 font-mono">owner/repo</code>) and a Personal Access Token with <code className="text-zinc-200 font-mono">repo</code> permissions.
+                          </p>
+                        </div>
+                      </div>
+                    </Card>
+                  )}
+
+                  {/* GitHub Pull Request & Deployment Status Card */}
                   {fixerResult.prUrl && (
                     <Card
                       className={`p-6 border-2 relative overflow-hidden transition-all duration-300 ${deployResult?.merged
                           ? 'border-emerald-500/50 bg-gradient-to-b from-emerald-950/25 to-zinc-900/60'
-                          : 'border-amber-500/50 bg-gradient-to-b from-amber-950/20 to-zinc-900/60 shadow-lg shadow-amber-500/5'
+                          : 'border-indigo-500/40 bg-gradient-to-b from-indigo-950/30 to-zinc-900/60 shadow-lg shadow-indigo-500/5'
                         }`}
                     >
                       {deployResult?.merged ? (
-                        <div className="space-y-3">
-                          <div className="flex items-center gap-2">
-                            <Badge tone="emerald">
-                              <CheckCircle2 className="w-3.5 h-3.5" /> DEPLOYED LIVE TO PRODUCTION
-                            </Badge>
-                            <span className="text-xs font-mono text-zinc-400">PR #{deployResult.prNumber} Merged</span>
-                          </div>
-                          <h3 className="text-lg font-bold text-zinc-100 flex items-center gap-2">
-                            <Rocket className="w-5 h-5 text-emerald-400" />
-                            Production Deployment Approved & Merged!
-                          </h3>
-                          <p className="text-sm text-zinc-300 leading-relaxed">
-                            {deployResult.message || `Pull request #${deployResult.prNumber} has been merged into main. Vercel is now deploying production updates live.`}
-                          </p>
-                          {deployResult.sha && (
-                            <p className="text-xs font-mono text-zinc-500">
-                              Commit SHA: <span className="text-zinc-300 font-bold">{deployResult.sha.slice(0, 7)}</span> • Repository: <span className="text-emerald-400 font-semibold">{deployResult.repo || fixerRepo} (main)</span>
-                            </p>
-                          )}
-                          <div className="pt-1">
-                            <a
-                              href={fixerResult.prUrl}
-                              target="_blank"
-                              rel="noreferrer"
-                              className="inline-flex items-center gap-1.5 text-xs text-indigo-400 hover:text-indigo-300 font-medium"
-                            >
-                              View Merged Pull Request on GitHub <ExternalLink className="w-3.5 h-3.5" />
-                            </a>
-                          </div>
-                        </div>
-                      ) : (
                         <div className="space-y-4">
-                          <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/80 pb-3">
                             <div className="flex items-center gap-2">
-                              <Badge tone="amber">
-                                <AlertTriangle className="w-3.5 h-3.5" /> MANDATORY HUMAN PERMISSION GATE
+                              <Badge tone="emerald">
+                                <CheckCircle2 className="w-3.5 h-3.5" /> DEPLOYED LIVE TO PRODUCTION
                               </Badge>
-                              <span className="text-xs font-mono text-zinc-400">Pull Request #{fixerResult.prNumber} Pending Review</span>
+                              <span className="text-xs font-mono text-zinc-400">PR #{deployResult.prNumber} Successfully Merged</span>
                             </div>
                             <a
                               href={fixerResult.prUrl}
                               target="_blank"
                               rel="noreferrer"
-                              className="text-xs text-indigo-400 hover:text-indigo-300 flex items-center gap-1 font-mono"
+                              className="text-xs font-mono text-emerald-400 hover:text-emerald-300 flex items-center gap-1 font-medium"
                             >
-                              Inspect PR on GitHub <ExternalLink className="w-3.5 h-3.5" />
+                              View GitHub Pull Request (#{fixerResult.prNumber}) <ExternalLink className="w-3.5 h-3.5" />
+                            </a>
+                          </div>
+
+                          <div className="space-y-2">
+                            <h3 className="text-lg font-bold text-zinc-100 flex items-center gap-2">
+                              <Rocket className="w-5 h-5 text-emerald-400" />
+                              Production Deployment Approved & Triggered!
+                            </h3>
+                            <p className="text-sm text-zinc-300 leading-relaxed">
+                              {deployResult.message || `Pull request #${deployResult.prNumber} has been merged into the default branch. Vercel is now deploying production updates live.`}
+                            </p>
+                            {deployResult.sha && (
+                              <p className="text-xs font-mono text-zinc-500">
+                                Merge Commit SHA: <span className="text-zinc-300 font-bold">{deployResult.sha.slice(0, 7)}</span> • Repository: <span className="text-emerald-400 font-semibold">{deployResult.repo || fixerRepo}</span>
+                              </p>
+                            )}
+                          </div>
+
+                          {/* Vercel production deployment status */}
+                          <div className="bg-zinc-950/80 border border-zinc-800 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                            <div className="flex items-center gap-2 text-xs">
+                              <Globe className="w-4 h-4 text-emerald-400 shrink-0" />
+                              <span className="text-zinc-300">Live Production Target:</span>
+                              <a
+                                href={fixerUrl.startsWith('http') ? fixerUrl : `https://${fixerUrl}`}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="text-emerald-400 hover:underline font-mono truncate max-w-xs"
+                              >
+                                {fixerUrl}
+                              </a>
+                            </div>
+                            <span className="text-[11px] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-2 py-0.5 rounded">
+                              Vercel Build Active
+                            </span>
+                          </div>
+                        </div>
+                      ) : (
+                        <div className="space-y-5">
+                          {/* Top Status Header */}
+                          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/80 pb-3">
+                            <div className="flex items-center gap-2">
+                              <Badge tone="amber">
+                                <AlertTriangle className="w-3.5 h-3.5" /> PENDING HUMAN APPROVAL
+                              </Badge>
+                              <span className="text-xs font-mono text-zinc-400">Pull Request #{fixerResult.prNumber} Staged</span>
+                            </div>
+                            <a
+                              href={fixerResult.prUrl}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/30 transition font-mono"
+                            >
+                              View GitHub Pull Request (#{fixerResult.prNumber}) <ExternalLink className="w-3.5 h-3.5" />
                             </a>
                           </div>
 
                           <div>
-                            <h3 className="text-base font-bold text-zinc-100">
-                              Human Approval Required Before Deployment
+                            <h3 className="text-base font-bold text-zinc-100 flex items-center gap-2">
+                              <Shield className="w-4 h-4 text-indigo-400" />
+                              GitHub Pull Request & Deployment Status
                             </h3>
                             <p className="text-xs text-zinc-400 mt-1 leading-relaxed">
-                              An isolated staging branch (<code className="text-indigo-300 font-mono">{fixerResult.branchName}</code>) and a pending Pull Request have been generated without merging. Review the proposed diffs below before deploying fixes live to production.
+                              Autonomous patches have been staged on branch <code className="text-indigo-300 font-mono bg-zinc-950 px-1.5 py-0.5 rounded border border-zinc-800">{fixerResult.branchName}</code>. Click below to inspect the diffs or approve live deployment to production.
                             </p>
                           </div>
 
+                          {/* Vercel Preview Deployment Section */}
+                          <div className="bg-zinc-950/80 border border-zinc-800/90 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                            <div className="flex items-center gap-2.5 min-w-0">
+                              <Globe className="w-4 h-4 text-sky-400 shrink-0" />
+                              <div className="min-w-0">
+                                <p className="text-xs font-semibold text-zinc-200">Vercel Preview Deployment</p>
+                                <p className="text-[11px] text-zinc-500 truncate">
+                                  Vercel automatically triggers an isolated preview deployment for this Pull Request.
+                                </p>
+                              </div>
+                            </div>
+                            {fixerResult.vercelPreviewUrl && (
+                              <a
+                                href={fixerResult.vercelPreviewUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-mono bg-zinc-900 border border-zinc-700 text-sky-300 hover:text-sky-200 shrink-0 transition"
+                              >
+                                Preview URL <ArrowUpRight className="w-3 h-3" />
+                              </a>
+                            )}
+                          </div>
+
                           {/* Staged files inventory */}
-                          <div className="bg-zinc-950/70 border border-zinc-800/80 rounded-xl p-3.5 space-y-2">
+                          <div className="bg-zinc-950/60 border border-zinc-800/80 rounded-xl p-3.5 space-y-2">
                             <p className="text-[11px] font-semibold text-zinc-400 uppercase tracking-wider">
-                              Committed Staging Files:
+                              Staged Files on Branch:
                             </p>
                             <div className="flex flex-wrap gap-2">
                               {(fixerResult.filesChanged || []).map((file, idx) => (
                                 <span
                                   key={idx}
-                                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-mono bg-zinc-900 border border-zinc-700/60 text-zinc-200"
+                                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-mono bg-zinc-900/90 border border-zinc-700/60 text-zinc-200"
                                 >
                                   <CheckCircle2 className="w-3 h-3 text-emerald-400 shrink-0" />
                                   {file}
@@ -1029,7 +1223,7 @@ export default function Home() {
                           )}
 
                           {/* Action buttons */}
-                          <div className="flex flex-wrap items-center justify-end gap-3 pt-1">
+                          <div className="flex flex-wrap items-center justify-end gap-3 pt-1 border-t border-zinc-800/60">
                             <Button
                               variant="ghost"
                               onClick={() => {
@@ -1040,7 +1234,7 @@ export default function Home() {
                               disabled={deployLoading}
                               className="text-zinc-400 hover:text-rose-300"
                             >
-                              Reject / Cancel
+                              Reject / Dismiss
                             </Button>
                             <Button
                               variant="primary"
@@ -1049,7 +1243,7 @@ export default function Home() {
                               className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 shadow-emerald-500/20"
                             >
                               <Rocket className="w-4 h-4" />
-                              {deployLoading ? 'Merging & Deploying Live...' : 'Approve & Deploy Fixes Live'}
+                              {deployLoading ? 'Merging PR & Deploying Live...' : 'Approve & Merge PR to Deploy Live'}
                             </Button>
                           </div>
                         </div>
