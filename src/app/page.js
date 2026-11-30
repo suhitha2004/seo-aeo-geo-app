@@ -45,6 +45,52 @@ const TONES = {
   violet: { text: 'text-violet-600 dark:text-violet-400', bg: 'bg-violet-500', soft: 'bg-violet-50 dark:bg-violet-500/10', border: 'border-violet-200 dark:border-violet-500/25', ring: 'ring-violet-500/20', grad: 'from-violet-500 to-purple-600', hex: '#8b5cf6' },
 };
 
+const AI_ENGINES = [
+  {
+    id: 'auto',
+    label: '⚡ Auto Fallback (Resilient)',
+    shortLabel: 'Auto',
+    badge: 'Recommended',
+    desc: 'Auto-cascades Google Gemini -> Groq -> OpenRouter -> Mistral -> OpenAI -> Claude',
+  },
+  {
+    id: 'google',
+    label: 'Google Gemini',
+    shortLabel: 'Gemini',
+    desc: 'Gemini 3.8 Flash / 3.5 Flash Lite',
+  },
+  {
+    id: 'groq',
+    label: 'Groq Cloud',
+    shortLabel: 'Groq',
+    desc: 'GPT-OSS 120B / 20B ultra-fast inference',
+  },
+  {
+    id: 'openrouter',
+    label: 'OpenRouter Free',
+    shortLabel: 'OpenRouter',
+    desc: 'openrouter/free automated router',
+  },
+  {
+    id: 'mistral',
+    label: 'Mistral AI',
+    shortLabel: 'Mistral',
+    desc: 'Mistral Small Latest',
+  },
+  {
+    id: 'openai',
+    label: 'OpenAI',
+    shortLabel: 'OpenAI',
+    desc: 'GPT-4o Mini / GPT-4o',
+  },
+  {
+    id: 'anthropic',
+    label: 'Anthropic Claude',
+    shortLabel: 'Claude',
+    desc: 'Claude Sonnet 4.6 / 3.5 Sonnet',
+  },
+];
+
 const NAV_GROUPS = [
   {
     label: 'Diagnostics',
@@ -1538,6 +1584,7 @@ export default function Home() {
   const [auditPillarTab, setAuditPillarTab] = useState('overview'); // 'overview' | 'seo' | 'technical-seo' | 'aeo' | 'geo'
   const [error, setError] = useState('');
   const [selectedAiEngine, setSelectedAiEngine] = useState('auto'); // 'auto' | 'google' | 'openai' | 'anthropic' | 'groq'
+  const [isEnginePopoverOpen, setIsEnginePopoverOpen] = useState(false);
 
   useEffect(() => {
     try {
@@ -2398,26 +2445,93 @@ export default function Home() {
           </div>
 
           <div className="flex items-center flex-wrap gap-2 shrink-0">
-            {/* AI Engine Selector */}
-            <div className="flex items-center gap-1.5 bg-slate-50 border border-slate-200 hover:border-slate-300 dark:bg-zinc-900/90 dark:border-zinc-800 dark:hover:border-zinc-700 rounded-xl px-2.5 py-1 transition shrink-0">
-              <Bot className="w-3.5 h-3.5 text-indigo-500 dark:text-indigo-400 shrink-0" />
-              <label htmlFor="ai-engine-select" className="text-slate-600 dark:text-zinc-400 text-xs font-medium hidden md:inline shrink-0">
-                AI Engine:
-              </label>
-              <select
-                id="ai-engine-select"
-                value={selectedAiEngine}
-                onChange={(e) => setSelectedAiEngine(e.target.value)}
-                className="bg-transparent text-slate-800 dark:text-zinc-200 text-xs font-medium focus:outline-none cursor-pointer max-w-[140px] sm:max-w-[170px] truncate"
+            {/* Smart AI Engine Status Pill & Advanced Override Popover */}
+            <div className="relative shrink-0">
+              <button
+                type="button"
+                onClick={() => setIsEnginePopoverOpen((prev) => !prev)}
+                className="h-8 px-2.5 rounded-xl flex items-center gap-1.5 text-xs font-semibold bg-slate-50 hover:bg-slate-100 border border-slate-200 hover:border-slate-300 dark:bg-zinc-900/90 dark:hover:bg-zinc-800 dark:border-zinc-800 dark:hover:border-zinc-700 text-slate-700 dark:text-zinc-200 transition cursor-pointer shadow-xs"
+                title="Click to view or override active AI Engine"
               >
-                <option value="auto" className="bg-white text-slate-900 dark:bg-zinc-900 dark:text-zinc-100">⚡ Auto Fallback (Resilient)</option>
-                <option value="google" className="bg-white text-slate-900 dark:bg-zinc-900 dark:text-zinc-100">Google Gemini (3.8 Flash)</option>
-                <option value="groq" className="bg-white text-slate-900 dark:bg-zinc-900 dark:text-zinc-100">Groq (GPT-OSS 120B)</option>
-                <option value="openrouter" className="bg-white text-slate-900 dark:bg-zinc-900 dark:text-zinc-100">OpenRouter (Free)</option>
-                <option value="mistral" className="bg-white text-slate-900 dark:bg-zinc-900 dark:text-zinc-100">Mistral (Free)</option>
-                <option value="openai" className="bg-white text-slate-900 dark:bg-zinc-900 dark:text-zinc-100">OpenAI (GPT-4o Mini)</option>
-                <option value="anthropic" className="bg-white text-slate-900 dark:bg-zinc-900 dark:text-zinc-100">Anthropic Claude (Sonnet 4.6)</option>
-              </select>
+                <span className="text-amber-500 text-xs">⚡</span>
+                <span className="text-slate-500 dark:text-zinc-400 font-medium hidden sm:inline">Smart AI:</span>
+                <span className="font-bold text-indigo-600 dark:text-indigo-400">
+                  {selectedAiEngine === 'auto'
+                    ? 'Auto'
+                    : AI_ENGINES.find((e) => e.id === selectedAiEngine)?.shortLabel || selectedAiEngine}
+                </span>
+                <ChevronDown className={`w-3 h-3 text-slate-400 dark:text-zinc-500 transition-transform ${isEnginePopoverOpen ? 'rotate-180' : ''}`} />
+              </button>
+
+              {isEnginePopoverOpen && (
+                <>
+                  <div className="fixed inset-0 z-30" onClick={() => setIsEnginePopoverOpen(false)} />
+                  <div className="absolute right-0 top-full mt-2 w-72 sm:w-80 bg-white dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 rounded-2xl shadow-2xl p-3 z-40 space-y-2.5 animate-in fade-in zoom-in-95">
+                    <div className="flex items-center justify-between border-b border-slate-100 dark:border-zinc-800/80 pb-2">
+                      <div>
+                        <h4 className="text-xs font-bold text-slate-900 dark:text-zinc-100 flex items-center gap-1.5">
+                          <Zap className="w-3.5 h-3.5 text-amber-500" /> Advanced Engine Override
+                        </h4>
+                        <p className="text-[10px] text-slate-500 dark:text-zinc-400">
+                          Auto-routes queries with automatic multi-provider fallback
+                        </p>
+                      </div>
+                      {selectedAiEngine !== 'auto' && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setSelectedAiEngine('auto');
+                            setIsEnginePopoverOpen(false);
+                          }}
+                          className="text-[10px] font-semibold text-indigo-600 dark:text-indigo-400 hover:underline cursor-pointer"
+                        >
+                          Reset Auto
+                        </button>
+                      )}
+                    </div>
+
+                    <div className="space-y-1">
+                      {AI_ENGINES.map((engine) => {
+                        const isSelected = selectedAiEngine === engine.id;
+                        return (
+                          <button
+                            key={engine.id}
+                            type="button"
+                            onClick={() => {
+                              setSelectedAiEngine(engine.id);
+                              setIsEnginePopoverOpen(false);
+                            }}
+                            className={`w-full text-left p-2 rounded-xl transition flex items-start justify-between gap-2 cursor-pointer ${
+                              isSelected
+                                ? 'bg-indigo-50 border border-indigo-200 dark:bg-indigo-950/50 dark:border-indigo-800/60'
+                                : 'hover:bg-slate-50 dark:hover:bg-zinc-800/60 border border-transparent'
+                            }`}
+                          >
+                            <div className="min-w-0">
+                              <div className="flex items-center gap-1.5">
+                                <span className="text-xs font-semibold text-slate-900 dark:text-zinc-100 truncate">
+                                  {engine.label}
+                                </span>
+                                {engine.badge && (
+                                  <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300">
+                                    {engine.badge}
+                                  </span>
+                                )}
+                              </div>
+                              <p className="text-[10px] text-slate-500 dark:text-zinc-400 truncate mt-0.5">
+                                {engine.desc}
+                              </p>
+                            </div>
+                            {isSelected && (
+                              <Check className="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </>
+              )}
             </div>
 
             {/* Theme Toggle */}
